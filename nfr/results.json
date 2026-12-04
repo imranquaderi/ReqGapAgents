@@ -1,0 +1,322 @@
+[
+  {
+    "check": "form_controls_without_label",
+    "page": "index.html",
+    "metric": "controls_without_accessible_name",
+    "value": [],
+    "threshold": null,
+    "tool": "playwright-dom",
+    "detail": []
+  },
+  {
+    "check": "html_lang",
+    "page": "index.html",
+    "metric": "lang_attribute",
+    "value": "en",
+    "threshold": null,
+    "tool": "playwright-dom"
+  },
+  {
+    "check": "security_header",
+    "page": "index.html",
+    "metric": "strict-transport-security",
+    "value": "max-age=31556952",
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "index.html",
+    "metric": "content-security-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "index.html",
+    "metric": "x-frame-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "index.html",
+    "metric": "x-content-type-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "index.html",
+    "metric": "referrer-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "page_load",
+    "page": "index.html",
+    "metric": "load_event_ms",
+    "value": {
+      "samples": [
+        1222,
+        1209,
+        1137,
+        1065,
+        1343
+      ],
+      "p50": 1209,
+      "p95": 1343
+    },
+    "threshold": null,
+    "tool": "playwright-navigation-timing"
+  },
+  {
+    "check": "form_controls_without_label",
+    "page": "applicant.html",
+    "metric": "controls_without_accessible_name",
+    "value": [
+      "otp",
+      "mobileRO"
+    ],
+    "threshold": null,
+    "tool": "playwright-dom",
+    "detail": [
+      {
+        "id": "mobile",
+        "type": "text",
+        "accessible_name": "Mobile number"
+      },
+      {
+        "id": "otp",
+        "type": "text",
+        "accessible_name": null
+      },
+      {
+        "id": "name",
+        "type": "text",
+        "accessible_name": "Full name (as per PAN)"
+      },
+      {
+        "id": "dob",
+        "type": "date",
+        "accessible_name": "Date of birth"
+      },
+      {
+        "id": "pan",
+        "type": "text",
+        "accessible_name": "PAN"
+      },
+      {
+        "id": "mobileRO",
+        "type": "text",
+        "accessible_name": null
+      },
+      {
+        "id": "addr",
+        "type": "text",
+        "accessible_name": "Current address"
+      },
+      {
+        "id": "emp",
+        "type": "select-one",
+        "accessible_name": "Employment type"
+      },
+      {
+        "id": "employer",
+        "type": "text",
+        "accessible_name": "Employer"
+      },
+      {
+        "id": "years",
+        "type": "number",
+        "accessible_name": "Years with employer"
+      },
+      {
+        "id": "income",
+        "type": "number",
+        "accessible_name": "Net monthly income (₹)"
+      },
+      {
+        "id": "emi0",
+        "type": "number",
+        "accessible_name": "Existing monthly EMIs (₹)"
+      },
+      {
+        "id": "amount",
+        "type": "range",
+        "accessible_name": "Loan amount"
+      },
+      {
+        "id": "tenure",
+        "type": "range",
+        "accessible_name": "Tenure"
+      },
+      {
+        "id": "purpose",
+        "type": "select-one",
+        "accessible_name": "Purpose"
+      },
+      {
+        "id": "consent",
+        "type": "checkbox",
+        "accessible_name": "I authorise the lender to obtain my credit report from a credit bureau to assess this application, and I have read the privacy notice. This is required to proceed."
+      }
+    ]
+  },
+  {
+    "check": "html_lang",
+    "page": "applicant.html",
+    "metric": "lang_attribute",
+    "value": "en",
+    "threshold": null,
+    "tool": "playwright-dom"
+  },
+  {
+    "check": "security_header",
+    "page": "applicant.html",
+    "metric": "strict-transport-security",
+    "value": "max-age=31556952",
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "applicant.html",
+    "metric": "content-security-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "applicant.html",
+    "metric": "x-frame-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "applicant.html",
+    "metric": "x-content-type-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "applicant.html",
+    "metric": "referrer-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "page_load",
+    "page": "applicant.html",
+    "metric": "load_event_ms",
+    "value": {
+      "samples": [
+        1103,
+        1214,
+        1100,
+        1185,
+        1161
+      ],
+      "p50": 1161,
+      "p95": 1214
+    },
+    "threshold": null,
+    "tool": "playwright-navigation-timing"
+  },
+  {
+    "check": "form_controls_without_label",
+    "page": "officer.html",
+    "metric": "controls_without_accessible_name",
+    "value": [],
+    "threshold": null,
+    "tool": "playwright-dom",
+    "detail": [
+      {
+        "id": "uid",
+        "type": "text",
+        "accessible_name": "User ID"
+      },
+      {
+        "id": "pwd",
+        "type": "password",
+        "accessible_name": "Password"
+      }
+    ]
+  },
+  {
+    "check": "html_lang",
+    "page": "officer.html",
+    "metric": "lang_attribute",
+    "value": "en",
+    "threshold": null,
+    "tool": "playwright-dom"
+  },
+  {
+    "check": "security_header",
+    "page": "officer.html",
+    "metric": "strict-transport-security",
+    "value": "max-age=31556952",
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "officer.html",
+    "metric": "content-security-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "officer.html",
+    "metric": "x-frame-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "officer.html",
+    "metric": "x-content-type-options",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "security_header",
+    "page": "officer.html",
+    "metric": "referrer-policy",
+    "value": null,
+    "threshold": null,
+    "tool": "http-response"
+  },
+  {
+    "check": "page_load",
+    "page": "officer.html",
+    "metric": "load_event_ms",
+    "value": {
+      "samples": [
+        1108,
+        1126,
+        1220,
+        1187,
+        1217
+      ],
+      "p50": 1187,
+      "p95": 1220
+    },
+    "threshold": null,
+    "tool": "playwright-navigation-timing"
+  }
+]

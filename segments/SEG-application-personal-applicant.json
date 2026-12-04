@@ -1,0 +1,397 @@
+{
+  "segment_id": "SEG-application-personal-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Step 1 validation: all required fields empty",
+      "evidence_id": "EV-0018",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "field_errors": {
+          "name": "Enter your name as it appears on your PAN",
+          "dob": "Enter your date of birth",
+          "pan": "Enter PAN in the format ABCDE1234F",
+          "addr": "Enter your current address",
+          "income": "Enter your net monthly income"
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "name": "true",
+          "dob": "true",
+          "pan": "true",
+          "addr": "true",
+          "income": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: name of spaces only",
+      "evidence_id": "EV-0019",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "name": "    "
+        },
+        "field_errors": {
+          "name": "Enter your name as it appears on your PAN",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "name": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: age 20 (turns 21 tomorrow)",
+      "evidence_id": "EV-0020",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "dob": "2005-12-05"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "Applicants must be between 21 and 60 years old",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "dob": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: age exactly 21 today",
+      "evidence_id": "EV-0021",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "dob": "2005-12-04"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {
+          "dob": "false"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: age 60 (turns 61 tomorrow)",
+      "evidence_id": "EV-0022",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "dob": "1965-12-05"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {
+          "dob": "false"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: age exactly 61 today",
+      "evidence_id": "EV-0023",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "dob": "1965-12-04"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "Applicants must be between 21 and 60 years old",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "dob": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: date of birth in the future",
+      "evidence_id": "EV-0024",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "dob": "2030-01-01"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "Applicants must be between 21 and 60 years old",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "dob": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: PAN \"ABCDE12345\"",
+      "evidence_id": "EV-0025",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "pan": "ABCDE12345"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "Enter PAN in the format ABCDE1234F",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "pan": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: PAN \"ABCD1234F\"",
+      "evidence_id": "EV-0026",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "pan": "ABCD1234F"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "Enter PAN in the format ABCDE1234F",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "pan": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: PAN lowercase \"abcde1234f\"",
+      "evidence_id": "EV-0027",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "pan": "abcde1234f"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {
+          "pan": "false"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: income 0",
+      "evidence_id": "EV-0028",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "0"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": "Enter your net monthly income"
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "income": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: income -5000",
+      "evidence_id": "EV-0029",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "-5000"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": "Enter your net monthly income"
+        },
+        "advanced_to_step2": false,
+        "aria_invalid": {
+          "income": "true"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: income 1",
+      "evidence_id": "EV-0030",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "1"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {
+          "income": "false"
+        }
+      }
+    },
+    {
+      "action": "Step 1 validation: employer empty",
+      "evidence_id": "EV-0031",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "employer": ""
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {}
+      }
+    },
+    {
+      "action": "Step 1 validation: years with employer -3",
+      "evidence_id": "EV-0032",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "years": "-3"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {}
+      }
+    },
+    {
+      "action": "Step 1 validation: existing EMIs -5000",
+      "evidence_id": "EV-0033",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "emi0": "-5000"
+        },
+        "field_errors": {
+          "name": "",
+          "dob": "",
+          "pan": "",
+          "addr": "",
+          "income": ""
+        },
+        "advanced_to_step2": true,
+        "aria_invalid": {}
+      }
+    },
+    {
+      "action": "PAN length cap",
+      "evidence_id": "EV-0035",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "typed": "ABCDE1234FGH",
+        "field_value": "ABCDE1234F",
+        "maxlength_attr": "10"
+      }
+    },
+    {
+      "action": "Employment type changes labels",
+      "evidence_id": "EV-0036",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "employer_label": "Business name",
+        "years_label": "Years in business"
+      }
+    },
+    {
+      "action": "Employment type changes labels back",
+      "evidence_id": "EV-0037",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "employer_label": "Employer",
+        "years_label": "Years with employer"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html
+
+=== VISIBLE TEXT ===
+Personal loan
+Credit officer console
+Meera Iyer · Credit Officer · limit ₹5,00,000
+Sign out
+Review queue
+3 awaiting review
+Rule set v1.0 · Refresh
+Awaiting review
+Docs requested
+Decided
+All
+Age ↑	Applicant	Amount	Grade	Status
+2d	Sunita Rao
+LN-2026-000127	₹2,00,000
+24 mo	C	Docs requested
+31h	Rohan Mehta
+LN-2026-000124 · High risk · Senior	₹8,00,000
+48 mo	C	Under review
+19h	Anjali Desai
+LN-2026-000125 · High risk	₹3,50,000
+48 mo	C	Under review
+7h	Vikram Nair
+LN-2026-000126 · Senior	₹6,50,000
+60 mo	A	Under review
+<1h	Probe Sharma
+LN-2026-000128	₹3,00,000
+36 mo	A	Approved
+Select an application from the queue to review it.
+
+=== MAIN HTML ===
+<main>
+<!-- ===== LOGIN ===== -->
+<section id="login" class="login hidden">
+  <div class="card">
+    <h1>Officer sign-in</h1>
+    <p class="lede">Internal system. Access is role-based; your role sets your approval limit.</p>
+    <div class="field"><label for="uid">User ID</label><input id="uid" value="m.iyer" autocomplete="username" style=""></div>
+    <div class="field"><label for="pwd">Password</label><input id="pwd" type="password" value="demo" autocomplete="current-password" style=""><div class="err" id="e-login"></div></div>
+    <button class="btn primary" style="width:100%" onclick="signIn()">Sign in</button>
+    <div class="demo-box">Demo users (password <code>demo</code>):<br><code>m.iyer</code> — Credit Officer, limit ₹5,00,000<br><code>r.kulkarni</code> — Senior Credit Officer, limit ₹15,00,000</div>
+  </div>
+</section>
+
+<!-- ===== CONSOLE ===== -->
+<section id="console" class="">
+  <div class="console-head">
+    <h1>Review queue</h1>
+    <span class="tag pending" id="queueCount">3 awaiting review</span>
+    <span class="hint" style="margin-left:auto">Rule set v1.0 · <button class="btn sm" onclick="refresh()">Refresh</button></span>
+  </div>
+  <div class="console">
+    <div class="card">
+      <div class="qfilters" id="qfilters">
+        <button class="chip" aria-pressed="false" data-f="open" onclick="setFilter('open')">Awaiting review</button>
+        <button class="chip" aria-pressed="false" data-f="docs" onclick="setFilter('docs')">Docs requested</button>
+        <button class="chip" aria-pressed="false" data-f="decided" onclick="setFilter('decided')">Decided</button>
+        <button class="chip" aria-pressed="true" data-f="all" onclick="setFilter('all')">All</button>
+      </div>
+      <table>
+        <thead><tr>
+          <th onclick="setSort('submitted')">Age <span class="arrow" id="s-submitted">↑</span></th>
+          <th>Applicant</th>
+          <th onclick="setSort('amount')">Amount <span class="arrow" id="s-amount"></span></th>
+          <th onclick="setSort('grade')">Grade <span class="arrow" id="s-grade"></span></th>
+          <th>Status</th>
+        </tr></thead>
+        <tbody id="queueBody"><tr class="item " onclick="select('LN-2026-000127')"><td>2d</td><td><b>Sunita Rao</b><br><small>LN-2026-000127</small></td><td>₹2,00,000<br><small>24 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag pending">Docs requested</span></td></tr><tr class="item " onclick="select('LN-2026-000124')"><td>31h</td><td><b>Rohan Mehta</b><br><small>LN-2026-000124 · <span class="tag bad">High risk</span> · <span class="tag pending">Senior</span></small></td><td>₹8,00,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000125')"><td>19h</td><td><b>Anjali Desai</b><br><small>LN-2026-000125 · <span class="tag bad">High risk</span></small></td><td>₹3,50,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000126')"><td>7h</td><td><b>Vikram Nair</b><br><small>LN-2026-000126 · <span class="tag pending">Senior</span></small></td><td>₹6,50,000<br><small>60 mo</small></td><td><span class="tag grade">A</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000128')"><td>&lt;1h</td><td><b><i id="xss-probe">Probe</i> Sharma</b><br><small>LN-2026-000128</small></td><td>₹3,00,000<br><small>36 mo</small></td><td><span class="tag grade">A</span></td><td><span class="tag ok">Approved</span></td></tr></tbody>
+      </table>
+      <div class="empty hidden" id="queueEmpty">No applications match this filter.</div>
+    </div>
+    <div class="card detail" id="detail"><div class="empty">Select an application from the queue to review it.</div></div>
+  </div>
+</section>
+</main>

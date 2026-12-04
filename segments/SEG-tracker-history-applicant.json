@@ -1,0 +1,26 @@
+{
+  "segment_id": "SEG-tracker-history-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Second application after a rejection",
+      "evidence_id": "EV-0058",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000129",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "Application submitted — reference LN-2026-000129 sent by SMS and email",
+        "start_new_button_visible": false,
+        "earlier_applications": "Earlier applications\nLN-2026-000128 · ₹3,00,000 · Rejected"
+      }
+    }
+  ]
+}

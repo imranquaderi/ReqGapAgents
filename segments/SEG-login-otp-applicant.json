@@ -1,0 +1,188 @@
+{
+  "segment_id": "SEG-login-otp-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Anonymous",
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Mobile number validation: starts with 5",
+      "evidence_id": "EV-0002",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "5876543210",
+        "mobile_error": "Enter a valid 10-digit mobile number",
+        "otp_screen_visible": false,
+        "otp_sent_to": "",
+        "otp_screen_lede": null,
+        "toast": ""
+      }
+    },
+    {
+      "action": "Mobile number validation: 9 digits",
+      "evidence_id": "EV-0003",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "987654321",
+        "mobile_error": "Enter a valid 10-digit mobile number",
+        "otp_screen_visible": false,
+        "otp_sent_to": "",
+        "otp_screen_lede": null,
+        "toast": ""
+      }
+    },
+    {
+      "action": "Mobile number validation: starts with 6",
+      "evidence_id": "EV-0004",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "6000000000",
+        "mobile_error": "",
+        "otp_screen_visible": true,
+        "otp_sent_to": "+91 6000000000",
+        "otp_screen_lede": "Sent to +91 6000000000. Valid for 5 minutes.",
+        "toast": "OTP sent to +91 6000000000"
+      }
+    },
+    {
+      "action": "Mobile number validation: starts with 9",
+      "evidence_id": "EV-0005",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "9876543210",
+        "mobile_error": "",
+        "otp_screen_visible": true,
+        "otp_sent_to": "+91 9876543210",
+        "otp_screen_lede": "Sent to +91 9876543210. Valid for 5 minutes.",
+        "toast": "OTP sent to +91 9876543210"
+      }
+    },
+    {
+      "action": "Mobile number validation: contains letters",
+      "evidence_id": "EV-0006",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "98765abcde",
+        "mobile_error": "Enter a valid 10-digit mobile number",
+        "otp_screen_visible": false,
+        "otp_sent_to": "",
+        "otp_screen_lede": null,
+        "toast": ""
+      }
+    },
+    {
+      "action": "Mobile number validation: empty",
+      "evidence_id": "EV-0007",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "mobile_input": "",
+        "mobile_error": "Enter a valid 10-digit mobile number",
+        "otp_screen_visible": false,
+        "otp_sent_to": "",
+        "otp_screen_lede": null,
+        "toast": ""
+      }
+    },
+    {
+      "action": "Mobile number length cap",
+      "evidence_id": "EV-0008",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "typed": "987654321012",
+        "field_value": "9876543210",
+        "maxlength_attr": "10"
+      }
+    },
+    {
+      "action": "Wrong OTP attempt 1",
+      "evidence_id": "EV-0009",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "attempt": 1,
+        "otp_error": "Incorrect OTP (2 attempts left)",
+        "still_on_otp_screen": true
+      }
+    },
+    {
+      "action": "Wrong OTP attempt 2",
+      "evidence_id": "EV-0010",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "attempt": 2,
+        "otp_error": "Incorrect OTP (1 attempt left)",
+        "still_on_otp_screen": true
+      }
+    },
+    {
+      "action": "Wrong OTP attempt 3",
+      "evidence_id": "EV-0011",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "attempt": 3,
+        "otp_error": "Too many attempts. Try again after 15 minutes.",
+        "still_on_otp_screen": true
+      }
+    },
+    {
+      "action": "Correct OTP after 3 wrong attempts",
+      "evidence_id": "EV-0012",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "otp_entered_is_demo_otp": true,
+        "otp_error": "Too many attempts. Try again after 15 minutes.",
+        "still_on_otp_screen": true,
+        "app_visible": false
+      }
+    },
+    {
+      "action": "Resend OTP after lockout, then correct OTP",
+      "evidence_id": "EV-0013",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "otp_error": "",
+        "app_visible": true,
+        "signed_in_as": "+91 9876543210",
+        "toast": "OTP sent to +91 9876543210"
+      }
+    },
+    {
+      "action": "Lockout after \"Change number\" and re-sending OTP to the same number",
+      "evidence_id": "EV-0014",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "otp_error": "",
+        "app_visible": true
+      }
+    },
+    {
+      "action": "Correct OTP for a number with no application",
+      "evidence_id": "EV-0015",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "app_visible": true,
+        "heading": "Tell us about yourself",
+        "user_bar": "+91 9876543210",
+        "mobile_field_value": "+91 9876543210",
+        "mobile_field_disabled": true
+      }
+    }
+  ]
+}

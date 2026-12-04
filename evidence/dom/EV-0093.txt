@@ -1,0 +1,166 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html
+
+=== VISIBLE TEXT ===
+Personal loan
+Credit officer console
+Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000
+Sign out
+Review queue
+3 awaiting review
+Rule set v1.0 · Refresh
+Awaiting review
+Docs requested
+Decided
+All
+Age ↑	Applicant	Amount	Grade	Status
+31h	Rohan Mehta
+LN-2026-000124 · High risk · Senior	₹8,00,000
+48 mo	C	Under review
+19h	Anjali Desai
+LN-2026-000125 · High risk	₹3,50,000
+48 mo	C	Under review
+7h	Vikram Nair
+LN-2026-000126 · Senior	₹6,50,000
+60 mo	A	Under review
+Rohan Mehta Grade C Under review
+LN-2026-000124 · submitted 3 Dec 2026, 5:01 am · Senior queue · mobile +91 9820011111
+Flagged high risk — grade C. Review obligations and documents carefully.
+Applicant
+Age
+45
+PAN
+BXKPM4471Q Verified
+Identity
+Verified
+Employment
+Self-employed · Mehta Traders
+Tenure with employer
+4 yrs
+Net monthly income
+₹1,20,000
+Existing EMIs
+₹30,000
+Loan request
+Amount
+₹8,00,000
+Tenure
+48 months
+Purpose
+Debt consolidation
+Grid rate (grade C)
+16% p.a.
+Proposed EMI
+₹22,672
+FOIR post-loan
+43%
+Loan-to-income
+0.56×
+Bureau score
+720 · fetched at submission
+Rule evaluation — 0 hard-rule failure(s) · 57 points → grade C · routing: Senior Queue
+Rule	Check	Input	Threshold	Result
+BR-H01	Age at submission	45 yrs	21–60	Pass
+BR-H02	Net monthly income	₹1,20,000	≥ ₹30,000	Pass
+BR-H03	Bureau score	720	≥ 650	Pass
+BR-H04	Default in last 24 months	None	None	Pass
+BR-H05	PAN verified	Verified	Verified	Pass
+BR-H06	Identity verified	Verified	Verified	Pass
+BR-H07	FOIR (post-loan)	43%	≤ 60%	Pass
+Documents
+Identity proof
+identityproof.pdf
+Verified
+Address proof
+addressproof.pdf
+Verified
+Bank statements
+bankstatement.pdf
+Verified
+Income tax returns
+itr.pdf
+Verified
+Activity
+04/12/26, 12:01 pmMeera Iyer escalated to senior queue — Above my limit
+03/12/26, 5:02 amApplicant notified by SMS and email
+03/12/26, 5:02 amRouted to Senior queue — flagged high risk
+03/12/26, 5:02 amRule set v1.0 evaluated — 0 hard-rule failure(s), 57 points, grade C
+Decision — signed in as Rahul Kulkarni
+Outcome
+Choose…
+Approve
+Reject
+Counter-offer
+Request documents
+Notes
+Save decision
+
+=== MAIN HTML ===
+<main>
+<!-- ===== LOGIN ===== -->
+<section id="login" class="login hidden">
+  <div class="card">
+    <h1>Officer sign-in</h1>
+    <p class="lede">Internal system. Access is role-based; your role sets your approval limit.</p>
+    <div class="field"><label for="uid">User ID</label><input id="uid" value="m.iyer" autocomplete="username" style=""></div>
+    <div class="field"><label for="pwd">Password</label><input id="pwd" type="password" value="demo" autocomplete="current-password" style=""><div class="err" id="e-login"></div></div>
+    <button class="btn primary" style="width:100%" onclick="signIn()">Sign in</button>
+    <div class="demo-box">Demo users (password <code>demo</code>):<br><code>m.iyer</code> — Credit Officer, limit ₹5,00,000<br><code>r.kulkarni</code> — Senior Credit Officer, limit ₹15,00,000</div>
+  </div>
+</section>
+
+<!-- ===== CONSOLE ===== -->
+<section id="console" class="">
+  <div class="console-head">
+    <h1>Review queue</h1>
+    <span class="tag pending" id="queueCount">3 awaiting review</span>
+    <span class="hint" style="margin-left:auto">Rule set v1.0 · <button class="btn sm" onclick="refresh()">Refresh</button></span>
+  </div>
+  <div class="console">
+    <div class="card">
+      <div class="qfilters" id="qfilters">
+        <button class="chip" aria-pressed="true" data-f="open" onclick="setFilter('open')">Awaiting review</button>
+        <button class="chip" aria-pressed="false" data-f="docs" onclick="setFilter('docs')">Docs requested</button>
+        <button class="chip" aria-pressed="false" data-f="decided" onclick="setFilter('decided')">Decided</button>
+        <button class="chip" aria-pressed="false" data-f="all" onclick="setFilter('all')">All</button>
+      </div>
+      <table>
+        <thead><tr>
+          <th onclick="setSort('submitted')">Age <span class="arrow" id="s-submitted">↑</span></th>
+          <th>Applicant</th>
+          <th onclick="setSort('amount')">Amount <span class="arrow" id="s-amount"></span></th>
+          <th onclick="setSort('grade')">Grade <span class="arrow" id="s-grade"></span></th>
+          <th>Status</th>
+        </tr></thead>
+        <tbody id="queueBody"><tr class="item sel" onclick="select('LN-2026-000124')"><td>31h</td><td><b>Rohan Mehta</b><br><small>LN-2026-000124 · <span class="tag bad">High risk</span> · <span class="tag pending">Senior</span></small></td><td>₹8,00,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000125')"><td>19h</td><td><b>Anjali Desai</b><br><small>LN-2026-000125 · <span class="tag bad">High risk</span></small></td><td>₹3,50,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000126')"><td>7h</td><td><b>Vikram Nair</b><br><small>LN-2026-000126 · <span class="tag pending">Senior</span></small></td><td>₹6,50,000<br><small>60 mo</small></td><td><span class="tag grade">A</span></td><td><span class="tag warn">Under review</span></td></tr></tbody>
+      </table>
+      <div class="empty hidden" id="queueEmpty">No applications match this filter.</div>
+    </div>
+    <div class="card detail" id="detail">
+    <h2>Rohan Mehta <span class="tag grade">Grade C</span> <span class="tag warn">Under review</span></h2>
+    <div class="sub">LN-2026-000124 · submitted 3 Dec 2026, 5:01 am · Senior queue · mobile +91 9820011111</div>
+    <div class="banner bad">Flagged high risk — grade C. Review obligations and documents carefully.</div>
+    <div class="grid2">
+      <div class="panel"><h3>Applicant</h3><div class="kv"><span>Age</span><span>45</span><span>PAN</span><span>BXKPM4471Q <span class="tag ok">Verified</span></span><span>Identity</span><span><span class="tag ok">Verified</span></span><span>Employment</span><span>Self-employed · Mehta Traders</span><span>Tenure with employer</span><span>4 yrs</span><span>Net monthly income</span><span>₹1,20,000</span><span>Existing EMIs</span><span>₹30,000</span></div></div>
+      <div class="panel"><h3>Loan request</h3><div class="kv"><span>Amount</span><span>₹8,00,000</span><span>Tenure</span><span>48 months</span><span>Purpose</span><span>Debt consolidation</span><span>Grid rate (grade C)</span><span>16% p.a.</span><span>Proposed EMI</span><span>₹22,672</span><span>FOIR post-loan</span><span>43%</span><span>Loan-to-income</span><span>0.56×</span><span>Bureau score</span><span><b>720</b> · fetched at submission</span></div></div>
+    </div>
+    <div class="panel"><h3>Rule evaluation — 0 hard-rule failure(s) · 57 points → grade C · routing: Senior Queue</h3>
+      <table class="rules"><thead><tr><th>Rule</th><th>Check</th><th>Input</th><th>Threshold</th><th>Result</th></tr></thead><tbody>
+      <tr class=""><td>BR-H01</td><td>Age at submission</td><td>45 yrs</td><td>21–60</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H02</td><td>Net monthly income</td><td>₹1,20,000</td><td>≥ ₹30,000</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H03</td><td>Bureau score</td><td>720</td><td>≥ 650</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H04</td><td>Default in last 24 months</td><td>None</td><td>None</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H05</td><td>PAN verified</td><td>Verified</td><td>Verified</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H06</td><td>Identity verified</td><td>Verified</td><td>Verified</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H07</td><td>FOIR (post-loan)</td><td>43%</td><td>≤ 60%</td><td class="pass">Pass</td></tr></tbody></table></div>
+    <div class="grid2">
+      <div class="panel"><h3>Documents</h3><div class="doc"><div class="name">Identity proof<small>identityproof.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Address proof<small>addressproof.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Bank statements<small>bankstatement.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Income tax returns<small>itr.pdf</small></div><span class="tag ok">Verified</span></div></div>
+      <div class="panel"><h3>Activity</h3><ul class="history"><li><time>04/12/26, 12:01 pm</time>Meera Iyer escalated to senior queue — Above my limit</li><li><time>03/12/26, 5:02 am</time>Applicant notified by SMS and email</li><li><time>03/12/26, 5:02 am</time>Routed to Senior queue — flagged high risk</li><li><time>03/12/26, 5:02 am</time>Rule set v1.0 evaluated — 0 hard-rule failure(s), 57 points, grade C</li></ul></div>
+    </div>
+    
+    <div class="panel"><h3>Decision — signed in as Rahul Kulkarni</h3>
+      <div class="decide">
+        <div><label>Outcome</label><select id="dOutcome" onchange="onOutcome()"><option value="">Choose…</option><option value="Approve">Approve</option><option value="Reject">Reject</option><option value="CounterOffer">Counter-offer</option><option value="RequestDocuments">Request documents</option></select></div>
+        <div id="rf" class="hidden"><label id="rfLbl">Reason</label><select id="dReason"><option value="">Select a reason…</option><option value="AGE_OUT_OF_RANGE">Age outside 21–60</option><option value="INCOME_BELOW_MIN">Income below minimum</option><option value="SCORE_BELOW_MIN">Credit score below minimum</option><option value="RECENT_DEFAULT">Recent default on credit report</option><option value="KYC_FAILED">KYC verification failed</option><option value="FOIR_EXCEEDED">Existing obligations too high for this loan</option><option value="NEGATIVE_LIST">Internal policy</option><option value="INCOME_UNVERIFIABLE">Income could not be verified</option><option value="DOCUMENT_INCONSISTENCY">Documents inconsistent with declared details</option><option value="AMOUNT_ABOVE_RISK_APPETITE">Amount above risk appetite for profile</option><option value="OTHER">Other</option></select></div>
+        <div id="cf1" class="hidden"><label>Revised amount (₹, max ₹15,00,000)</label><input id="cAmount" type="number" step="5000" value="480000" style=""></div>
+        <div id="cf2" class="hidden"><label>Revised tenure (months)</label><input id="cTenure" type="number" min="12" max="60" value="48" style=""></div>
+        <div id="df" class="hidden"><label>Document to re-upload</label><select id="dDoc"><option value="IdentityProof">Identity proof</option><option value="AddressProof">Address proof</option><option value="BankStatement">Bank statements</option><option value="ITR">Income tax returns</option></select></div>
+        <div class="full"><label>Notes</label><textarea id="dNotes" placeholder="Visible to auditors; not shown to the applicant." style=""></textarea></div>
+        <div class="full" style="display:flex;gap:10px;align-items:center"><button class="btn primary" onclick="decide('LN-2026-000124')">Save decision</button><span id="dErr" class="err" style="margin:0"></span></div>
+      </div></div></div>
+  </div>
+</section>
+</main>

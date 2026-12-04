@@ -1,0 +1,4495 @@
+[
+  {
+    "evidence_id": "EV-0001",
+    "run_id": "RUN-0001",
+    "charter": "Landing page entry points",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html",
+    "steps": [
+      "Open index.html"
+    ],
+    "observed": {
+      "heading": "Two applications, one set of rules",
+      "links": [
+        {
+          "text": "Apply for a loan",
+          "href": "applicant.html"
+        },
+        {
+          "text": "Credit officer sign-in",
+          "href": "officer.html"
+        }
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0001.png",
+    "dom_snapshot": "evidence/dom/EV-0001.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:06.521Z"
+  },
+  {
+    "evidence_id": "EV-0002",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: starts with 5",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"5876543210\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "5876543210",
+      "mobile_error": "Enter a valid 10-digit mobile number",
+      "otp_screen_visible": false,
+      "otp_sent_to": "",
+      "otp_screen_lede": null,
+      "toast": ""
+    },
+    "screenshot": "evidence/screens/EV-0002.png",
+    "dom_snapshot": "evidence/dom/EV-0002.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:08.783Z"
+  },
+  {
+    "evidence_id": "EV-0003",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: 9 digits",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"987654321\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "987654321",
+      "mobile_error": "Enter a valid 10-digit mobile number",
+      "otp_screen_visible": false,
+      "otp_sent_to": "",
+      "otp_screen_lede": null,
+      "toast": ""
+    },
+    "screenshot": "evidence/screens/EV-0003.png",
+    "dom_snapshot": "evidence/dom/EV-0003.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:10.800Z"
+  },
+  {
+    "evidence_id": "EV-0004",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: starts with 6",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"6000000000\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "6000000000",
+      "mobile_error": "",
+      "otp_screen_visible": true,
+      "otp_sent_to": "+91 6000000000",
+      "otp_screen_lede": "Sent to +91 6000000000. Valid for 5 minutes.",
+      "toast": "OTP sent to +91 6000000000"
+    },
+    "screenshot": "evidence/screens/EV-0004.png",
+    "dom_snapshot": "evidence/dom/EV-0004.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:12.746Z"
+  },
+  {
+    "evidence_id": "EV-0005",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: starts with 9",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "9876543210",
+      "mobile_error": "",
+      "otp_screen_visible": true,
+      "otp_sent_to": "+91 9876543210",
+      "otp_screen_lede": "Sent to +91 9876543210. Valid for 5 minutes.",
+      "toast": "OTP sent to +91 9876543210"
+    },
+    "screenshot": "evidence/screens/EV-0005.png",
+    "dom_snapshot": "evidence/dom/EV-0005.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:14.785Z"
+  },
+  {
+    "evidence_id": "EV-0006",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: contains letters",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"98765abcde\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "98765abcde",
+      "mobile_error": "Enter a valid 10-digit mobile number",
+      "otp_screen_visible": false,
+      "otp_sent_to": "",
+      "otp_screen_lede": null,
+      "toast": ""
+    },
+    "screenshot": "evidence/screens/EV-0006.png",
+    "dom_snapshot": "evidence/dom/EV-0006.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:16.970Z"
+  },
+  {
+    "evidence_id": "EV-0007",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number validation: empty",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"\" and click \"Send OTP\""
+    ],
+    "observed": {
+      "mobile_input": "",
+      "mobile_error": "Enter a valid 10-digit mobile number",
+      "otp_screen_visible": false,
+      "otp_sent_to": "",
+      "otp_screen_lede": null,
+      "toast": ""
+    },
+    "screenshot": "evidence/screens/EV-0007.png",
+    "dom_snapshot": "evidence/dom/EV-0007.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:18.841Z"
+  },
+  {
+    "evidence_id": "EV-0008",
+    "run_id": "RUN-0001",
+    "charter": "Mobile number length cap",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Type \"987654321012\" (12 digits) into mobile field"
+    ],
+    "observed": {
+      "typed": "987654321012",
+      "field_value": "9876543210",
+      "maxlength_attr": "10"
+    },
+    "screenshot": "evidence/screens/EV-0008.png",
+    "dom_snapshot": "evidence/dom/EV-0008.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:20.586Z"
+  },
+  {
+    "evidence_id": "EV-0009",
+    "run_id": "RUN-0001",
+    "charter": "Wrong OTP attempt 1",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "attempt": 1,
+      "otp_error": "Incorrect OTP (2 attempts left)",
+      "still_on_otp_screen": true
+    },
+    "screenshot": "evidence/screens/EV-0009.png",
+    "dom_snapshot": "evidence/dom/EV-0009.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:22.334Z"
+  },
+  {
+    "evidence_id": "EV-0010",
+    "run_id": "RUN-0001",
+    "charter": "Wrong OTP attempt 2",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "attempt": 2,
+      "otp_error": "Incorrect OTP (1 attempt left)",
+      "still_on_otp_screen": true
+    },
+    "screenshot": "evidence/screens/EV-0010.png",
+    "dom_snapshot": "evidence/dom/EV-0010.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:22.478Z"
+  },
+  {
+    "evidence_id": "EV-0011",
+    "run_id": "RUN-0001",
+    "charter": "Wrong OTP attempt 3",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "attempt": 3,
+      "otp_error": "Too many attempts. Try again after 15 minutes.",
+      "still_on_otp_screen": true
+    },
+    "screenshot": "evidence/screens/EV-0011.png",
+    "dom_snapshot": "evidence/dom/EV-0011.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:22.592Z"
+  },
+  {
+    "evidence_id": "EV-0012",
+    "run_id": "RUN-0001",
+    "charter": "Correct OTP after 3 wrong attempts",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "otp_entered_is_demo_otp": true,
+      "otp_error": "Too many attempts. Try again after 15 minutes.",
+      "still_on_otp_screen": true,
+      "app_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0012.png",
+    "dom_snapshot": "evidence/dom/EV-0012.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:22.758Z"
+  },
+  {
+    "evidence_id": "EV-0013",
+    "run_id": "RUN-0001",
+    "charter": "Resend OTP after lockout, then correct OTP",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Click \"Resend OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "otp_error": "",
+      "app_visible": true,
+      "signed_in_as": "+91 9876543210",
+      "toast": "OTP sent to +91 9876543210"
+    },
+    "screenshot": "evidence/screens/EV-0013.png",
+    "dom_snapshot": "evidence/dom/EV-0013.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:23.154Z"
+  },
+  {
+    "evidence_id": "EV-0014",
+    "run_id": "RUN-0001",
+    "charter": "Lockout after \"Change number\" and re-sending OTP to the same number",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Enter OTP \"000000\" and click \"Verify and continue\"",
+      "Click \"Change number\"",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "otp_error": "",
+      "app_visible": true
+    },
+    "screenshot": "evidence/screens/EV-0014.png",
+    "dom_snapshot": "evidence/dom/EV-0014.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:25.221Z"
+  },
+  {
+    "evidence_id": "EV-0015",
+    "run_id": "RUN-0001",
+    "charter": "Correct OTP for a number with no application",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "app_visible": true,
+      "heading": "Tell us about yourself",
+      "user_bar": "+91 9876543210",
+      "mobile_field_value": "+91 9876543210",
+      "mobile_field_disabled": true
+    },
+    "screenshot": "evidence/screens/EV-0015.png",
+    "dom_snapshot": "evidence/dom/EV-0015.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:27.124Z"
+  },
+  {
+    "evidence_id": "EV-0016",
+    "run_id": "RUN-0001",
+    "charter": "Session survives reload",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Reload the page"
+    ],
+    "observed": {
+      "form_visible_after_reload": true,
+      "login_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0016.png",
+    "dom_snapshot": "evidence/dom/EV-0016.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:27.387Z"
+  },
+  {
+    "evidence_id": "EV-0017",
+    "run_id": "RUN-0001",
+    "charter": "Sign out",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Reload the page",
+      "Click \"Sign out\""
+    ],
+    "observed": {
+      "login_visible": true,
+      "form_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0017.png",
+    "dom_snapshot": "evidence/dom/EV-0017.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 18,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:27.644Z"
+  },
+  {
+    "evidence_id": "EV-0018",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: all required fields empty",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding name=\"\", dob=\"\", pan=\"\", addr=\"\", income=\"\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "field_errors": {
+        "name": "Enter your name as it appears on your PAN",
+        "dob": "Enter your date of birth",
+        "pan": "Enter PAN in the format ABCDE1234F",
+        "addr": "Enter your current address",
+        "income": "Enter your net monthly income"
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "name": "true",
+        "dob": "true",
+        "pan": "true",
+        "addr": "true",
+        "income": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0018.png",
+    "dom_snapshot": "evidence/dom/EV-0018.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:29.547Z"
+  },
+  {
+    "evidence_id": "EV-0019",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: name of spaces only",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding name=\"    \"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "name": "    "
+      },
+      "field_errors": {
+        "name": "Enter your name as it appears on your PAN",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "name": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0019.png",
+    "dom_snapshot": "evidence/dom/EV-0019.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:31.637Z"
+  },
+  {
+    "evidence_id": "EV-0020",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: age 20 (turns 21 tomorrow)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding dob=\"2005-12-05\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "dob": "2005-12-05"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "Applicants must be between 21 and 60 years old",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "dob": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0020.png",
+    "dom_snapshot": "evidence/dom/EV-0020.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:33.418Z"
+  },
+  {
+    "evidence_id": "EV-0021",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: age exactly 21 today",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding dob=\"2005-12-04\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "dob": "2005-12-04"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {
+        "dob": "false"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0021.png",
+    "dom_snapshot": "evidence/dom/EV-0021.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:35.291Z"
+  },
+  {
+    "evidence_id": "EV-0022",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: age 60 (turns 61 tomorrow)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding dob=\"1965-12-05\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "dob": "1965-12-05"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {
+        "dob": "false"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0022.png",
+    "dom_snapshot": "evidence/dom/EV-0022.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:36.974Z"
+  },
+  {
+    "evidence_id": "EV-0023",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: age exactly 61 today",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding dob=\"1965-12-04\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "dob": "1965-12-04"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "Applicants must be between 21 and 60 years old",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "dob": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0023.png",
+    "dom_snapshot": "evidence/dom/EV-0023.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:38.752Z"
+  },
+  {
+    "evidence_id": "EV-0024",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: date of birth in the future",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding dob=\"2030-01-01\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "dob": "2030-01-01"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "Applicants must be between 21 and 60 years old",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "dob": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0024.png",
+    "dom_snapshot": "evidence/dom/EV-0024.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:40.524Z"
+  },
+  {
+    "evidence_id": "EV-0025",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: PAN \"ABCDE12345\"",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"ABCDE12345\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "pan": "ABCDE12345"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "Enter PAN in the format ABCDE1234F",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "pan": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0025.png",
+    "dom_snapshot": "evidence/dom/EV-0025.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:44.183Z"
+  },
+  {
+    "evidence_id": "EV-0026",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: PAN \"ABCD1234F\"",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"ABCD1234F\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "pan": "ABCD1234F"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "Enter PAN in the format ABCDE1234F",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "pan": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0026.png",
+    "dom_snapshot": "evidence/dom/EV-0026.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:46.237Z"
+  },
+  {
+    "evidence_id": "EV-0027",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: PAN lowercase \"abcde1234f\"",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"abcde1234f\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "pan": "abcde1234f"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {
+        "pan": "false"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0027.png",
+    "dom_snapshot": "evidence/dom/EV-0027.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:47.949Z"
+  },
+  {
+    "evidence_id": "EV-0028",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: income 0",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"0\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "income": "0"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": "Enter your net monthly income"
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "income": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0028.png",
+    "dom_snapshot": "evidence/dom/EV-0028.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:49.724Z"
+  },
+  {
+    "evidence_id": "EV-0029",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: income -5000",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"-5000\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "income": "-5000"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": "Enter your net monthly income"
+      },
+      "advanced_to_step2": false,
+      "aria_invalid": {
+        "income": "true"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0029.png",
+    "dom_snapshot": "evidence/dom/EV-0029.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:51.361Z"
+  },
+  {
+    "evidence_id": "EV-0030",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: income 1",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"1\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "income": "1"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {
+        "income": "false"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0030.png",
+    "dom_snapshot": "evidence/dom/EV-0030.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:53.102Z"
+  },
+  {
+    "evidence_id": "EV-0031",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: employer empty",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding employer=\"\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "employer": ""
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {}
+    },
+    "screenshot": "evidence/screens/EV-0031.png",
+    "dom_snapshot": "evidence/dom/EV-0031.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:54.884Z"
+  },
+  {
+    "evidence_id": "EV-0032",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: years with employer -3",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding years=\"-3\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "years": "-3"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {}
+    },
+    "screenshot": "evidence/screens/EV-0032.png",
+    "dom_snapshot": "evidence/dom/EV-0032.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:30:58.587Z"
+  },
+  {
+    "evidence_id": "EV-0033",
+    "run_id": "RUN-0001",
+    "charter": "Step 1 validation: existing EMIs -5000",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding emi0=\"-5000\"",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "inputs": {
+        "emi0": "-5000"
+      },
+      "field_errors": {
+        "name": "",
+        "dob": "",
+        "pan": "",
+        "addr": "",
+        "income": ""
+      },
+      "advanced_to_step2": true,
+      "aria_invalid": {}
+    },
+    "screenshot": "evidence/screens/EV-0033.png",
+    "dom_snapshot": "evidence/dom/EV-0033.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:00.277Z"
+  },
+  {
+    "evidence_id": "EV-0034",
+    "run_id": "RUN-0001",
+    "charter": "Review page with existing EMIs -5000",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding emi0=\"-5000\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3"
+    ],
+    "observed": {
+      "review": "Name\nPriya Sharma\nDate of birth\n12/3/1994\nPAN\nABCDE1234F\nMobile\n+91 9876543210\nEmployment\nSalaried · Meridian Software Pvt Ltd\nNet monthly income\n₹80,000\nExisting EMIs\n₹-5,000\nLoan amount\n₹3,00,000\nTenure\n36 months\nPurpose\nHome renovation\nIndicative EMI\n₹10,181 / month\nDocuments\n4 uploaded"
+    },
+    "screenshot": "evidence/screens/EV-0034.png",
+    "dom_snapshot": "evidence/dom/EV-0034.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:00.610Z"
+  },
+  {
+    "evidence_id": "EV-0035",
+    "run_id": "RUN-0001",
+    "charter": "PAN length cap",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Type \"ABCDE1234FGH\" into PAN"
+    ],
+    "observed": {
+      "typed": "ABCDE1234FGH",
+      "field_value": "ABCDE1234F",
+      "maxlength_attr": "10"
+    },
+    "screenshot": "evidence/screens/EV-0035.png",
+    "dom_snapshot": "evidence/dom/EV-0035.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:02.433Z"
+  },
+  {
+    "evidence_id": "EV-0036",
+    "run_id": "RUN-0001",
+    "charter": "Employment type changes labels",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Select employment type \"Self-employed\""
+    ],
+    "observed": {
+      "employer_label": "Business name",
+      "years_label": "Years in business"
+    },
+    "screenshot": "evidence/screens/EV-0036.png",
+    "dom_snapshot": "evidence/dom/EV-0036.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:04.195Z"
+  },
+  {
+    "evidence_id": "EV-0037",
+    "run_id": "RUN-0001",
+    "charter": "Employment type changes labels back",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Select employment type \"Self-employed\"",
+      "Select employment type \"Salaried\""
+    ],
+    "observed": {
+      "employer_label": "Employer",
+      "years_label": "Years with employer"
+    },
+    "screenshot": "evidence/screens/EV-0037.png",
+    "dom_snapshot": "evidence/dom/EV-0037.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:04.299Z"
+  },
+  {
+    "evidence_id": "EV-0038",
+    "run_id": "RUN-0001",
+    "charter": "Loan sliders default state",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1"
+    ],
+    "observed": {
+      "slider_attributes": [
+        {
+          "id": "amount",
+          "min": "50000",
+          "max": "1500000",
+          "step": "5000",
+          "value": "300000"
+        },
+        {
+          "id": "tenure",
+          "min": "12",
+          "max": "60",
+          "step": "1",
+          "value": "36"
+        }
+      ],
+      "amount_label": "₹3,00,000",
+      "tenure_label": "36 months",
+      "emi": "₹10,181",
+      "rate": "13.5%",
+      "foir": "19%",
+      "eligibility": "Likely eligible\nBased on your declared income and EMIs. This is an indication, not a decision.",
+      "purposes": [
+        "Home renovation",
+        "Medical",
+        "Education",
+        "Wedding",
+        "Travel",
+        "Debt consolidation",
+        "Other"
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0038.png",
+    "dom_snapshot": "evidence/dom/EV-0038.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.050Z"
+  },
+  {
+    "evidence_id": "EV-0039",
+    "run_id": "RUN-0001",
+    "charter": "Loan sliders out of range (2000000, 6)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6"
+    ],
+    "observed": {
+      "requested_amount": 2000000,
+      "requested_tenure": 6,
+      "amount_value": "1500000",
+      "amount_label": "₹15,00,000",
+      "tenure_value": "12",
+      "tenure_label": "12 months"
+    },
+    "screenshot": "evidence/screens/EV-0039.png",
+    "dom_snapshot": "evidence/dom/EV-0039.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.135Z"
+  },
+  {
+    "evidence_id": "EV-0040",
+    "run_id": "RUN-0001",
+    "charter": "Loan sliders out of range (10000, 100)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100"
+    ],
+    "observed": {
+      "requested_amount": 10000,
+      "requested_tenure": 100,
+      "amount_value": "50000",
+      "amount_label": "₹50,000",
+      "tenure_value": "60",
+      "tenure_label": "60 months"
+    },
+    "screenshot": "evidence/screens/EV-0040.png",
+    "dom_snapshot": "evidence/dom/EV-0040.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.224Z"
+  },
+  {
+    "evidence_id": "EV-0041",
+    "run_id": "RUN-0001",
+    "charter": "Indicative rate at tenure 24",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24"
+    ],
+    "observed": {
+      "tenure": 24,
+      "rate_label": "13%",
+      "emi": "₹14,263"
+    },
+    "screenshot": "evidence/screens/EV-0041.png",
+    "dom_snapshot": "evidence/dom/EV-0041.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.301Z"
+  },
+  {
+    "evidence_id": "EV-0042",
+    "run_id": "RUN-0001",
+    "charter": "Indicative rate at tenure 25",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25"
+    ],
+    "observed": {
+      "tenure": 25,
+      "rate_label": "13.5%",
+      "emi": "₹13,833"
+    },
+    "screenshot": "evidence/screens/EV-0042.png",
+    "dom_snapshot": "evidence/dom/EV-0042.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.379Z"
+  },
+  {
+    "evidence_id": "EV-0043",
+    "run_id": "RUN-0001",
+    "charter": "Indicative rate at tenure 48",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48"
+    ],
+    "observed": {
+      "tenure": 48,
+      "rate_label": "13.5%",
+      "emi": "₹8,123"
+    },
+    "screenshot": "evidence/screens/EV-0043.png",
+    "dom_snapshot": "evidence/dom/EV-0043.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.496Z"
+  },
+  {
+    "evidence_id": "EV-0044",
+    "run_id": "RUN-0001",
+    "charter": "Indicative rate at tenure 49",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48",
+      "Set amount slider to 300000",
+      "Set tenure slider to 49"
+    ],
+    "observed": {
+      "tenure": 49,
+      "rate_label": "14%",
+      "emi": "₹8,073"
+    },
+    "screenshot": "evidence/screens/EV-0044.png",
+    "dom_snapshot": "evidence/dom/EV-0044.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.546Z"
+  },
+  {
+    "evidence_id": "EV-0045",
+    "run_id": "RUN-0001",
+    "charter": "Eligibility hint: low FOIR",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48",
+      "Set amount slider to 300000",
+      "Set tenure slider to 49",
+      "Set amount slider to 300000",
+      "Set tenure slider to 36"
+    ],
+    "observed": {
+      "income": 80000,
+      "existing_emis": 5000,
+      "amount": 300000,
+      "tenure": 36,
+      "emi": "₹10,181",
+      "foir": "19%",
+      "eligibility": "Likely eligible\nBased on your declared income and EMIs. This is an indication, not a decision.",
+      "eligibility_class": "elig ok"
+    },
+    "screenshot": "evidence/screens/EV-0045.png",
+    "dom_snapshot": "evidence/dom/EV-0045.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.645Z"
+  },
+  {
+    "evidence_id": "EV-0046",
+    "run_id": "RUN-0001",
+    "charter": "Eligibility hint: mid FOIR",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48",
+      "Set amount slider to 300000",
+      "Set tenure slider to 49",
+      "Set amount slider to 300000",
+      "Set tenure slider to 36",
+      "Set amount slider to 1000000",
+      "Set tenure slider to 36"
+    ],
+    "observed": {
+      "income": 80000,
+      "existing_emis": 5000,
+      "amount": 1000000,
+      "tenure": 36,
+      "emi": "₹33,935",
+      "foir": "49%",
+      "eligibility": "Borderline\nConsider a lower amount or a longer tenure. This is an indication, not a decision.",
+      "eligibility_class": "elig warn"
+    },
+    "screenshot": "evidence/screens/EV-0046.png",
+    "dom_snapshot": "evidence/dom/EV-0046.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.723Z"
+  },
+  {
+    "evidence_id": "EV-0047",
+    "run_id": "RUN-0001",
+    "charter": "Eligibility hint: high FOIR",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48",
+      "Set amount slider to 300000",
+      "Set tenure slider to 49",
+      "Set amount slider to 300000",
+      "Set tenure slider to 36",
+      "Set amount slider to 1000000",
+      "Set tenure slider to 36",
+      "Set amount slider to 1500000",
+      "Set tenure slider to 12"
+    ],
+    "observed": {
+      "income": 80000,
+      "existing_emis": 5000,
+      "amount": 1500000,
+      "tenure": 12,
+      "emi": "₹1,33,976",
+      "foir": "174%",
+      "eligibility": "Unlikely to be approved at this amount\nEMIs would exceed 60% of your income. You can still submit.",
+      "eligibility_class": "elig bad"
+    },
+    "screenshot": "evidence/screens/EV-0047.png",
+    "dom_snapshot": "evidence/dom/EV-0047.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.792Z"
+  },
+  {
+    "evidence_id": "EV-0048",
+    "run_id": "RUN-0001",
+    "charter": "Back from step 2 keeps step 1 values",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 2000000",
+      "Set tenure slider to 6",
+      "Set amount slider to 10000",
+      "Set tenure slider to 100",
+      "Set amount slider to 300000",
+      "Set tenure slider to 24",
+      "Set amount slider to 300000",
+      "Set tenure slider to 25",
+      "Set amount slider to 300000",
+      "Set tenure slider to 48",
+      "Set amount slider to 300000",
+      "Set tenure slider to 49",
+      "Set amount slider to 300000",
+      "Set tenure slider to 36",
+      "Set amount slider to 1000000",
+      "Set tenure slider to 36",
+      "Set amount slider to 1500000",
+      "Set tenure slider to 12",
+      "Click \"Back\" on step 2"
+    ],
+    "observed": {
+      "step1_visible": true,
+      "name": "Priya Sharma",
+      "income": "80000",
+      "saved_indicator": "Saved ✓"
+    },
+    "screenshot": "evidence/screens/EV-0048.png",
+    "dom_snapshot": "evidence/dom/EV-0048.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:06.950Z"
+  },
+  {
+    "evidence_id": "EV-0049",
+    "run_id": "RUN-0001",
+    "charter": "Documents list for Salaried",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2"
+    ],
+    "observed": {
+      "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload",
+      "lede": "PDF, JPG or PNG, up to 5 MB each. Tap \"Upload\" to simulate a file upload."
+    },
+    "screenshot": "evidence/screens/EV-0049.png",
+    "dom_snapshot": "evidence/dom/EV-0049.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:08.779Z"
+  },
+  {
+    "evidence_id": "EV-0050",
+    "run_id": "RUN-0001",
+    "charter": "Continue with no documents uploaded",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3"
+    ],
+    "observed": {
+      "docs_error": "Upload all required documents to continue.",
+      "still_on_step3": true
+    },
+    "screenshot": "evidence/screens/EV-0050.png",
+    "dom_snapshot": "evidence/dom/EV-0050.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:08.887Z"
+  },
+  {
+    "evidence_id": "EV-0051",
+    "run_id": "RUN-0001",
+    "charter": "Upload one document",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3",
+      "Click \"Upload\" on the first document"
+    ],
+    "observed": {
+      "docs": "Identity proof\nPAN card or passport\nidentityproof.pdf\nRemove\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload",
+      "toast": "Uploaded identityproof.pdf (2.1 MB)",
+      "docs_error": ""
+    },
+    "screenshot": "evidence/screens/EV-0051.png",
+    "dom_snapshot": "evidence/dom/EV-0051.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:09.007Z"
+  },
+  {
+    "evidence_id": "EV-0052",
+    "run_id": "RUN-0001",
+    "charter": "Continue with 1 of 4 documents uploaded",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3",
+      "Click \"Upload\" on the first document",
+      "Click \"Continue\" on step 3"
+    ],
+    "observed": {
+      "docs_error": "Upload all required documents to continue.",
+      "still_on_step3": true
+    },
+    "screenshot": "evidence/screens/EV-0052.png",
+    "dom_snapshot": "evidence/dom/EV-0052.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:09.091Z"
+  },
+  {
+    "evidence_id": "EV-0053",
+    "run_id": "RUN-0001",
+    "charter": "Remove an uploaded document",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3",
+      "Click \"Upload\" on the first document",
+      "Click \"Continue\" on step 3",
+      "Click \"Remove\" on the uploaded document"
+    ],
+    "observed": {
+      "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload"
+    },
+    "screenshot": "evidence/screens/EV-0053.png",
+    "dom_snapshot": "evidence/dom/EV-0053.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:09.178Z"
+  },
+  {
+    "evidence_id": "EV-0054",
+    "run_id": "RUN-0001",
+    "charter": "Documents after switching to Self-employed (all 4 had been uploaded as Salaried)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3",
+      "Click \"Upload\" on the first document",
+      "Click \"Continue\" on step 3",
+      "Click \"Remove\" on the uploaded document",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Back\" to step 2",
+      "Click \"Back\" to step 1",
+      "Change employment type to \"Self-employed\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2"
+    ],
+    "observed": {
+      "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nIncome tax returns\nLast 2 years\nRequired\nUpload"
+    },
+    "screenshot": "evidence/screens/EV-0054.png",
+    "dom_snapshot": "evidence/dom/EV-0054.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:09.576Z"
+  },
+  {
+    "evidence_id": "EV-0055",
+    "run_id": "RUN-0001",
+    "charter": "Submit without bureau consent",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Continue\" on step 3",
+      "Click \"Upload\" on the first document",
+      "Click \"Continue\" on step 3",
+      "Click \"Remove\" on the uploaded document",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Back\" to step 2",
+      "Click \"Back\" to step 1",
+      "Change employment type to \"Self-employed\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Click \"Submit application\" without ticking consent"
+    ],
+    "observed": {
+      "still_on_step4": true,
+      "consent_box_class": "consent flag",
+      "consent_text": "I authorise the lender to obtain my credit report from a credit bureau to assess this application, and I have read the privacy notice. This is required to proceed.",
+      "tracker_visible": false,
+      "review": "Name\nPriya Sharma\nDate of birth\n12/3/1994\nPAN\nABCDE1234F\nMobile\n+91 9876543210\nEmployment\nSelf-employed · Meridian Software Pvt Ltd\nNet monthly income\n₹80,000\nExisting EMIs\n₹5,000\nLoan amount\n₹3,00,000\nTenure\n36 months\nPurpose\nHome renovation\nIndicative EMI\n₹10,181 / month\nDocuments\n4 uploaded"
+    },
+    "screenshot": "evidence/screens/EV-0055.png",
+    "dom_snapshot": "evidence/dom/EV-0055.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:09.887Z"
+  },
+  {
+    "evidence_id": "EV-0056",
+    "run_id": "RUN-0001",
+    "charter": "Submit: income 80000, EMIs 5000, 300000 over 36 months, PAN ABCDE1234F",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000001\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {},
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Approved",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "A"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0056.png",
+    "dom_snapshot": "evidence/dom/EV-0056.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:12.223Z"
+  },
+  {
+    "evidence_id": "EV-0057",
+    "run_id": "RUN-0001",
+    "charter": "Submit: PAN ending in Z",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000002\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"ABCDE1234Z\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "pan": "ABCDE1234Z"
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Credit score below minimum. You can request a copy of the decision details from support.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": true,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Rejected",
+        "reason": "SCORE_BELOW_MIN",
+        "queue": "Officer",
+        "grade": "B"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0057.png",
+    "dom_snapshot": "evidence/dom/EV-0057.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:14.486Z"
+  },
+  {
+    "evidence_id": "EV-0058",
+    "run_id": "RUN-0001",
+    "charter": "Second application after a rejection",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000002\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"ABCDE1234Z\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Click \"Start a new application\"",
+      "Fill step 1 (Personal & KYC) with defaults",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000129",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "Application submitted — reference LN-2026-000129 sent by SMS and email",
+      "start_new_button_visible": false,
+      "earlier_applications": "Earlier applications\nLN-2026-000128 · ₹3,00,000 · Rejected"
+    },
+    "screenshot": "evidence/screens/EV-0058.png",
+    "dom_snapshot": "evidence/dom/EV-0058.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:15.106Z"
+  },
+  {
+    "evidence_id": "EV-0059",
+    "run_id": "RUN-0001",
+    "charter": "Submit: PAN ending in X",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000003\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding pan=\"ABCDE1234X\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "pan": "ABCDE1234X"
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Recent default on credit report. You can request a copy of the decision details from support.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": true,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Rejected",
+        "reason": "RECENT_DEFAULT",
+        "queue": "Officer",
+        "grade": "A"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0059.png",
+    "dom_snapshot": "evidence/dom/EV-0059.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:17.257Z"
+  },
+  {
+    "evidence_id": "EV-0060",
+    "run_id": "RUN-0001",
+    "charter": "Submit: Salaried income 19999",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000004\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"19999\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "income": "19999",
+        "emi0": "0",
+        "amount": 50000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Income below minimum. You can request a copy of the decision details from support.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": true,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Rejected",
+        "reason": "INCOME_BELOW_MIN",
+        "queue": "Officer",
+        "grade": "B"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0060.png",
+    "dom_snapshot": "evidence/dom/EV-0060.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:19.314Z"
+  },
+  {
+    "evidence_id": "EV-0061",
+    "run_id": "RUN-0001",
+    "charter": "Submit: Salaried income 20000",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "income": "20000",
+        "emi0": "0",
+        "amount": 50000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "UnderReview",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "B"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0061.png",
+    "dom_snapshot": "evidence/dom/EV-0061.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:21.430Z"
+  },
+  {
+    "evidence_id": "EV-0062",
+    "run_id": "RUN-0001",
+    "charter": "Applicant submission appears in officer console",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\"",
+      "Select application of \"Priya Sharma\" in the queue"
+    ],
+    "observed": {
+      "header": "Priya Sharma Grade B Under review",
+      "sub": "LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Officer queue · mobile +91 9000000005",
+      "documents": "Documents\nIdentity proof\nidentityproof.pdf\nPending\nVerify\nAddress proof\naddressproof.pdf\nPending\nVerify\nBank statements\nbankstatement.pdf\nPending\nVerify\nLatest salary slip\nsalaryslip.pdf\nPending\nVerify",
+      "rules": "Rule\tCheck\tInput\tThreshold\tResult\nBR-H01\tAge at submission\t32 yrs\t21–60\tPass\nBR-H02\tNet monthly income\t₹20,000\t≥ ₹20,000\tPass\nBR-H03\tBureau score\t683\t≥ 650\tPass\nBR-H04\tDefault in last 24 months\tNone\tNone\tPass\nBR-H05\tPAN verified\tVerified\tVerified\tPass\nBR-H06\tIdentity verified\tVerified\tVerified\tPass\nBR-H07\tFOIR (post-loan)\t6%\t≤ 60%\tPass"
+    },
+    "screenshot": "evidence/screens/EV-0062.png",
+    "dom_snapshot": "evidence/dom/EV-0062.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:22.305Z"
+  },
+  {
+    "evidence_id": "EV-0063",
+    "run_id": "RUN-0001",
+    "charter": "Approve with documents still pending",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\"",
+      "Select application of \"Priya Sharma\" in the queue",
+      "Choose outcome \"Approve\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": null,
+      "decision_error": "Verify all documents before approving.",
+      "toast": "",
+      "header": "Priya Sharma Grade B Under review"
+    },
+    "screenshot": "evidence/screens/EV-0063.png",
+    "dom_snapshot": "evidence/dom/EV-0063.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:22.472Z"
+  },
+  {
+    "evidence_id": "EV-0064",
+    "run_id": "RUN-0001",
+    "charter": "Verify documents",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\"",
+      "Select application of \"Priya Sharma\" in the queue",
+      "Choose outcome \"Approve\" and click \"Save decision\"",
+      "Click \"Verify\" on all 4 pending documents"
+    ],
+    "observed": {
+      "documents": "Documents\nIdentity proof\nidentityproof.pdf\nVerified\nAddress proof\naddressproof.pdf\nVerified\nBank statements\nbankstatement.pdf\nVerified\nLatest salary slip\nsalaryslip.pdf\nVerified"
+    },
+    "screenshot": "evidence/screens/EV-0064.png",
+    "dom_snapshot": "evidence/dom/EV-0064.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:22.863Z"
+  },
+  {
+    "evidence_id": "EV-0065",
+    "run_id": "RUN-0001",
+    "charter": "Approve after all documents verified",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\"",
+      "Select application of \"Priya Sharma\" in the queue",
+      "Choose outcome \"Approve\" and click \"Save decision\"",
+      "Click \"Verify\" on all 4 pending documents",
+      "Choose outcome \"Approve\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Approved.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Priya Sharma Grade B Approved",
+      "decision_panel_present": false
+    },
+    "screenshot": "evidence/screens/EV-0065.png",
+    "dom_snapshot": "evidence/dom/EV-0065.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:23.078Z"
+  },
+  {
+    "evidence_id": "EV-0066",
+    "run_id": "RUN-0001",
+    "charter": "Applicant sees officer approval",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000005\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"20000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\"",
+      "Select application of \"Priya Sharma\" in the queue",
+      "Choose outcome \"Approve\" and click \"Save decision\"",
+      "Click \"Verify\" on all 4 pending documents",
+      "Choose outcome \"Approve\" and click \"Save decision\"",
+      "Open applicant.html in the same browser (applicant still signed in)"
+    ],
+    "observed": {
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹50,000 over 60 months at 14% p.a. — EMI ₹1,163. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0066.png",
+    "dom_snapshot": "evidence/dom/EV-0066.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 18,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:23.176Z"
+  },
+  {
+    "evidence_id": "EV-0067",
+    "run_id": "RUN-0001",
+    "charter": "Submit: Self-employed income 29999",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000006\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding emp=\"SelfEmployed\", employer=\"Sharma Traders\", income=\"29999\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "emp": "SelfEmployed",
+        "employer": "Sharma Traders",
+        "income": "29999",
+        "emi0": "0",
+        "amount": 50000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Income below minimum. You can request a copy of the decision details from support.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": true,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Rejected",
+        "reason": "INCOME_BELOW_MIN",
+        "queue": "Officer",
+        "grade": "B"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0067.png",
+    "dom_snapshot": "evidence/dom/EV-0067.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:25.249Z"
+  },
+  {
+    "evidence_id": "EV-0068",
+    "run_id": "RUN-0001",
+    "charter": "Submit: Self-employed income 30000",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000007\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding emp=\"SelfEmployed\", employer=\"Sharma Traders\", income=\"30000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 50000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "emp": "SelfEmployed",
+        "employer": "Sharma Traders",
+        "income": "30000",
+        "emi0": "0",
+        "amount": 50000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "UnderReview",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "B"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0068.png",
+    "dom_snapshot": "evidence/dom/EV-0068.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:27.388Z"
+  },
+  {
+    "evidence_id": "EV-0069",
+    "run_id": "RUN-0001",
+    "charter": "Submit: FOIR above 60% (income 30000, EMIs 15000, 500000 over 12 months)",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000008\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"30000\", emi0=\"15000\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 500000",
+      "Set tenure slider to 12",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "income": "30000",
+        "emi0": "15000",
+        "amount": 500000,
+        "tenure": 12
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Existing obligations too high for this loan. You can request a copy of the decision details from support.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": true,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Rejected",
+        "reason": "FOIR_EXCEEDED",
+        "queue": "Officer",
+        "grade": "D"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0069.png",
+    "dom_snapshot": "evidence/dom/EV-0069.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:29.451Z"
+  },
+  {
+    "evidence_id": "EV-0070",
+    "run_id": "RUN-0001",
+    "charter": "Submit: income 200000, 500000 over 60 months",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000009\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"200000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 500000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "income": "200000",
+        "emi0": "0",
+        "amount": 500000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹5,00,000 over 60 months at 12.5% p.a. — EMI ₹11,249. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Approved",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "A"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0070.png",
+    "dom_snapshot": "evidence/dom/EV-0070.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:31.524Z"
+  },
+  {
+    "evidence_id": "EV-0071",
+    "run_id": "RUN-0001",
+    "charter": "Submit: income 200000, 505000 over 60 months",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000010\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"200000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 505000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "income": "200000",
+        "emi0": "0",
+        "amount": 505000,
+        "tenure": 60
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "UnderReview",
+        "reason": null,
+        "queue": "Senior",
+        "grade": "A"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0071.png",
+    "dom_snapshot": "evidence/dom/EV-0071.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:33.656Z"
+  },
+  {
+    "evidence_id": "EV-0072",
+    "run_id": "RUN-0001",
+    "charter": "Application above 500000 in officer queue",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000010\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding income=\"200000\", emi0=\"0\"",
+      "Click \"Continue\" on step 1",
+      "Set amount slider to 505000",
+      "Set tenure slider to 60",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Priya Sharma\" in the queue"
+    ],
+    "observed": {
+      "queue_row": "<1h\tPriya Sharma\nLN-2026-000128 · Senior\t₹5,05,000\n60 mo\tA\tUnder review",
+      "sub": "LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Senior queue · mobile +91 9000000010",
+      "banner": "Requested amount ₹5,05,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.",
+      "outcome_options": [
+        {
+          "value": "",
+          "label": "Choose…",
+          "disabled": false
+        },
+        {
+          "value": "Approve",
+          "label": "Approve",
+          "disabled": true
+        },
+        {
+          "value": "Reject",
+          "label": "Reject",
+          "disabled": false
+        },
+        {
+          "value": "CounterOffer",
+          "label": "Counter-offer",
+          "disabled": true
+        },
+        {
+          "value": "RequestDocuments",
+          "label": "Request documents",
+          "disabled": false
+        },
+        {
+          "value": "Escalate",
+          "label": "Escalate to senior officer",
+          "disabled": false
+        }
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0072.png",
+    "dom_snapshot": "evidence/dom/EV-0072.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:34.149Z"
+  },
+  {
+    "evidence_id": "EV-0073",
+    "run_id": "RUN-0001",
+    "charter": "Submit: name containing HTML markup",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000011\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding name=\"<i id=\"xss-probe\">Probe</i> Sharma\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\""
+    ],
+    "observed": {
+      "inputs": {
+        "name": "<i id=\"xss-probe\">Probe</i> Sharma"
+      },
+      "reference": "LN-2026-000128",
+      "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000128",
+        "status": "Approved",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "A"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0073.png",
+    "dom_snapshot": "evidence/dom/EV-0073.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:36.368Z"
+  },
+  {
+    "evidence_id": "EV-0074",
+    "run_id": "RUN-0001",
+    "charter": "Applicant name with HTML markup shown in officer queue",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9000000011\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding name=\"<i id=\"xss-probe\">Probe</i> Sharma\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3",
+      "Tick bureau consent and click \"Submit application\"",
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"all\""
+    ],
+    "observed": {
+      "probe_element_rendered": true,
+      "rendered_tag": "I",
+      "queue_text_for_row": "<1h\tProbe Sharma\nLN-2026-000128\t₹3,00,000\n36 mo\tA\tApproved"
+    },
+    "screenshot": "evidence/screens/EV-0074.png",
+    "dom_snapshot": "evidence/dom/EV-0074.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:36.733Z"
+  },
+  {
+    "evidence_id": "EV-0075",
+    "run_id": "RUN-0001",
+    "charter": "Applicant name with HTML markup on review page",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Fill step 1 (Personal & KYC) with defaults, overriding name=\"<i id=\"xss-probe\">Probe</i> Sharma\"",
+      "Click \"Continue\" on step 1",
+      "Click \"Continue\" on step 2",
+      "Click \"Upload\" on all 4 required documents",
+      "Click \"Continue\" on step 3"
+    ],
+    "observed": {
+      "probe_element_rendered": true,
+      "review_name_text": "Probe Sharma"
+    },
+    "screenshot": "evidence/screens/EV-0075.png",
+    "dom_snapshot": "evidence/dom/EV-0075.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:38.628Z"
+  },
+  {
+    "evidence_id": "EV-0076",
+    "run_id": "RUN-0001",
+    "charter": "Sign in with a number that has an application under review",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9820011111\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000124",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:01 am\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+      "toast": "OTP sent to +91 9820011111",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0076.png",
+    "dom_snapshot": "evidence/dom/EV-0076.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:40.393Z"
+  },
+  {
+    "evidence_id": "EV-0077",
+    "run_id": "RUN-0001",
+    "charter": "Sign in with a number whose application has a document re-upload request",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9820044444\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000127",
+      "tracker": "✓\nSubmitted\n2 Dec 2026, 10:01 am\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "One document needs to be uploaded again\nLatest salary slip — Unreadable. Only this step is reopened; nothing else changes.\nUpload again",
+      "toast": "OTP sent to +91 9820044444",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0077.png",
+    "dom_snapshot": "evidence/dom/EV-0077.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:42.052Z"
+  },
+  {
+    "evidence_id": "EV-0078",
+    "run_id": "RUN-0001",
+    "charter": "Re-upload requested document",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open applicant.html",
+      "Enter mobile \"9820044444\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Click \"Upload again\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000127",
+      "tracker": "✓\nSubmitted\n2 Dec 2026, 10:01 am\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+      "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+      "toast": "Uploaded — back with the credit team",
+      "start_new_button_visible": false,
+      "stored": {
+        "ref": "LN-2026-000127",
+        "status": "UnderReview",
+        "reason": null,
+        "queue": "Officer",
+        "grade": "C"
+      }
+    },
+    "screenshot": "evidence/screens/EV-0078.png",
+    "dom_snapshot": "evidence/dom/EV-0078.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 5,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:42.184Z"
+  },
+  {
+    "evidence_id": "EV-0079",
+    "run_id": "RUN-0001",
+    "charter": "Officer sign-in with wrong password",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"wrong\""
+    ],
+    "observed": {
+      "error": "User ID or password is incorrect.",
+      "console_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0079.png",
+    "dom_snapshot": "evidence/dom/EV-0079.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:43.772Z"
+  },
+  {
+    "evidence_id": "EV-0080",
+    "run_id": "RUN-0001",
+    "charter": "Officer sign-in with unknown user ID",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"a.nobody\" and password \"demo\""
+    ],
+    "observed": {
+      "error": "User ID or password is incorrect.",
+      "console_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0080.png",
+    "dom_snapshot": "evidence/dom/EV-0080.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:45.287Z"
+  },
+  {
+    "evidence_id": "EV-0081",
+    "run_id": "RUN-0001",
+    "charter": "Officer sign-in with upper-case user ID",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"M.IYER\" and password \"demo\""
+    ],
+    "observed": {
+      "console_visible": true,
+      "user_bar": "Meera Iyer · Credit Officer · limit ₹5,00,000"
+    },
+    "screenshot": "evidence/screens/EV-0081.png",
+    "dom_snapshot": "evidence/dom/EV-0081.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:46.908Z"
+  },
+  {
+    "evidence_id": "EV-0082",
+    "run_id": "RUN-0001",
+    "charter": "Direct URL to officer console without sign-in",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html directly without signing in"
+    ],
+    "observed": {
+      "login_visible": true,
+      "console_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0082.png",
+    "dom_snapshot": "evidence/dom/EV-0082.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:48.409Z"
+  },
+  {
+    "evidence_id": "EV-0083",
+    "run_id": "RUN-0001",
+    "charter": "Applicant session opens officer console URL",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html directly without signing in",
+      "Open applicant.html",
+      "Enter mobile \"9876543210\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Sign in as applicant, then open officer.html in the same tab"
+    ],
+    "observed": {
+      "login_visible": true,
+      "console_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0083.png",
+    "dom_snapshot": "evidence/dom/EV-0083.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 18,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:48.844Z"
+  },
+  {
+    "evidence_id": "EV-0084",
+    "run_id": "RUN-0001",
+    "charter": "Officer console with a session value set in the browser (no password)",
+    "role": "Anonymous",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Set sessionStorage \"laas.officer.session\" to \"r.kulkarni\" in the browser",
+      "Reload the page"
+    ],
+    "observed": {
+      "console_visible": true,
+      "user_bar": "Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000"
+    },
+    "screenshot": "evidence/screens/EV-0084.png",
+    "dom_snapshot": "evidence/dom/EV-0084.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:50.622Z"
+  },
+  {
+    "evidence_id": "EV-0085",
+    "run_id": "RUN-0001",
+    "charter": "Default queue view",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\""
+    ],
+    "observed": {
+      "user_bar": "Meera Iyer · Credit Officer · limit ₹5,00,000",
+      "count": "3 awaiting review",
+      "active_filter": "Awaiting review",
+      "rows": [
+        "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+        "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+        "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review"
+      ],
+      "detail": "Select an application from the queue to review it."
+    },
+    "screenshot": "evidence/screens/EV-0085.png",
+    "dom_snapshot": "evidence/dom/EV-0085.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.326Z"
+  },
+  {
+    "evidence_id": "EV-0086",
+    "run_id": "RUN-0001",
+    "charter": "Queue filter \"docs\"",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\""
+    ],
+    "observed": {
+      "active_filter": "Docs requested",
+      "rows": [
+        "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested"
+      ],
+      "empty_message_visible": false,
+      "empty_message": "No applications match this filter."
+    },
+    "screenshot": "evidence/screens/EV-0086.png",
+    "dom_snapshot": "evidence/dom/EV-0086.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.441Z"
+  },
+  {
+    "evidence_id": "EV-0087",
+    "run_id": "RUN-0001",
+    "charter": "Queue filter \"decided\"",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\""
+    ],
+    "observed": {
+      "active_filter": "Decided",
+      "rows": [],
+      "empty_message_visible": true,
+      "empty_message": "No applications match this filter."
+    },
+    "screenshot": "evidence/screens/EV-0087.png",
+    "dom_snapshot": "evidence/dom/EV-0087.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.558Z"
+  },
+  {
+    "evidence_id": "EV-0088",
+    "run_id": "RUN-0001",
+    "charter": "Queue filter \"all\"",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\""
+    ],
+    "observed": {
+      "active_filter": "All",
+      "rows": [
+        "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested",
+        "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+        "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+        "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review"
+      ],
+      "empty_message_visible": false,
+      "empty_message": "No applications match this filter."
+    },
+    "screenshot": "evidence/screens/EV-0088.png",
+    "dom_snapshot": "evidence/dom/EV-0088.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.686Z"
+  },
+  {
+    "evidence_id": "EV-0089",
+    "run_id": "RUN-0001",
+    "charter": "Sort by amount ascending",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header"
+    ],
+    "observed": {
+      "rows": [
+        "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested",
+        "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+        "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review",
+        "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review"
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0089.png",
+    "dom_snapshot": "evidence/dom/EV-0089.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.818Z"
+  },
+  {
+    "evidence_id": "EV-0090",
+    "run_id": "RUN-0001",
+    "charter": "Sort by amount descending",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header",
+      "Click \"Amount\" column header again"
+    ],
+    "observed": {
+      "rows": [
+        "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+        "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review",
+        "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+        "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested"
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0090.png",
+    "dom_snapshot": "evidence/dom/EV-0090.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:52.926Z"
+  },
+  {
+    "evidence_id": "EV-0091",
+    "run_id": "RUN-0001",
+    "charter": "Credit Officer opens 800000 application",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header",
+      "Click \"Amount\" column header again",
+      "Select application of \"Rohan Mehta\" in the queue"
+    ],
+    "observed": {
+      "header": "Rohan Mehta Grade C Under review",
+      "banner": "Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.",
+      "outcome_options": [
+        {
+          "value": "",
+          "label": "Choose…",
+          "disabled": false
+        },
+        {
+          "value": "Approve",
+          "label": "Approve",
+          "disabled": true
+        },
+        {
+          "value": "Reject",
+          "label": "Reject",
+          "disabled": false
+        },
+        {
+          "value": "CounterOffer",
+          "label": "Counter-offer",
+          "disabled": true
+        },
+        {
+          "value": "RequestDocuments",
+          "label": "Request documents",
+          "disabled": false
+        },
+        {
+          "value": "Escalate",
+          "label": "Escalate to senior officer",
+          "disabled": false
+        }
+      ],
+      "rules": "Rule\tCheck\tInput\tThreshold\tResult\nBR-H01\tAge at submission\t45 yrs\t21–60\tPass\nBR-H02\tNet monthly income\t₹1,20,000\t≥ ₹30,000\tPass\nBR-H03\tBureau score\t720\t≥ 650\tPass\nBR-H04\tDefault in last 24 months\tNone\tNone\tPass\nBR-H05\tPAN verified\tVerified\tVerified\tPass\nBR-H06\tIdentity verified\tVerified\tVerified\tPass\nBR-H07\tFOIR (post-loan)\t43%\t≤ 60%\tPass",
+      "rule_panel_title": "Rule evaluation — 0 hard-rule failure(s) · 57 points → grade C · routing: Senior Queue"
+    },
+    "screenshot": "evidence/screens/EV-0091.png",
+    "dom_snapshot": "evidence/dom/EV-0091.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:53.115Z"
+  },
+  {
+    "evidence_id": "EV-0092",
+    "run_id": "RUN-0001",
+    "charter": "Escalate to senior officer",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header",
+      "Click \"Amount\" column header again",
+      "Select application of \"Rohan Mehta\" in the queue",
+      "Choose outcome \"Escalate\", notes \"Above my limit\" and click \"Save decision\""
+    ],
+    "observed": {
+      "toast": "Escalated — sign in as r.kulkarni to decide",
+      "header": "Rohan Mehta Grade C Under review",
+      "queue_row": "31h\tRohan Mehta\nLN-2026-000124 · High risk · Senior\t₹8,00,000\n48 mo\tC\tUnder review",
+      "activity": "04/12/26, 12:01 pmMeera Iyer escalated to senior queue — Above my limit\n03/12/26, 5:02 amApplicant notified by SMS and email\n03/12/26, 5:02 amRouted to Senior queue — flagged high risk\n03/12/26, 5:02 amRule set v1.0 evaluated — 0 hard-rule failure(s), 57 points, grade C"
+    },
+    "screenshot": "evidence/screens/EV-0092.png",
+    "dom_snapshot": "evidence/dom/EV-0092.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:53.333Z"
+  },
+  {
+    "evidence_id": "EV-0093",
+    "run_id": "RUN-0001",
+    "charter": "Senior Credit Officer opens escalated 800000 application",
+    "role": "Senior Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header",
+      "Click \"Amount\" column header again",
+      "Select application of \"Rohan Mehta\" in the queue",
+      "Choose outcome \"Escalate\", notes \"Above my limit\" and click \"Save decision\"",
+      "Sign out",
+      "Open officer.html",
+      "Sign in with User ID \"r.kulkarni\" and password \"demo\"",
+      "Select application of \"Rohan Mehta\" in the queue"
+    ],
+    "observed": {
+      "user_bar": "Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000",
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "outcome_options": [
+        {
+          "value": "",
+          "label": "Choose…",
+          "disabled": false
+        },
+        {
+          "value": "Approve",
+          "label": "Approve",
+          "disabled": false
+        },
+        {
+          "value": "Reject",
+          "label": "Reject",
+          "disabled": false
+        },
+        {
+          "value": "CounterOffer",
+          "label": "Counter-offer",
+          "disabled": false
+        },
+        {
+          "value": "RequestDocuments",
+          "label": "Request documents",
+          "disabled": false
+        }
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0093.png",
+    "dom_snapshot": "evidence/dom/EV-0093.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 18,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:53.941Z"
+  },
+  {
+    "evidence_id": "EV-0094",
+    "run_id": "RUN-0001",
+    "charter": "Senior Credit Officer approves 800000 application",
+    "role": "Senior Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Click queue filter \"docs\"",
+      "Click queue filter \"decided\"",
+      "Click queue filter \"all\"",
+      "Click \"Amount\" column header",
+      "Click \"Amount\" column header again",
+      "Select application of \"Rohan Mehta\" in the queue",
+      "Choose outcome \"Escalate\", notes \"Above my limit\" and click \"Save decision\"",
+      "Sign out",
+      "Open officer.html",
+      "Sign in with User ID \"r.kulkarni\" and password \"demo\"",
+      "Select application of \"Rohan Mehta\" in the queue",
+      "Choose outcome \"Approve\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Approved.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Rohan Mehta Grade C Approved",
+      "decision_panel_present": false
+    },
+    "screenshot": "evidence/screens/EV-0094.png",
+    "dom_snapshot": "evidence/dom/EV-0094.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 18,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:54.179Z"
+  },
+  {
+    "evidence_id": "EV-0095",
+    "run_id": "RUN-0001",
+    "charter": "Senior Credit Officer opens 800000 application without escalation",
+    "role": "Senior Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"r.kulkarni\" and password \"demo\"",
+      "Select application of \"Rohan Mehta\" in the queue"
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "outcome_options": [
+        {
+          "value": "",
+          "label": "Choose…",
+          "disabled": false
+        },
+        {
+          "value": "Approve",
+          "label": "Approve",
+          "disabled": false
+        },
+        {
+          "value": "Reject",
+          "label": "Reject",
+          "disabled": false
+        },
+        {
+          "value": "CounterOffer",
+          "label": "Counter-offer",
+          "disabled": false
+        },
+        {
+          "value": "RequestDocuments",
+          "label": "Request documents",
+          "disabled": false
+        }
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0095.png",
+    "dom_snapshot": "evidence/dom/EV-0095.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:56.011Z"
+  },
+  {
+    "evidence_id": "EV-0096",
+    "run_id": "RUN-0001",
+    "charter": "Decision: no outcome chosen",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Click \"Save decision\" without choosing an outcome"
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "Choose an outcome.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review"
+    },
+    "screenshot": "evidence/screens/EV-0096.png",
+    "dom_snapshot": "evidence/dom/EV-0096.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:57.756Z"
+  },
+  {
+    "evidence_id": "EV-0097",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Reject without reason",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"Reject\", reason \"(none)\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "A reason is required for reject and counter-offer.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0097.png",
+    "dom_snapshot": "evidence/dom/EV-0097.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:31:59.572Z"
+  },
+  {
+    "evidence_id": "EV-0098",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer without reason",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"(none)\", revised amount 200000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "A reason is required for reject and counter-offer.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0098.png",
+    "dom_snapshot": "evidence/dom/EV-0098.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:01.320Z"
+  },
+  {
+    "evidence_id": "EV-0099",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Reject with reason Income could not be verified",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"Reject\", reason \"INCOME_UNVERIFIABLE\", notes \"Bank credits do not match payslip\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Rejected.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Rejected",
+      "stored": {
+        "status": "Rejected",
+        "reason": "INCOME_UNVERIFIABLE",
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0099.png",
+    "dom_snapshot": "evidence/dom/EV-0099.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:03.162Z"
+  },
+  {
+    "evidence_id": "EV-0100",
+    "run_id": "RUN-0001",
+    "charter": "Decided application detail",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"Reject\", reason \"INCOME_UNVERIFIABLE\", notes \"Bank credits do not match payslip\" and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Rejected.",
+      "decision_panel_present": false
+    },
+    "screenshot": "evidence/screens/EV-0100.png",
+    "dom_snapshot": "evidence/dom/EV-0100.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:03.285Z"
+  },
+  {
+    "evidence_id": "EV-0101",
+    "run_id": "RUN-0001",
+    "charter": "Applicant sees officer rejection",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"Reject\", reason \"INCOME_UNVERIFIABLE\", notes \"Bank credits do not match payslip\" and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Income could not be verified. You can request a copy of the decision details from support.",
+      "toast": "OTP sent to +91 9820022222",
+      "start_new_button_visible": true
+    },
+    "screenshot": "evidence/screens/EV-0101.png",
+    "dom_snapshot": "evidence/dom/EV-0101.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:03.656Z"
+  },
+  {
+    "evidence_id": "EV-0102",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 45000, tenure 48",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 45000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "Revised amount must be between ₹50,000 and ₹5,00,000.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0102.png",
+    "dom_snapshot": "evidence/dom/EV-0102.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:05.507Z"
+  },
+  {
+    "evidence_id": "EV-0103",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 50000, tenure 48",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 50000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 50000,
+          "tenure": 48,
+          "rate": 16,
+          "emi": 1417.0140402395873,
+          "expires": 1796970727090
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0103.png",
+    "dom_snapshot": "evidence/dom/EV-0103.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:07.248Z"
+  },
+  {
+    "evidence_id": "EV-0104",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 500000, tenure 48",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 500000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 500000,
+          "tenure": 48,
+          "rate": 16,
+          "emi": 14170.14040239587,
+          "expires": 1796970728975
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0104.png",
+    "dom_snapshot": "evidence/dom/EV-0104.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:09.135Z"
+  },
+  {
+    "evidence_id": "EV-0105",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 505000, tenure 48",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 505000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "Revised amount must be between ₹50,000 and ₹5,00,000.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0105.png",
+    "dom_snapshot": "evidence/dom/EV-0105.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:12.485Z"
+  },
+  {
+    "evidence_id": "EV-0106",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 200000, tenure 11",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 11 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "Tenure must be 12–60 months.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0106.png",
+    "dom_snapshot": "evidence/dom/EV-0106.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:14.245Z"
+  },
+  {
+    "evidence_id": "EV-0107",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 200000, tenure 12",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 12 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 200000,
+          "tenure": 12,
+          "rate": 15.5,
+          "emi": 18098.88327676867,
+          "expires": 1796970735786
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0107.png",
+    "dom_snapshot": "evidence/dom/EV-0107.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:15.927Z"
+  },
+  {
+    "evidence_id": "EV-0108",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 200000, tenure 60",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 60 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 200000,
+          "tenure": 60,
+          "rate": 16.5,
+          "emi": 4916.904219264477,
+          "expires": 1796970737539
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0108.png",
+    "dom_snapshot": "evidence/dom/EV-0108.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:17.675Z"
+  },
+  {
+    "evidence_id": "EV-0109",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer amount 200000, tenure 61",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 61 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+      "decision_error": "Tenure must be 12–60 months.",
+      "toast": "",
+      "header": "Anjali Desai Grade C Under review",
+      "stored": {
+        "status": "UnderReview",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0109.png",
+    "dom_snapshot": "evidence/dom/EV-0109.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:19.534Z"
+  },
+  {
+    "evidence_id": "EV-0110",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer 200000 over 48 months",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 200000,
+          "tenure": 48,
+          "rate": 16,
+          "emi": 5668.056160958349,
+          "expires": 1796970741094
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0110.png",
+    "dom_snapshot": "evidence/dom/EV-0110.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:21.291Z"
+  },
+  {
+    "evidence_id": "EV-0111",
+    "run_id": "RUN-0001",
+    "charter": "Applicant sees counter-offer",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 48 and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "We can offer revised terms\nThe requested amount wasn't approved, but you're eligible for the following. This offer is valid for 7 days.\nYou asked for\n₹3,50,000 · 48 mo\nEMI ₹9,919\nWe can offer\n₹2,00,000 · 48 mo\nEMI ₹5,668 at 16%\nAccept revised offer Decline",
+      "toast": "OTP sent to +91 9820022222",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0111.png",
+    "dom_snapshot": "evidence/dom/EV-0111.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:21.786Z"
+  },
+  {
+    "evidence_id": "EV-0112",
+    "run_id": "RUN-0001",
+    "charter": "Applicant accepts counter-offer",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 48 and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Click \"Accept revised offer\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "Approved\n₹2,00,000 over 48 months at 16% p.a. — EMI ₹5,668. We are preparing your loan for disbursement; you will hear from us within one working day.",
+      "toast": "Offer accepted — approved at revised terms",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0112.png",
+    "dom_snapshot": "evidence/dom/EV-0112.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:21.933Z"
+  },
+  {
+    "evidence_id": "EV-0113",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Counter-offer 200000 over 48 months (to decline)",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 48 and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Counter-offered.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Counter-offered",
+      "stored": {
+        "status": "CounterOffered",
+        "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+        "counter": {
+          "amount": 200000,
+          "tenure": 48,
+          "rate": 16,
+          "emi": 5668.056160958349,
+          "expires": 1796970743755
+        },
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0113.png",
+    "dom_snapshot": "evidence/dom/EV-0113.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:23.893Z"
+  },
+  {
+    "evidence_id": "EV-0114",
+    "run_id": "RUN-0001",
+    "charter": "Applicant declines counter-offer",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"CounterOffer\", reason \"AMOUNT_ABOVE_RISK_APPETITE\", revised amount 200000, revised tenure 48 and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\"",
+      "Click \"Decline\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "We couldn't approve this application\nReason: Other. Counter-offer declined by applicant. You can request a copy of the decision details from support.",
+      "toast": "OTP sent to +91 9820022222",
+      "start_new_button_visible": true
+    },
+    "screenshot": "evidence/screens/EV-0114.png",
+    "dom_snapshot": "evidence/dom/EV-0114.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:24.322Z"
+  },
+  {
+    "evidence_id": "EV-0115",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Request documents with no reason selected",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"RequestDocuments\", reason \"(none)\", document SalarySlip and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Docs requested.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Docs requested",
+      "stored": {
+        "status": "DocsRequested",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "Verified",
+            "file": "bankstatement.pdf"
+          },
+          "SalarySlip": {
+            "status": "ReuploadRequested",
+            "file": "salaryslip.pdf",
+            "reason": "Unreadable"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0115.png",
+    "dom_snapshot": "evidence/dom/EV-0115.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:26.152Z"
+  },
+  {
+    "evidence_id": "EV-0116",
+    "run_id": "RUN-0001",
+    "charter": "Applicant sees document request made without a reason",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"RequestDocuments\", reason \"(none)\", document SalarySlip and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "One document needs to be uploaded again\nLatest salary slip — Unreadable. Only this step is reopened; nothing else changes.\nUpload again",
+      "toast": "OTP sent to +91 9820022222",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0116.png",
+    "dom_snapshot": "evidence/dom/EV-0116.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:26.528Z"
+  },
+  {
+    "evidence_id": "EV-0117",
+    "run_id": "RUN-0001",
+    "charter": "Decision: Request documents with reason Documents inconsistent",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"RequestDocuments\", reason \"DOCUMENT_INCONSISTENCY\", document BankStatement and click \"Save decision\""
+    ],
+    "observed": {
+      "banner": "No decision actions available in status Docs requested.",
+      "decision_error": null,
+      "toast": "Decision saved and applicant notified",
+      "header": "Anjali Desai Grade C Docs requested",
+      "stored": {
+        "status": "DocsRequested",
+        "reason": null,
+        "counter": null,
+        "docs": {
+          "IdentityProof": {
+            "status": "Verified",
+            "file": "identityproof.pdf"
+          },
+          "AddressProof": {
+            "status": "Verified",
+            "file": "addressproof.pdf"
+          },
+          "BankStatement": {
+            "status": "ReuploadRequested",
+            "file": "bankstatement.pdf",
+            "reason": "Documents inconsistent with declared details"
+          },
+          "SalarySlip": {
+            "status": "Verified",
+            "file": "salaryslip.pdf"
+          }
+        }
+      }
+    },
+    "screenshot": "evidence/screens/EV-0117.png",
+    "dom_snapshot": "evidence/dom/EV-0117.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:28.456Z"
+  },
+  {
+    "evidence_id": "EV-0118",
+    "run_id": "RUN-0001",
+    "charter": "Applicant sees document request with reason",
+    "role": "Applicant",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose outcome \"RequestDocuments\", reason \"DOCUMENT_INCONSISTENCY\", document BankStatement and click \"Save decision\"",
+      "Open applicant.html",
+      "Enter mobile \"9820022222\" and click \"Send OTP\"",
+      "Enter OTP \"482913\" and click \"Verify and continue\""
+    ],
+    "observed": {
+      "reference": "LN-2026-000125",
+      "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+      "outcome": "One document needs to be uploaded again\nBank statements — Documents inconsistent with declared details. Only this step is reopened; nothing else changes.\nUpload again",
+      "toast": "OTP sent to +91 9820022222",
+      "start_new_button_visible": false
+    },
+    "screenshot": "evidence/screens/EV-0118.png",
+    "dom_snapshot": "evidence/dom/EV-0118.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 12,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:28.873Z"
+  },
+  {
+    "evidence_id": "EV-0119",
+    "run_id": "RUN-0001",
+    "charter": "Decision form fields per outcome",
+    "role": "Credit Officer",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "steps": [
+      "Open officer.html",
+      "Sign in with User ID \"m.iyer\" and password \"demo\"",
+      "Select application of \"Anjali Desai\" in the queue",
+      "Choose each outcome in turn: Reject, Counter-offer, Request documents, Approve"
+    ],
+    "observed": {
+      "per_outcome": {
+        "Reject": {
+          "reason_visible": true,
+          "reason_label": "Reason (required)",
+          "counter_fields_visible": false,
+          "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+          "counter_amount_default": "210000",
+          "document_field_visible": false
+        },
+        "CounterOffer": {
+          "reason_visible": true,
+          "reason_label": "Reason (required)",
+          "counter_fields_visible": true,
+          "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+          "counter_amount_default": "210000",
+          "document_field_visible": false
+        },
+        "RequestDocuments": {
+          "reason_visible": true,
+          "reason_label": "Reason shown to applicant",
+          "counter_fields_visible": false,
+          "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+          "counter_amount_default": "210000",
+          "document_field_visible": true
+        },
+        "Approve": {
+          "reason_visible": false,
+          "reason_label": "Reason (required)",
+          "counter_fields_visible": false,
+          "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+          "counter_amount_default": "210000",
+          "document_field_visible": false
+        }
+      },
+      "notes_placeholder": "Visible to auditors; not shown to the applicant.",
+      "reasons": [
+        "Select a reason…",
+        "Age outside 21–60",
+        "Income below minimum",
+        "Credit score below minimum",
+        "Recent default on credit report",
+        "KYC verification failed",
+        "Existing obligations too high for this loan",
+        "Internal policy",
+        "Income could not be verified",
+        "Documents inconsistent with declared details",
+        "Amount above risk appetite for profile",
+        "Other"
+      ]
+    },
+    "screenshot": "evidence/screens/EV-0119.png",
+    "dom_snapshot": "evidence/dom/EV-0119.txt",
+    "network": {
+      "app_requests": [],
+      "static_requests": 6,
+      "note": "No XHR/fetch or non-GET requests observed during this charter (only static page assets)"
+    },
+    "timestamp": "2026-12-04T06:32:30.617Z"
+  }
+]

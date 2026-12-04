@@ -1,0 +1,71 @@
+{
+  "segment_id": "SEG-application-documents-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Documents list for Salaried",
+      "evidence_id": "EV-0049",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload",
+        "lede": "PDF, JPG or PNG, up to 5 MB each. Tap \"Upload\" to simulate a file upload."
+      }
+    },
+    {
+      "action": "Continue with no documents uploaded",
+      "evidence_id": "EV-0050",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs_error": "Upload all required documents to continue.",
+        "still_on_step3": true
+      }
+    },
+    {
+      "action": "Upload one document",
+      "evidence_id": "EV-0051",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs": "Identity proof\nPAN card or passport\nidentityproof.pdf\nRemove\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload",
+        "toast": "Uploaded identityproof.pdf (2.1 MB)",
+        "docs_error": ""
+      }
+    },
+    {
+      "action": "Continue with 1 of 4 documents uploaded",
+      "evidence_id": "EV-0052",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs_error": "Upload all required documents to continue.",
+        "still_on_step3": true
+      }
+    },
+    {
+      "action": "Remove an uploaded document",
+      "evidence_id": "EV-0053",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nLatest salary slip\nMost recent month\nRequired\nUpload"
+      }
+    },
+    {
+      "action": "Documents after switching to Self-employed (all 4 had been uploaded as Salaried)",
+      "evidence_id": "EV-0054",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "docs": "Identity proof\nPAN card or passport\nRequired\nUpload\nAddress proof\nAadhaar (masked), utility bill or rent agreement\nRequired\nUpload\nBank statements\nLast 3 months\nRequired\nUpload\nIncome tax returns\nLast 2 years\nRequired\nUpload"
+      }
+    }
+  ]
+}

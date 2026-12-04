@@ -1,0 +1,111 @@
+{
+  "segment_id": "SEG-console-queue-officer",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Applicant name with HTML markup shown in officer queue",
+      "evidence_id": "EV-0074",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "probe_element_rendered": true,
+        "rendered_tag": "I",
+        "queue_text_for_row": "<1h\tProbe Sharma\nLN-2026-000128\t₹3,00,000\n36 mo\tA\tApproved"
+      }
+    },
+    {
+      "action": "Default queue view",
+      "evidence_id": "EV-0085",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "user_bar": "Meera Iyer · Credit Officer · limit ₹5,00,000",
+        "count": "3 awaiting review",
+        "active_filter": "Awaiting review",
+        "rows": [
+          "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+          "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+          "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review"
+        ],
+        "detail": "Select an application from the queue to review it."
+      }
+    },
+    {
+      "action": "Queue filter \"docs\"",
+      "evidence_id": "EV-0086",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "active_filter": "Docs requested",
+        "rows": [
+          "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested"
+        ],
+        "empty_message_visible": false,
+        "empty_message": "No applications match this filter."
+      }
+    },
+    {
+      "action": "Queue filter \"decided\"",
+      "evidence_id": "EV-0087",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "active_filter": "Decided",
+        "rows": [],
+        "empty_message_visible": true,
+        "empty_message": "No applications match this filter."
+      }
+    },
+    {
+      "action": "Queue filter \"all\"",
+      "evidence_id": "EV-0088",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "active_filter": "All",
+        "rows": [
+          "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested",
+          "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+          "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+          "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review"
+        ],
+        "empty_message_visible": false,
+        "empty_message": "No applications match this filter."
+      }
+    },
+    {
+      "action": "Sort by amount ascending",
+      "evidence_id": "EV-0089",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "rows": [
+          "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested",
+          "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+          "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review",
+          "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review"
+        ]
+      }
+    },
+    {
+      "action": "Sort by amount descending",
+      "evidence_id": "EV-0090",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "rows": [
+          "31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review",
+          "7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review",
+          "19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review",
+          "2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested"
+        ]
+      }
+    }
+  ]
+}

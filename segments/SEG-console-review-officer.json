@@ -1,0 +1,121 @@
+{
+  "segment_id": "SEG-console-review-officer",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Applicant submission appears in officer console",
+      "evidence_id": "EV-0062",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "header": "Priya Sharma Grade B Under review",
+        "sub": "LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Officer queue · mobile +91 9000000005",
+        "documents": "Documents\nIdentity proof\nidentityproof.pdf\nPending\nVerify\nAddress proof\naddressproof.pdf\nPending\nVerify\nBank statements\nbankstatement.pdf\nPending\nVerify\nLatest salary slip\nsalaryslip.pdf\nPending\nVerify",
+        "rules": "Rule\tCheck\tInput\tThreshold\tResult\nBR-H01\tAge at submission\t32 yrs\t21–60\tPass\nBR-H02\tNet monthly income\t₹20,000\t≥ ₹20,000\tPass\nBR-H03\tBureau score\t683\t≥ 650\tPass\nBR-H04\tDefault in last 24 months\tNone\tNone\tPass\nBR-H05\tPAN verified\tVerified\tVerified\tPass\nBR-H06\tIdentity verified\tVerified\tVerified\tPass\nBR-H07\tFOIR (post-loan)\t6%\t≤ 60%\tPass"
+      }
+    },
+    {
+      "action": "Application above 500000 in officer queue",
+      "evidence_id": "EV-0072",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "queue_row": "<1h\tPriya Sharma\nLN-2026-000128 · Senior\t₹5,05,000\n60 mo\tA\tUnder review",
+        "sub": "LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Senior queue · mobile +91 9000000010",
+        "banner": "Requested amount ₹5,05,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.",
+        "outcome_options": [
+          {
+            "value": "",
+            "label": "Choose…",
+            "disabled": false
+          },
+          {
+            "value": "Approve",
+            "label": "Approve",
+            "disabled": true
+          },
+          {
+            "value": "Reject",
+            "label": "Reject",
+            "disabled": false
+          },
+          {
+            "value": "CounterOffer",
+            "label": "Counter-offer",
+            "disabled": true
+          },
+          {
+            "value": "RequestDocuments",
+            "label": "Request documents",
+            "disabled": false
+          },
+          {
+            "value": "Escalate",
+            "label": "Escalate to senior officer",
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "Credit Officer opens 800000 application",
+      "evidence_id": "EV-0091",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "header": "Rohan Mehta Grade C Under review",
+        "banner": "Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.",
+        "outcome_options": [
+          {
+            "value": "",
+            "label": "Choose…",
+            "disabled": false
+          },
+          {
+            "value": "Approve",
+            "label": "Approve",
+            "disabled": true
+          },
+          {
+            "value": "Reject",
+            "label": "Reject",
+            "disabled": false
+          },
+          {
+            "value": "CounterOffer",
+            "label": "Counter-offer",
+            "disabled": true
+          },
+          {
+            "value": "RequestDocuments",
+            "label": "Request documents",
+            "disabled": false
+          },
+          {
+            "value": "Escalate",
+            "label": "Escalate to senior officer",
+            "disabled": false
+          }
+        ],
+        "rules": "Rule\tCheck\tInput\tThreshold\tResult\nBR-H01\tAge at submission\t45 yrs\t21–60\tPass\nBR-H02\tNet monthly income\t₹1,20,000\t≥ ₹30,000\tPass\nBR-H03\tBureau score\t720\t≥ 650\tPass\nBR-H04\tDefault in last 24 months\tNone\tNone\tPass\nBR-H05\tPAN verified\tVerified\tVerified\tPass\nBR-H06\tIdentity verified\tVerified\tVerified\tPass\nBR-H07\tFOIR (post-loan)\t43%\t≤ 60%\tPass",
+        "rule_panel_title": "Rule evaluation — 0 hard-rule failure(s) · 57 points → grade C · routing: Senior Queue"
+      }
+    },
+    {
+      "action": "Decided application detail",
+      "evidence_id": "EV-0100",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Rejected.",
+        "decision_panel_present": false
+      }
+    }
+  ]
+}

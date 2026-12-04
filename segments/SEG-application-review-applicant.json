@@ -1,0 +1,31 @@
+{
+  "segment_id": "SEG-application-review-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Review page with existing EMIs -5000",
+      "evidence_id": "EV-0034",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "review": "Name\nPriya Sharma\nDate of birth\n12/3/1994\nPAN\nABCDE1234F\nMobile\n+91 9876543210\nEmployment\nSalaried · Meridian Software Pvt Ltd\nNet monthly income\n₹80,000\nExisting EMIs\n₹-5,000\nLoan amount\n₹3,00,000\nTenure\n36 months\nPurpose\nHome renovation\nIndicative EMI\n₹10,181 / month\nDocuments\n4 uploaded"
+      }
+    },
+    {
+      "action": "Applicant name with HTML markup on review page",
+      "evidence_id": "EV-0075",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "probe_element_rendered": true,
+        "review_name_text": "Probe Sharma"
+      }
+    }
+  ]
+}

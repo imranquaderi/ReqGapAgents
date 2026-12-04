@@ -1,0 +1,33 @@
+{
+  "segment_id": "SEG-login-session-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant",
+    "Anonymous"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Session survives reload",
+      "evidence_id": "EV-0016",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "form_visible_after_reload": true,
+        "login_visible": false
+      }
+    },
+    {
+      "action": "Sign out",
+      "evidence_id": "EV-0017",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "login_visible": true,
+        "form_visible": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-0001",
+  "total_findings": 110,
+  "by_status": {
+    "verified": 108,
+    "flagged": 2
+  },
+  "by_flag_reason": {
+    "(none)": 97,
+    "likely_defect": 11,
+    "unconfirmed_boundary": 2
+  },
+  "by_route": {
+    "auditor": 108,
+    "explorer_followup": 2
+  },
+  "replays": {
+    "findings_replayed": 101,
+    "findings_not_replayed": 9,
+    "evidence_ids_replayed": 112,
+    "runs_per_evidence": 3,
+    "evidence_reproducible": 107,
+    "evidence_not_reproducible_raw": 5,
+    "not_reproducible_raw_reason": "EV-0103, EV-0104, EV-0107, EV-0108, EV-0113 differ only in stored.counter.expires (epoch ms, not normalized by the tool); replayed value = replay time + 7 days",
+    "replay_errors": 0
+  },
+  "control_replays": {
+    "not_applicable": 88,
+    "passed": 22
+  },
+  "defect_flag_disagreements": 0,
+  "revised_statements": [
+    "DR-0059",
+    "DR-0093",
+    "DR-0094"
+  ],
+  "not_replayed_findings": [
+    "DR-0016",
+    "DR-0023",
+    "DR-0034",
+    "DR-0035",
+    "DR-0037",
+    "DR-0038",
+    "DR-0042",
+    "DR-0043",
+    "DR-0102"
+  ],
+  "server_side_control": "not_applicable (allow_api_replay false, no backend)"
+}

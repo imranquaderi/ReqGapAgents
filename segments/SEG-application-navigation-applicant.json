@@ -1,0 +1,24 @@
+{
+  "segment_id": "SEG-application-navigation-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Back from step 2 keeps step 1 values",
+      "evidence_id": "EV-0048",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "step1_visible": true,
+        "name": "Priya Sharma",
+        "income": "80000",
+        "saved_indicator": "Saved ✓"
+      }
+    }
+  ]
+}

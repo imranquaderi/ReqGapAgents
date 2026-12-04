@@ -1,0 +1,25 @@
+{
+  "segment_id": "SEG-console-decision-senior",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Senior Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Senior Credit Officer approves 800000 application",
+      "evidence_id": "EV-0094",
+      "role": "Senior Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Approved.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Rohan Mehta Grade C Approved",
+        "decision_panel_present": false
+      }
+    }
+  ]
+}

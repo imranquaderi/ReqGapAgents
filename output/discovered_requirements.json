@@ -1,0 +1,2392 @@
+[
+  {
+    "dr_id": "DR-0001",
+    "statement": "The system shall reject mobile number entries that are not exactly 10 digits (observed: \"987654321\", \"98765abcde\", empty) on the applicant sign-in screen with the message \"Enter a valid 10-digit mobile number\" and keep the OTP screen hidden.",
+    "category": "validation",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "mobile",
+    "rule": {"type": "format", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "9-digit input \"987654321\" shows \"Enter a valid 10-digit mobile number\" and the OTP screen is not shown", "evidence": ["EV-0003"]},
+      {"text": "Input with letters \"98765abcde\" shows \"Enter a valid 10-digit mobile number\" and the OTP screen is not shown", "evidence": ["EV-0006"]},
+      {"text": "Empty input shows \"Enter a valid 10-digit mobile number\" and the OTP screen is not shown", "evidence": ["EV-0007"]},
+      {"text": "10-digit inputs \"6000000000\" and \"9876543210\" are accepted and the OTP screen is shown", "evidence": ["EV-0004", "EV-0005"]},
+      {"text": "No XHR/fetch or non-GET requests were recorded during these checks", "evidence": ["EV-0003", "EV-0006", "EV-0007"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check mobile inputs with separators or country prefix", "screen": "applicant.html sign-in", "inputs_to_try": ["98765 43210", "+919876543210", "98765-4321"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0002",
+    "statement": "The system shall reject a 10-digit mobile number starting with \"5\" (\"5876543210\") with the message \"Enter a valid 10-digit mobile number\"; 10-digit numbers starting with \"6\" (\"6000000000\") and \"9\" (\"9876543210\") were accepted.",
+    "category": "validation",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "mobile",
+    "rule": {"type": "leading_digit_range", "min": 6, "max": null, "min_confirmed": true, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "\"5876543210\" shows \"Enter a valid 10-digit mobile number\" and the OTP screen is not shown", "evidence": ["EV-0002"]},
+      {"text": "\"6000000000\" is accepted: toast \"OTP sent to +91 6000000000\"", "evidence": ["EV-0004"]},
+      {"text": "\"9876543210\" is accepted: toast \"OTP sent to +91 9876543210\"", "evidence": ["EV-0005"]},
+      {"text": "Sign-in page text reads \"Demo: any 10-digit number starting 6–9 works.\"", "evidence": ["EV-0005"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [
+      {"goal": "Confirm which leading digits are accepted (only 5, 6 and 9 were tested)", "screen": "applicant.html sign-in", "inputs_to_try": ["0123456789", "4999999999", "7000000000", "8000000000"]}
+    ],
+    "open_questions": ["Leading digits 0-4, 7 and 8 were not tested; acceptance of 7xxxxxxxxx and 8xxxxxxxxx is not observed."]
+  },
+  {
+    "dr_id": "DR-0003",
+    "statement": "The system shall limit the mobile number field to 10 characters: typing \"987654321012\" leaves the value \"9876543210\" (maxlength=\"10\").",
+    "category": "validation",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "mobile",
+    "rule": {"type": "max_length", "min": null, "max": 10, "min_confirmed": false, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["input_constraint_no_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Typing 12 digits \"987654321012\" results in field value \"9876543210\"; maxlength attribute is \"10\"", "evidence": ["EV-0008"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0004",
+    "statement": "After a 10-digit mobile number is accepted and \"Send OTP\" is clicked, the system shall show the OTP screen with the text \"Sent to +91 <number>. Valid for 5 minutes.\" and the toast \"OTP sent to +91 <number>\".",
+    "category": "state_transition",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": null,
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "For 6000000000: OTP screen text \"Sent to +91 6000000000. Valid for 5 minutes.\" and toast \"OTP sent to +91 6000000000\"", "evidence": ["EV-0004"]},
+      {"text": "For 9876543210: OTP screen text \"Sent to +91 9876543210. Valid for 5 minutes.\" and toast \"OTP sent to +91 9876543210\"", "evidence": ["EV-0005"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check whether the OTP is rejected after 5 minutes as the screen text states", "screen": "applicant.html OTP screen", "inputs_to_try": ["Enter 482913 at 4m59s after Send OTP", "Enter 482913 at 5m01s after Send OTP"]}
+    ],
+    "open_questions": ["OTP expiry after 5 minutes was not tested."]
+  },
+  {
+    "dr_id": "DR-0005",
+    "statement": "The system shall reject a wrong OTP with \"Incorrect OTP (2 attempts left)\" on the first wrong attempt and \"Incorrect OTP (1 attempt left)\" on the second wrong attempt, keeping the user on the OTP screen.",
+    "category": "validation",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "attempt_counter", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "First wrong OTP \"000000\" shows \"Incorrect OTP (2 attempts left)\"; still on OTP screen", "evidence": ["EV-0009"]},
+      {"text": "Second wrong OTP \"000000\" shows \"Incorrect OTP (1 attempt left)\"; still on OTP screen", "evidence": ["EV-0010"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0006",
+    "statement": "The system shall show \"Too many attempts. Try again after 15 minutes.\" after the third consecutive wrong OTP for the same mobile number.",
+    "category": "access_control",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "attempt_limit", "min": null, "max": 3, "min_confirmed": false, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend", "see DR-0008 and DR-0009 for lockout bypass"],
+    "claims": [
+      {"text": "After 2 wrong OTPs the message is \"Incorrect OTP (1 attempt left)\" (not locked)", "evidence": ["EV-0010"]},
+      {"text": "After the 3rd wrong OTP the message is \"Too many attempts. Try again after 15 minutes.\"; still on OTP screen", "evidence": ["EV-0011"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check lockout duration (15 minutes stated)", "screen": "applicant.html OTP screen", "inputs_to_try": ["Correct OTP at 14m after lockout", "Correct OTP at 15m01s after lockout"]}
+    ],
+    "open_questions": ["Lockout duration of 15 minutes was not tested."]
+  },
+  {
+    "dr_id": "DR-0007",
+    "statement": "After the OTP lockout message is shown, the system shall reject the correct OTP \"482913\" with \"Too many attempts. Try again after 15 minutes.\" and keep the applicant portal hidden.",
+    "category": "access_control",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "lockout", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "After 3 wrong OTPs, entering \"482913\" (the demo OTP) shows \"Too many attempts. Try again after 15 minutes.\"; app_visible is false", "evidence": ["EV-0012"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0008",
+    "statement": "After an OTP lockout (\"Too many attempts. Try again after 15 minutes.\"), the system signs the user in when \"Resend OTP\" is clicked and the OTP \"482913\" is entered, with no waiting step between them.",
+    "category": "access_control",
+    "actor": "Applicant",
+    "roles_observed": ["Anonymous", "Applicant"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "lockout_bypass", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["app_text_contradicts_behavior: lockout message and page text \"three wrong attempts lock the number for 15 minutes\" vs. immediate sign-in after Resend OTP", "security_control_bypass"],
+    "claims": [
+      {"text": "Third wrong OTP shows \"Too many attempts. Try again after 15 minutes.\"", "evidence": ["EV-0011"]},
+      {"text": "Correct OTP is rejected while locked", "evidence": ["EV-0012"]},
+      {"text": "Clicking \"Resend OTP\" then entering \"482913\" signs in as \"+91 9876543210\" with no OTP error", "evidence": ["EV-0013"]},
+      {"text": "OTP screen text reads \"Demo OTP: 482913 — three wrong attempts lock the number for 15 minutes (US-01).\"", "evidence": ["EV-0005"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0009",
+    "statement": "After an OTP lockout, the system signs the user in when \"Change number\" is clicked, the same mobile number \"9876543210\" is re-entered with \"Send OTP\", and the OTP \"482913\" is entered.",
+    "category": "access_control",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "lockout_bypass", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["app_text_contradicts_behavior: lockout message states a 15-minute block for the number", "security_control_bypass"],
+    "claims": [
+      {"text": "After 3 wrong OTPs, \"Change number\", re-sending OTP to 9876543210 and entering \"482913\" results in app_visible true and no OTP error", "evidence": ["EV-0014"]},
+      {"text": "Third wrong OTP shows \"Too many attempts. Try again after 15 minutes.\"", "evidence": ["EV-0011"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0010",
+    "statement": "After the correct OTP is entered for a mobile number with no existing application, the system shall open step 1 of the application with the heading \"Tell us about yourself\" and show \"+91 9876543210\" in the user bar.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": null,
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Heading \"Tell us about yourself\" and user bar \"+91 9876543210\" after OTP 482913", "evidence": ["EV-0015"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0011",
+    "statement": "On step 1, the system shall display the signed-in mobile number (\"+91 9876543210\") in a disabled mobile field.",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": "mobileRO",
+    "rule": {"type": "read_only", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Mobile field value \"+91 9876543210\", disabled true; DOM label text \"Mobile (verified)\"", "evidence": ["EV-0015"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0012",
+    "statement": "After the correct OTP is entered for a mobile number that already has an application, the system shall open the status tracker for that application instead of a new application form.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": null,
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Mobile 9820011111 opens the tracker for reference LN-2026-000124 (under review)", "evidence": ["EV-0076"]},
+      {"text": "Mobile 9820044444 opens the tracker for reference LN-2026-000127 (document requested)", "evidence": ["EV-0077"]}
+    ],
+    "source_segments": ["SEG-tracker-status-applicant", "SEG-tracker-docs-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0013",
+    "statement": "The OTP screen displays the accepted OTP in page text: \"Demo OTP: 482913 — three wrong attempts lock the number for 15 minutes (US-01).\"",
+    "category": "nfr_security",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "secret_disclosure", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: page labels it a demo OTP in a prototype", "secret_shown_in_ui"],
+    "claims": [
+      {"text": "DOM of the OTP screen contains \"Demo OTP: 482913 — three wrong attempts lock the number for 15 minutes (US-01).\"", "evidence": ["EV-0005"]},
+      {"text": "Entering \"482913\" signs the user in", "evidence": ["EV-0015"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["Is the on-screen demo OTP a prototype-only feature?"]
+  },
+  {
+    "dr_id": "DR-0014",
+    "statement": "The system accepted the same OTP \"482913\" for different mobile numbers (9876543210, 9000000001, 9820011111) and after \"Resend OTP\".",
+    "category": "nfr_security",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "static_secret", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: prototype labels the OTP as a demo value", "static_otp"],
+    "claims": [
+      {"text": "OTP 482913 signs in mobile 9876543210", "evidence": ["EV-0015"]},
+      {"text": "OTP 482913 signs in mobile 9000000001", "evidence": ["EV-0056"]},
+      {"text": "OTP 482913 signs in mobile 9820011111", "evidence": ["EV-0076"]},
+      {"text": "OTP 482913 is accepted after \"Resend OTP\"", "evidence": ["EV-0013"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant", "SEG-application-outcome-applicant", "SEG-tracker-status-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["Is a fixed OTP a prototype-only stand-in for per-request OTP generation?"]
+  },
+  {
+    "dr_id": "DR-0015",
+    "statement": "After sign-in, reloading applicant.html shall keep the applicant signed in, showing the application form and not the login screen.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Applicant session",
+    "field": null,
+    "rule": {"type": "session_persistence", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "After reload: form_visible_after_reload true, login_visible false", "evidence": ["EV-0016"]}
+    ],
+    "source_segments": ["SEG-login-session-applicant"],
+    "confidence": 0.78,
+    "follow_up_charters": [
+      {"goal": "Check session timeout and persistence across a new tab or browser restart", "screen": "applicant.html", "inputs_to_try": ["Open in new tab", "Idle 30 minutes then reload"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0016",
+    "statement": "After \"Sign out\" is clicked in the applicant portal, the system shall show the login screen and hide the application form.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant", "Anonymous"],
+    "entity": "Applicant session",
+    "field": null,
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "After Sign out: login_visible true, form_visible false", "evidence": ["EV-0017"]}
+    ],
+    "source_segments": ["SEG-login-session-applicant"],
+    "confidence": 0.78,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0017",
+    "statement": "The system shall reject a Full name that is empty or contains only spaces with the message \"Enter your name as it appears on your PAN\" and stay on step 1.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "name",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Empty name shows \"Enter your name as it appears on your PAN\"; not advanced to step 2", "evidence": ["EV-0018"]},
+      {"text": "Name of four spaces shows \"Enter your name as it appears on your PAN\"; not advanced to step 2", "evidence": ["EV-0019"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check name length and character rules", "screen": "applicant.html step 1", "inputs_to_try": ["A", "201-character name", "Priya123", "O'Brien-Smith"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0018",
+    "statement": "The system shall reject an empty Date of birth with the message \"Enter your date of birth\" and stay on step 1.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "dob",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Empty dob shows \"Enter your date of birth\"; not advanced to step 2", "evidence": ["EV-0018"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0019",
+    "statement": "The system shall reject an empty Current address with the message \"Enter your current address\" and stay on step 1.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "addr",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Empty addr shows \"Enter your current address\"; not advanced to step 2", "evidence": ["EV-0018"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [
+      {"goal": "Check address whitespace-only and length rules", "screen": "applicant.html step 1", "inputs_to_try": ["    ", "1-character address", "500-character address"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0020",
+    "statement": "The system shall reject Net monthly income values below 1 (observed: empty, 0, -5000) with the message \"Enter your net monthly income\"; the value 1 was accepted.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "income",
+    "rule": {"type": "range", "min": 1, "max": null, "min_confirmed": true, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Empty income shows \"Enter your net monthly income\"", "evidence": ["EV-0018"]},
+      {"text": "Income 0 shows \"Enter your net monthly income\"; not advanced", "evidence": ["EV-0028"]},
+      {"text": "Income -5000 shows \"Enter your net monthly income\"; not advanced", "evidence": ["EV-0029"]},
+      {"text": "Income 1 is accepted and step 2 opens", "evidence": ["EV-0030"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.9,
+    "follow_up_charters": [
+      {"goal": "Check upper bound and decimals for income", "screen": "applicant.html step 1", "inputs_to_try": ["0.5", "1.5", "999999999999", "1e6"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0021",
+    "statement": "The system shall reject a Date of birth giving an age outside 21 to 60 years on the current date with the message \"Applicants must be between 21 and 60 years old\" (on 2026-12-04: 2005-12-04 and 1965-12-05 accepted; 2005-12-05, 1965-12-04 and 2030-01-01 rejected).",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "dob",
+    "rule": {"type": "age_range", "min": 21, "max": 60, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "dob 2005-12-05 (age 20, turns 21 next day) shows \"Applicants must be between 21 and 60 years old\"", "evidence": ["EV-0020"]},
+      {"text": "dob 2005-12-04 (age exactly 21) accepted; step 2 opens", "evidence": ["EV-0021"]},
+      {"text": "dob 1965-12-05 (age 60, turns 61 next day) accepted; step 2 opens", "evidence": ["EV-0022"]},
+      {"text": "dob 1965-12-04 (age exactly 61) shows \"Applicants must be between 21 and 60 years old\"", "evidence": ["EV-0023"]},
+      {"text": "Future dob 2030-01-01 shows \"Applicants must be between 21 and 60 years old\"", "evidence": ["EV-0024"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.92,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0022",
+    "statement": "The system shall reject PAN values not matching five letters, four digits and one letter (observed: empty, \"ABCDE12345\", \"ABCD1234F\") with the message \"Enter PAN in the format ABCDE1234F\"; \"ABCDE1234F\" was accepted.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "pan",
+    "rule": {"type": "format", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Empty PAN shows \"Enter PAN in the format ABCDE1234F\"", "evidence": ["EV-0018"]},
+      {"text": "\"ABCDE12345\" (digit in last position) shows \"Enter PAN in the format ABCDE1234F\"", "evidence": ["EV-0025"]},
+      {"text": "\"ABCD1234F\" (four letters, 9 characters) shows \"Enter PAN in the format ABCDE1234F\"", "evidence": ["EV-0026"]},
+      {"text": "\"ABCDE1234F\" passes step 1 and appears on the review page as \"PAN ABCDE1234F\"", "evidence": ["EV-0034"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant", "SEG-application-review-applicant"],
+    "confidence": 0.86,
+    "follow_up_charters": [
+      {"goal": "Check other PAN positions and characters", "screen": "applicant.html step 1", "inputs_to_try": ["1BCDE1234F", "ABCDEF234F", "ABCDE 1234F", "ABCDE-234F"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0023",
+    "statement": "The system accepted the lowercase PAN \"abcde1234f\" on step 1 without an error and opened step 2.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "pan",
+    "rule": {"type": "case_handling", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: PAN input has CSS text-transform uppercase; stored case not observed"],
+    "claims": [
+      {"text": "PAN \"abcde1234f\" shows no error; advanced_to_step2 true; aria-invalid \"false\"", "evidence": ["EV-0027"]},
+      {"text": "PAN input has style \"text-transform: uppercase;\" in the DOM", "evidence": ["EV-0027"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.72,
+    "follow_up_charters": [
+      {"goal": "Check whether a lowercase PAN is stored and shown uppercase on review, tracker and officer console", "screen": "applicant.html step 4 and officer.html detail", "inputs_to_try": ["abcde1234f", "AbCdE1234f"]}
+    ],
+    "open_questions": ["Is the lowercase PAN converted to uppercase before storage?"]
+  },
+  {
+    "dr_id": "DR-0024",
+    "statement": "The system shall limit the PAN field to 10 characters: typing \"ABCDE1234FGH\" leaves the value \"ABCDE1234F\" (maxlength=\"10\").",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "pan",
+    "rule": {"type": "max_length", "min": null, "max": 10, "min_confirmed": false, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["input_constraint_no_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Typing \"ABCDE1234FGH\" results in field value \"ABCDE1234F\"; maxlength attribute \"10\"", "evidence": ["EV-0035"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0025",
+    "statement": "When a step 1 field among name, dob, pan, addr and income fails validation, the system shall set aria-invalid=\"true\" on that field; fields that pass have aria-invalid=\"false\".",
+    "category": "nfr_accessibility",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "name, dob, pan, addr, income",
+    "rule": {"type": "aria_state", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "All five fields empty: aria-invalid \"true\" on name, dob, pan, addr, income", "evidence": ["EV-0018"]},
+      {"text": "dob rejected: aria-invalid \"true\"; dob accepted: aria-invalid \"false\"", "evidence": ["EV-0020", "EV-0021"]},
+      {"text": "income 0 rejected: aria-invalid \"true\"; income 1 accepted: aria-invalid \"false\"", "evidence": ["EV-0028", "EV-0030"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": ["aria-invalid was not recorded for employer, years and emi0 (no validation observed on those fields)."]
+  },
+  {
+    "dr_id": "DR-0026",
+    "statement": "The system opened step 2 with the Employer field empty; no error was shown.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "employer",
+    "rule": {"type": "optional", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: field label \"Employer\" carries no required/optional marker in evidence"],
+    "claims": [
+      {"text": "employer \"\": no field errors; advanced_to_step2 true", "evidence": ["EV-0031"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Check employer/business name empty for Self-employed and its display on review and officer console", "screen": "applicant.html step 1", "inputs_to_try": ["Self-employed with empty Business name"]}
+    ],
+    "open_questions": ["Is Employer intended to be optional?"]
+  },
+  {
+    "dr_id": "DR-0027",
+    "statement": "The system accepted Years with employer = -3 on step 1 without an error and opened step 2.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "years",
+    "rule": {"type": "range", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["nonsensical_value_accepted: negative years of employment"],
+    "claims": [
+      {"text": "years \"-3\": no field errors; advanced_to_step2 true", "evidence": ["EV-0032"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [
+      {"goal": "Check how negative years appear on review, officer console and in scoring", "screen": "applicant.html step 4, officer.html detail", "inputs_to_try": ["-3", "0", "100"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0028",
+    "statement": "The system accepted Existing monthly EMIs = -5000 on step 1 without an error, and the review page shows \"Existing EMIs\" as \"₹-5,000\".",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "emi0",
+    "rule": {"type": "range", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["nonsensical_value_accepted: negative existing EMIs", "similar_fields_behave_differently: Net monthly income rejects -5000 (EV-0029) while Existing EMIs accepts -5000"],
+    "claims": [
+      {"text": "emi0 \"-5000\": no field errors; advanced_to_step2 true", "evidence": ["EV-0033"]},
+      {"text": "Review page shows \"Existing EMIs\" \"₹-5,000\"", "evidence": ["EV-0034"]},
+      {"text": "Net monthly income -5000 is rejected with \"Enter your net monthly income\"", "evidence": ["EV-0029"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant", "SEG-application-review-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check whether negative EMIs lower the FOIR used in the auto-decision", "screen": "applicant.html submit + outcome", "inputs_to_try": ["income 30000, emi0 -50000, amount 500000, tenure 12"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0029",
+    "statement": "When Employment type is \"Self-employed\", the system shall label the employer field \"Business name\" and the years field \"Years in business\"; switching back to \"Salaried\" restores \"Employer\" and \"Years with employer\".",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "emp",
+    "rule": {"type": "conditional_label", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Self-employed: labels \"Business name\" and \"Years in business\"", "evidence": ["EV-0036"]},
+      {"text": "Back to Salaried: labels \"Employer\" and \"Years with employer\"", "evidence": ["EV-0037"]}
+    ],
+    "source_segments": ["SEG-application-personal-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0030",
+    "statement": "The system shall restrict the Loan amount slider to ₹50,000–₹15,00,000 in steps of ₹5,000 with a default of ₹3,00,000; requested values 2000000 and 10000 are set to 1500000 and 50000.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "amount",
+    "rule": {"type": "range", "min": 50000, "max": 1500000, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["input_constraint_no_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Slider attributes min 50000, max 1500000, step 5000, value 300000; label \"₹3,00,000\"", "evidence": ["EV-0038"]},
+      {"text": "Setting 2000000 results in value 1500000, label \"₹15,00,000\"", "evidence": ["EV-0039"]},
+      {"text": "Setting 10000 results in value 50000, label \"₹50,000\"", "evidence": ["EV-0040"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.9,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0031",
+    "statement": "The system shall restrict the Tenure slider to 12–60 months in steps of 1 with a default of 36 months; requested values 6 and 100 are set to 12 and 60.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "tenure",
+    "rule": {"type": "range", "min": 12, "max": 60, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["input_constraint_no_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Slider attributes min 12, max 60, step 1, value 36; label \"36 months\"", "evidence": ["EV-0038"]},
+      {"text": "Setting 6 results in value 12, label \"12 months\"", "evidence": ["EV-0039"]},
+      {"text": "Setting 100 results in value 60, label \"60 months\"", "evidence": ["EV-0040"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.9,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0032",
+    "statement": "The system shall offer exactly these Purpose options on step 2: \"Home renovation\", \"Medical\", \"Education\", \"Wedding\", \"Travel\", \"Debt consolidation\", \"Other\".",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "purpose",
+    "rule": {"type": "enumeration", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Purpose options listed: Home renovation, Medical, Education, Wedding, Travel, Debt consolidation, Other", "evidence": ["EV-0038"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0033",
+    "statement": "For a loan amount of ₹3,00,000, the system shall display an indicative rate of \"13.5%\" for tenures of 25 to 48 months; \"13%\" was shown at 24 months and \"14%\" at 49 months.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "indicative_rate",
+    "rule": {"type": "tier_range", "min": 25, "max": 48, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Tenure 24: rate \"13%\", EMI \"₹14,263\"", "evidence": ["EV-0041"]},
+      {"text": "Tenure 25: rate \"13.5%\", EMI \"₹13,833\"", "evidence": ["EV-0042"]},
+      {"text": "Tenure 48: rate \"13.5%\", EMI \"₹8,123\"", "evidence": ["EV-0043"]},
+      {"text": "Tenure 49: rate \"14%\", EMI \"₹8,073\"", "evidence": ["EV-0044"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [
+      {"goal": "Check whether the rate tiers depend on amount and the rates at tenure extremes", "screen": "applicant.html step 2", "inputs_to_try": ["amount 50000 tenure 24/25/48/49", "amount 1500000 tenure 24/25/48/49", "tenure 12", "tenure 60"]}
+    ],
+    "open_questions": ["Only amount ₹3,00,000 was tested; dependence on amount is not observed."]
+  },
+  {
+    "dr_id": "DR-0034",
+    "statement": "Step 2 shall display the indicative EMI with the label \"Indicative monthly EMI at <rate> p.a. — final rate depends on assessment\" (observed: \"₹10,181\" at ₹3,00,000, 36 months, \"13.5%\").",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "emi",
+    "rule": {"type": "computed_display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Default amount 300000, tenure 36: EMI \"₹10,181\", rate \"13.5%\"", "evidence": ["EV-0038"]},
+      {"text": "DOM label text \"Indicative monthly EMI at 13.5% p.a. — final rate depends on assessment\"", "evidence": ["EV-0027"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.78,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0035",
+    "statement": "At a FOIR of \"19%\" (income ₹80,000, existing EMIs ₹5,000, ₹3,00,000 over 36 months), the system shall show the eligibility hint \"Likely eligible\" with \"Based on your declared income and EMIs. This is an indication, not a decision.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "eligibility_hint",
+    "rule": {"type": "tier", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "FOIR \"19%\": eligibility \"Likely eligible\" / \"Based on your declared income and EMIs. This is an indication, not a decision.\", class \"elig ok\"", "evidence": ["EV-0045", "EV-0038"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Find the FOIR boundary between \"Likely eligible\" and \"Borderline\"", "screen": "applicant.html step 2", "inputs_to_try": ["Adjust amount/tenure to land FOIR at 39%, 40%, 41%, 49%, 50%"]}
+    ],
+    "open_questions": ["Band boundaries between hints were not observed."]
+  },
+  {
+    "dr_id": "DR-0036",
+    "statement": "At a FOIR of \"49%\" (income ₹80,000, existing EMIs ₹5,000, ₹10,00,000 over 36 months), the system shall show the eligibility hint \"Borderline\" with \"Consider a lower amount or a longer tenure. This is an indication, not a decision.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "eligibility_hint",
+    "rule": {"type": "tier", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "FOIR \"49%\": eligibility \"Borderline\" / \"Consider a lower amount or a longer tenure. This is an indication, not a decision.\", class \"elig warn\"", "evidence": ["EV-0046"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Find the FOIR boundary between \"Borderline\" and \"Unlikely to be approved at this amount\"", "screen": "applicant.html step 2", "inputs_to_try": ["Adjust amount/tenure to land FOIR at 59%, 60%, 61%"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0037",
+    "statement": "At a FOIR of \"174%\" (income ₹80,000, existing EMIs ₹5,000, ₹15,00,000 over 12 months), the system shall show the eligibility hint \"Unlikely to be approved at this amount\" with \"EMIs would exceed 60% of your income. You can still submit.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "eligibility_hint",
+    "rule": {"type": "tier", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "FOIR \"174%\": eligibility \"Unlikely to be approved at this amount\" / \"EMIs would exceed 60% of your income. You can still submit.\", class \"elig bad\"", "evidence": ["EV-0047"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [],
+    "open_questions": ["The text names 60% but the hint was only observed at 174%; the switch-over point is unconfirmed."]
+  },
+  {
+    "dr_id": "DR-0038",
+    "statement": "The FOIR shown on step 2 equals (existing monthly EMIs + indicative EMI) / net monthly income, rounded to a whole percent (19%, 49% and 174% observed).",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 2)",
+    "field": "foir",
+    "rule": {"type": "formula", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["inferred_from_three_data_points", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "(5000 + 10181) / 80000 = 18.98% shown as \"19%\"", "evidence": ["EV-0045"]},
+      {"text": "(5000 + 33935) / 80000 = 48.67% shown as \"49%\"", "evidence": ["EV-0046"]},
+      {"text": "(5000 + 133976) / 80000 = 173.72% shown as \"174%\"", "evidence": ["EV-0047"]}
+    ],
+    "source_segments": ["SEG-application-loan-applicant"],
+    "confidence": 0.65,
+    "follow_up_charters": [
+      {"goal": "Confirm FOIR formula with zero existing EMIs and a .5 rounding case", "screen": "applicant.html step 2", "inputs_to_try": ["income 100000, emi0 0", "values giving 49.5%"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0039",
+    "statement": "After \"Back\" is clicked on step 2, the system shall show step 1 with the previously entered values kept (name \"Priya Sharma\", income \"80000\") and the indicator \"Saved ✓\".",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": null,
+    "rule": {"type": "state_retention", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Step 1 visible with name \"Priya Sharma\", income \"80000\", saved indicator \"Saved ✓\"", "evidence": ["EV-0048"]}
+    ],
+    "source_segments": ["SEG-application-navigation-applicant"],
+    "confidence": 0.78,
+    "follow_up_charters": [
+      {"goal": "Check draft retention across page reload and sign-out mid-application", "screen": "applicant.html step 2/3", "inputs_to_try": ["Reload on step 3", "Sign out and back in on step 2", "Browser back button"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0040",
+    "statement": "For a Salaried applicant, step 3 shall list four required documents: \"Identity proof\", \"Address proof\", \"Bank statements\" and \"Latest salary slip\".",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "conditional_list", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "List: Identity proof (\"PAN card or passport\"), Address proof (\"Aadhaar (masked), utility bill or rent agreement\"), Bank statements (\"Last 3 months\"), Latest salary slip (\"Most recent month\"), each \"Required\"", "evidence": ["EV-0049"]},
+      {"text": "Step text: \"PDF, JPG or PNG, up to 5 MB each. Tap \"Upload\" to simulate a file upload.\"", "evidence": ["EV-0049"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": ["Upload is simulated, so the stated file types (PDF, JPG, PNG) and 5 MB limit cannot be tested in this prototype."]
+  },
+  {
+    "dr_id": "DR-0041",
+    "statement": "The system shall block \"Continue\" on step 3 with the message \"Upload all required documents to continue.\" when fewer than all four required documents are uploaded (observed with 0 and 1 of 4).",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "required_count", "min": 4, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "0 documents: \"Upload all required documents to continue.\"; still on step 3", "evidence": ["EV-0050"]},
+      {"text": "1 of 4 documents: \"Upload all required documents to continue.\"; still on step 3", "evidence": ["EV-0052"]},
+      {"text": "With all 4 uploaded, step 4 review opens showing \"Documents\" \"4 uploaded\"", "evidence": ["EV-0034"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant", "SEG-application-review-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [
+      {"goal": "Confirm the boundary at 3 of 4 documents", "screen": "applicant.html step 3", "inputs_to_try": ["Upload 3 of 4 and click Continue"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0042",
+    "statement": "After \"Upload\" is clicked for a document, the system shall show the toast \"Uploaded identityproof.pdf (2.1 MB)\" and replace the row's \"Required\"/\"Upload\" with the file name and a \"Remove\" button.",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Toast \"Uploaded identityproof.pdf (2.1 MB)\"; Identity proof row shows \"identityproof.pdf\" and \"Remove\"", "evidence": ["EV-0051"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0043",
+    "statement": "After \"Remove\" is clicked on an uploaded document, the system shall return the row to \"Required\" with an \"Upload\" button.",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "After Remove, Identity proof row shows \"Required\" and \"Upload\"", "evidence": ["EV-0053"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0044",
+    "statement": "For a Self-employed applicant, step 3 shall list \"Income tax returns\" (\"Last 2 years\") as the fourth required document instead of \"Latest salary slip\".",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "conditional_list", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Self-employed list: Identity proof, Address proof, Bank statements, Income tax returns (\"Last 2 years\"), each \"Required\"", "evidence": ["EV-0054"]},
+      {"text": "Salaried list has \"Latest salary slip\" as the fourth document", "evidence": ["EV-0049"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0045",
+    "statement": "After all four documents are uploaded as Salaried and Employment type is changed to Self-employed, the system shows every document as not uploaded, including Identity proof, Address proof and Bank statements, which both lists share.",
+    "category": "data_handling",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 3)",
+    "field": "documents",
+    "rule": {"type": "data_retention", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["data_lost: uploads for documents common to both employment types were cleared"],
+    "claims": [
+      {"text": "After uploading all 4, going back to step 1, choosing Self-employed and continuing to step 3, all four rows show \"Required\" and \"Upload\"", "evidence": ["EV-0054"]}
+    ],
+    "source_segments": ["SEG-application-documents-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Check whether changing other step 1 fields (not employment type) also clears uploads", "screen": "applicant.html step 1 -> step 3", "inputs_to_try": ["Change income after uploading", "Change name after uploading"]}
+    ],
+    "open_questions": ["Is resetting all uploads on an employment type change a deliberate design?"]
+  },
+  {
+    "dr_id": "DR-0046",
+    "statement": "The system shall block \"Submit application\" on step 4 when the bureau consent checkbox is not ticked, keep the user on step 4, and mark the consent box with the CSS class \"flag\"; no error text is shown.",
+    "category": "validation",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 4)",
+    "field": "consent",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_text_message: only a visual class change observed", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Submit without consent: still_on_step4 true, tracker_visible false, consent box class \"consent flag\"", "evidence": ["EV-0055"]},
+      {"text": "Consent label: \"I authorise the lender to obtain my credit report from a credit bureau to assess this application, and I have read the privacy notice. This is required to proceed.\"", "evidence": ["EV-0055"]},
+      {"text": "Visible text of the page contains no error message after the blocked submit", "evidence": ["EV-0055"]}
+    ],
+    "source_segments": ["SEG-application-submit-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["Is the 'flag' styling announced to screen-reader users?"]
+  },
+  {
+    "dr_id": "DR-0047",
+    "statement": "Step 4 shall display a summary with Name, Date of birth, PAN, Mobile, Employment, Net monthly income, Existing EMIs, Loan amount, Tenure, Purpose, Indicative EMI and the count of uploaded documents (\"4 uploaded\").",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 4)",
+    "field": null,
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Review lists the 12 labelled items including \"Indicative EMI\" \"₹10,181 / month\" and \"Documents\" \"4 uploaded\"", "evidence": ["EV-0055", "EV-0034"]}
+    ],
+    "source_segments": ["SEG-application-submit-applicant", "SEG-application-review-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0048",
+    "statement": "The step 4 review page renders HTML markup entered in Full name as live elements: name \"<i id=\"xss-probe\">Probe</i> Sharma\" creates an element with id \"xss-probe\" and the text shows \"Probe Sharma\".",
+    "category": "nfr_security",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 4)",
+    "field": "name",
+    "rule": {"type": "output_encoding", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["html_injection_rendered: user-supplied markup interpreted as DOM", "nonsensical_value_accepted: markup accepted as a name"],
+    "claims": [
+      {"text": "probe_element_rendered true; review name text \"Probe Sharma\"", "evidence": ["EV-0075"]}
+    ],
+    "source_segments": ["SEG-application-review-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [
+      {"goal": "Check other free-text fields for markup rendering", "screen": "applicant.html step 1 -> step 4; officer.html detail", "inputs_to_try": ["addr = <b id=\"p2\">x</b>", "employer = <b id=\"p3\">x</b>", "officer notes = <b id=\"p4\">x</b>"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0049",
+    "statement": "The officer console queue renders HTML markup from a submitted applicant name as live elements: name \"<i id=\"xss-probe\">Probe</i> Sharma\" creates an <i> element in the Credit Officer's queue row.",
+    "category": "nfr_security",
+    "actor": "Credit Officer",
+    "roles_observed": ["Applicant", "Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "name",
+    "rule": {"type": "output_encoding", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["html_injection_rendered: applicant-supplied markup interpreted as DOM in another user's view (stored injection)"],
+    "claims": [
+      {"text": "Application with the markup name was submitted and auto-approved (reference LN-2026-000128)", "evidence": ["EV-0073"]},
+      {"text": "Officer queue: probe_element_rendered true, rendered_tag \"I\", row text \"Probe Sharma\"", "evidence": ["EV-0074"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-console-queue-officer"],
+    "confidence": 0.85,
+    "follow_up_charters": [
+      {"goal": "Check the officer detail panel and activity log for markup rendering", "screen": "officer.html detail", "inputs_to_try": ["Open the Probe Sharma application detail"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0050",
+    "statement": "After a successful submission, the system shall show the toast \"Application submitted — reference <reference> sent by SMS and email\" with a reference in the form LN-2026-NNNNNN (observed \"LN-2026-000128\" and \"LN-2026-000129\").",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": "reference",
+    "rule": {"type": "format", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Toast \"Application submitted — reference LN-2026-000128 sent by SMS and email\"", "evidence": ["EV-0056", "EV-0061", "EV-0070"]},
+      {"text": "Toast \"Application submitted — reference LN-2026-000129 sent by SMS and email\"", "evidence": ["EV-0058"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-tracker-history-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": ["Whether an SMS or email is actually sent cannot be observed (no backend)."]
+  },
+  {
+    "dr_id": "DR-0051",
+    "statement": "A second application submitted in the same browser after reference \"LN-2026-000128\" shall receive the next reference \"LN-2026-000129\".",
+    "category": "data_handling",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": "reference",
+    "rule": {"type": "sequence", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["single_observation", "client_only_no_backend: references generated in browser storage"],
+    "claims": [
+      {"text": "Second submission's reference is LN-2026-000129; earlier application listed as LN-2026-000128", "evidence": ["EV-0058"]}
+    ],
+    "source_segments": ["SEG-tracker-history-applicant"],
+    "confidence": 0.72,
+    "follow_up_charters": [
+      {"goal": "Check reference uniqueness across browsers/devices", "screen": "applicant.html", "inputs_to_try": ["Submit from two fresh browser contexts and compare references"]}
+    ],
+    "open_questions": ["Every fresh browser context starts at LN-2026-000128 (EV-0056, EV-0057, EV-0059 to EV-0061); uniqueness across devices is not guaranteed by localStorage."]
+  },
+  {
+    "dr_id": "DR-0052",
+    "statement": "When an application with net monthly income ₹80,000, existing EMIs ₹5,000, ₹3,00,000 over 36 months and PAN ABCDE1234F is submitted, the system shall approve it automatically and display \"Approved\" with \"₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "status",
+    "rule": {"type": "auto_decision", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "Outcome \"Approved\" with the quoted text; stored status Approved, grade A", "evidence": ["EV-0056", "EV-0073"]},
+      {"text": "Tracker step \"Under review\" shows \"Not needed — decided automatically\"", "evidence": ["EV-0056"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant"],
+    "confidence": 0.86,
+    "follow_up_charters": [],
+    "open_questions": [
+      "Approved rate is 12% p.a. while step 2 showed an indicative 13.5% for the same amount and tenure (EV-0038); the step 2 label says \"final rate depends on assessment\".",
+      "Auto-approval happens without officer document verification, while an officer cannot approve until all documents are verified (EV-0063)."
+    ]
+  },
+  {
+    "dr_id": "DR-0053",
+    "statement": "For a grade A application (income ₹2,00,000, existing EMIs ₹0, tenure 60 months), the system shall auto-approve an amount of ₹5,00,000 and route ₹5,05,000 to the Senior queue with status Under review.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant", "Credit Officer"],
+    "entity": "Loan decision",
+    "field": "amount",
+    "rule": {"type": "auto_approval_ceiling", "min": null, "max": 500000, "min_confirmed": false, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "₹5,00,000 over 60 months: \"Approved\" \"₹5,00,000 over 60 months at 12.5% p.a. — EMI ₹11,249. We are preparing your loan for disbursement; you will hear from us within one working day.\"; stored Approved, grade A", "evidence": ["EV-0070"]},
+      {"text": "₹5,05,000 over 60 months: \"In progress\"; stored UnderReview, queue Senior, grade A", "evidence": ["EV-0071"]},
+      {"text": "Officer console shows the ₹5,05,000 application as \"Senior queue\"", "evidence": ["EV-0072"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-console-review-officer"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": ["Slider step is ₹5,000, so ₹5,00,001–₹5,04,999 cannot be entered through the UI."]
+  },
+  {
+    "dr_id": "DR-0054",
+    "statement": "For a Salaried applicant, the system shall reject an application with net monthly income below ₹20,000 with \"We couldn't approve this application\" and \"Reason: Income below minimum.\"; ₹20,000 was not rejected.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant", "Credit Officer"],
+    "entity": "Loan decision",
+    "field": "income",
+    "rule": {"type": "minimum", "min": 20000, "max": null, "min_confirmed": true, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "Income 19999 (EMIs 0, ₹50,000 over 60 months): \"We couldn't approve this application\" / \"Reason: Income below minimum. You can request a copy of the decision details from support.\"; stored reason INCOME_BELOW_MIN", "evidence": ["EV-0060"]},
+      {"text": "Income 20000 with the same other inputs: \"In progress\"; stored UnderReview", "evidence": ["EV-0061"]},
+      {"text": "Officer rule table for this application: \"BR-H02 Net monthly income ₹20,000 ≥ ₹20,000 Pass\"", "evidence": ["EV-0062"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-console-review-officer"],
+    "confidence": 0.9,
+    "follow_up_charters": [],
+    "open_questions": ["The Salaried minimum (₹20,000) differs from the Self-employed minimum (₹30,000, DR-0055); kept separate because employment type differs."]
+  },
+  {
+    "dr_id": "DR-0055",
+    "statement": "For a Self-employed applicant, the system shall reject an application with net monthly income below ₹30,000 with \"We couldn't approve this application\" and \"Reason: Income below minimum.\"; ₹30,000 was not rejected.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "income",
+    "rule": {"type": "minimum", "min": 30000, "max": null, "min_confirmed": true, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "Self-employed income 29999 (EMIs 0, ₹50,000 over 60 months): \"Reason: Income below minimum.\"; stored Rejected, INCOME_BELOW_MIN", "evidence": ["EV-0067"]},
+      {"text": "Self-employed income 30000 with the same other inputs: \"In progress\"; stored UnderReview", "evidence": ["EV-0068"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0056",
+    "statement": "When an application with PAN \"ABCDE1234Z\" (other inputs default) is submitted, the system shall reject it with \"We couldn't approve this application\" and \"Reason: Credit score below minimum.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "bureau_score",
+    "rule": {"type": "minimum", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "single_observation", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "PAN ABCDE1234Z: outcome \"Reason: Credit score below minimum. You can request a copy of the decision details from support.\"; stored Rejected, SCORE_BELOW_MIN", "evidence": ["EV-0057"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Check whether the PAN's last letter alone selects the simulated bureau result", "screen": "applicant.html submit", "inputs_to_try": ["PQRST6789Z", "ABCDE1234Y", "ABCDE1234W"]}
+    ],
+    "open_questions": ["Officer rule table shows threshold \"≥ 650\" for bureau score (EV-0062); the score for this PAN was not observed."]
+  },
+  {
+    "dr_id": "DR-0057",
+    "statement": "When an application with PAN \"ABCDE1234X\" (other inputs default) is submitted, the system shall reject it with \"We couldn't approve this application\" and \"Reason: Recent default on credit report.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "default_history",
+    "rule": {"type": "hard_rule", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "single_observation", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "PAN ABCDE1234X: outcome \"Reason: Recent default on credit report. You can request a copy of the decision details from support.\"; stored Rejected, RECENT_DEFAULT", "evidence": ["EV-0059"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Check other PANs ending in X", "screen": "applicant.html submit", "inputs_to_try": ["PQRST6789X"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0058",
+    "statement": "When an application with income ₹30,000, existing EMIs ₹15,000 and ₹5,00,000 over 12 months is submitted, the system shall reject it with \"We couldn't approve this application\" and \"Reason: Existing obligations too high for this loan.\"",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "foir",
+    "rule": {"type": "maximum", "min": null, "max": 60, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "single_observation", "client_only_no_backend: decisioning runs in the browser"],
+    "claims": [
+      {"text": "Outcome \"Reason: Existing obligations too high for this loan. You can request a copy of the decision details from support.\"; stored Rejected, FOIR_EXCEEDED, grade D", "evidence": ["EV-0069"]},
+      {"text": "Officer rule table lists \"BR-H07 FOIR (post-loan)\" with threshold \"≤ 60%\"", "evidence": ["EV-0062"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-console-review-officer"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Confirm the FOIR rejection boundary at 60%", "screen": "applicant.html submit", "inputs_to_try": ["Inputs giving post-loan FOIR of exactly 60%", "Inputs giving 61%"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0059",
+    "statement": "Applications stored with grade B and no hard-rule rejection were placed in status Under review (Officer queue) rather than auto-approved; grade A applications up to ₹5,00,000 were auto-approved.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan decision",
+    "field": "grade",
+    "rule": {"type": "routing", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: grade is the only differing stored attribute but amount/tenure/income also differ", "inferred_rule"],
+    "claims": [
+      {"text": "Salaried income 20000, ₹50,000 over 60 months: grade B, UnderReview, queue Officer", "evidence": ["EV-0061"]},
+      {"text": "Self-employed income 30000, ₹50,000 over 60 months: grade B, UnderReview, queue Officer", "evidence": ["EV-0068"]},
+      {"text": "Grade A applications auto-approved at ₹3,00,000 and ₹5,00,000", "evidence": ["EV-0056", "EV-0070"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant"],
+    "confidence": 0.6,
+    "follow_up_charters": [
+      {"goal": "Isolate whether grade alone drives auto-approval", "screen": "applicant.html submit", "inputs_to_try": ["Income 80000, ₹50,000 over 60 months (expect grade A?)", "Income 25000, ₹3,00,000 over 36 months"]}
+    ],
+    "open_questions": ["Grading inputs and the grade-to-routing rule are not visible to the applicant."]
+  },
+  {
+    "dr_id": "DR-0060",
+    "statement": "For an application in status Under review, the applicant tracker shall show \"In progress\" with \"We'll message you as soon as there's an update. Most applications are decided within 3 working days.\" and the step text \"A credit officer is reviewing your application\".",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "status",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "New submissions in UnderReview show the quoted outcome and step text", "evidence": ["EV-0061", "EV-0068", "EV-0071"]},
+      {"text": "Seeded application LN-2026-000124 shows the same text on sign-in", "evidence": ["EV-0076"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-tracker-status-applicant"],
+    "confidence": 0.9,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0061",
+    "statement": "The applicant tracker shall show the \"Start a new application\" button only when the application status is Rejected; it was hidden for Approved, Under review, Docs requested and Counter-offered.",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "start_new_button",
+    "rule": {"type": "conditional_visibility", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Visible for Rejected outcomes", "evidence": ["EV-0057", "EV-0059", "EV-0060", "EV-0067", "EV-0069", "EV-0101", "EV-0114"]},
+      {"text": "Hidden for Approved outcomes", "evidence": ["EV-0056", "EV-0066", "EV-0070", "EV-0112"]},
+      {"text": "Hidden for Under review", "evidence": ["EV-0061", "EV-0068", "EV-0071", "EV-0076"]},
+      {"text": "Hidden for Docs requested and Counter-offered", "evidence": ["EV-0077", "EV-0111"]}
+    ],
+    "source_segments": ["SEG-application-outcome-applicant", "SEG-tracker-status-applicant", "SEG-tracker-docs-applicant", "SEG-tracker-counteroffer-applicant"],
+    "confidence": 0.92,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0062",
+    "statement": "After a rejection, the system shall allow the same mobile number to submit a new application via \"Start a new application\", which receives its own reference and decision.",
+    "category": "business_rule",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application",
+    "field": null,
+    "rule": {"type": "reapplication", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "single_observation", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Mobile 9000000002 rejected (LN-2026-000128), then a new application is submitted and approved as LN-2026-000129", "evidence": ["EV-0058"]}
+    ],
+    "source_segments": ["SEG-tracker-history-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [
+      {"goal": "Check for any cooling-off period or re-application limit after rejection", "screen": "applicant.html tracker", "inputs_to_try": ["Re-apply immediately after an INCOME_BELOW_MIN rejection", "Re-apply three times in a row"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0063",
+    "statement": "When a mobile number has an earlier application, the tracker shall list it under \"Earlier applications\" as \"<reference> · <amount> · <status>\" (observed \"LN-2026-000128 · ₹3,00,000 · Rejected\").",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "earlier_applications",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "single_observation", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Earlier applications text \"Earlier applications\" / \"LN-2026-000128 · ₹3,00,000 · Rejected\"", "evidence": ["EV-0058"]}
+    ],
+    "source_segments": ["SEG-tracker-history-applicant"],
+    "confidence": 0.75,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0064",
+    "statement": "After a Credit Officer approves an application, the applicant tracker shall show \"Approved\" with \"₹50,000 over 60 months at 14% p.a. — EMI ₹1,163. We are preparing your loan for disbursement; you will hear from us within one working day.\" and mark \"Under review\" and \"Decision\" as complete.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant", "Credit Officer"],
+    "entity": "Application tracker",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: state shared through browser storage"],
+    "claims": [
+      {"text": "Officer approval saved", "evidence": ["EV-0065"]},
+      {"text": "Applicant tracker for LN-2026-000128 shows the quoted Approved text; Under review and Decision marked ✓", "evidence": ["EV-0066"]}
+    ],
+    "source_segments": ["SEG-tracker-status-applicant", "SEG-console-decision-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0065",
+    "statement": "After a Credit Officer rejects an application with reason \"Income could not be verified\", the applicant tracker shall show \"We couldn't approve this application\" with \"Reason: Income could not be verified. You can request a copy of the decision details from support.\"",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant", "Credit Officer"],
+    "entity": "Application tracker",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: state shared through browser storage"],
+    "claims": [
+      {"text": "Officer rejects LN-2026-000125 with reason INCOME_UNVERIFIABLE", "evidence": ["EV-0099"]},
+      {"text": "Applicant (9820022222) sees the quoted rejection text", "evidence": ["EV-0101"]}
+    ],
+    "source_segments": ["SEG-tracker-status-applicant", "SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0066",
+    "statement": "When an officer requests one document again, the applicant tracker shall show \"One document needs to be uploaded again\" with \"<document> — <reason>. Only this step is reopened; nothing else changes.\", an \"Upload again\" button, and the Verification step text \"We need one document again — see below\".",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "documents",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: state shared through browser storage"],
+    "claims": [
+      {"text": "Seeded LN-2026-000127: \"Latest salary slip — Unreadable. Only this step is reopened; nothing else changes.\" and \"Upload again\"", "evidence": ["EV-0077"]},
+      {"text": "LN-2026-000125 after officer request for salary slip: same text with \"Latest salary slip — Unreadable.\"", "evidence": ["EV-0116"]},
+      {"text": "LN-2026-000125 after officer request for bank statements: \"Bank statements — Documents inconsistent with declared details. Only this step is reopened; nothing else changes.\"", "evidence": ["EV-0118"]}
+    ],
+    "source_segments": ["SEG-tracker-docs-applicant"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": ["For LN-2026-000125 in Docs requested, the tracker's Decision step shows a timestamp (\"4 Dec 2026, 12:02 pm\") although no final decision exists (EV-0116, EV-0118); for seeded LN-2026-000127 it does not (EV-0077)."]
+  },
+  {
+    "dr_id": "DR-0067",
+    "statement": "After the applicant clicks \"Upload again\" on a requested document, the system shall show the toast \"Uploaded — back with the credit team\" and set the application status to Under review.",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Toast \"Uploaded — back with the credit team\"; stored status UnderReview; tracker shows \"A credit officer is reviewing your application\"", "evidence": ["EV-0078"]}
+    ],
+    "source_segments": ["SEG-tracker-docs-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0068",
+    "statement": "When an application is Counter-offered, the applicant tracker shall show \"We can offer revised terms\" with \"The requested amount wasn't approved, but you're eligible for the following. This offer is valid for 7 days.\", the requested and offered terms, and the buttons \"Accept revised offer\" and \"Decline\".",
+    "category": "ui_behavior",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "counter_offer",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Outcome text includes \"You asked for\" \"₹3,50,000 · 48 mo\" \"EMI ₹9,919\" and \"We can offer\" \"₹2,00,000 · 48 mo\" \"EMI ₹5,668 at 16%\" and \"Accept revised offer Decline\"", "evidence": ["EV-0111"]}
+    ],
+    "source_segments": ["SEG-tracker-counteroffer-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0069",
+    "statement": "After the applicant clicks \"Accept revised offer\", the system shall show the toast \"Offer accepted — approved at revised terms\" and the outcome \"Approved\" with \"₹2,00,000 over 48 months at 16% p.a. — EMI ₹5,668.\"",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "counter_offer",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Toast \"Offer accepted — approved at revised terms\"; outcome \"Approved\" / \"₹2,00,000 over 48 months at 16% p.a. — EMI ₹5,668. We are preparing your loan for disbursement; you will hear from us within one working day.\"", "evidence": ["EV-0112"]}
+    ],
+    "source_segments": ["SEG-tracker-counteroffer-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0070",
+    "statement": "After the applicant clicks \"Decline\" on a counter-offer, the system shall set the outcome to \"We couldn't approve this application\" with \"Reason: Other. Counter-offer declined by applicant. You can request a copy of the decision details from support.\"",
+    "category": "state_transition",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Application tracker",
+    "field": "counter_offer",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Counter-offer saved for LN-2026-000125 (₹2,00,000, 48 months)", "evidence": ["EV-0113"]},
+      {"text": "After Decline: quoted rejection text; \"Start a new application\" visible", "evidence": ["EV-0114"]}
+    ],
+    "source_segments": ["SEG-tracker-counteroffer-applicant", "SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0071",
+    "statement": "When a counter-offer is saved, the system shall store an expiry 7 days (604,800,000 ms) after the save time.",
+    "category": "business_rule",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer", "Applicant"],
+    "entity": "Counter-offer",
+    "field": "expires",
+    "rule": {"type": "expiry", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["derived_from_stored_value_and_timestamp", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Stored counter.expires 1796970727090 vs evidence timestamp 2026-12-04T06:32:07.248Z (1796365927248 ms): difference 604,799,842 ms, about 7 days", "evidence": ["EV-0103"]},
+      {"text": "Applicant text: \"This offer is valid for 7 days.\"", "evidence": ["EV-0111"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-tracker-counteroffer-applicant"],
+    "confidence": 0.7,
+    "follow_up_charters": [
+      {"goal": "Check what the applicant and officer see after the counter-offer expires", "screen": "applicant.html tracker", "inputs_to_try": ["Advance browser clock 7 days + 1 minute and sign in", "Click Accept revised offer after expiry"]}
+    ],
+    "open_questions": ["Behavior after expiry was not observed."]
+  },
+  {
+    "dr_id": "DR-0072",
+    "statement": "The system shall reject officer sign-in with a wrong password or an unknown User ID with the same message \"User ID or password is incorrect.\" and keep the console hidden.",
+    "category": "access_control",
+    "actor": "Officer (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Officer sign-in",
+    "field": "uid, pwd",
+    "rule": {"type": "authentication", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: credential check runs in the browser"],
+    "claims": [
+      {"text": "User ID \"m.iyer\", password \"wrong\": \"User ID or password is incorrect.\"; console hidden", "evidence": ["EV-0079"]},
+      {"text": "User ID \"a.nobody\", password \"demo\": \"User ID or password is incorrect.\"; console hidden", "evidence": ["EV-0080"]}
+    ],
+    "source_segments": ["SEG-console-login-officer"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Check for officer sign-in attempt limits or lockout", "screen": "officer.html sign-in", "inputs_to_try": ["10 consecutive wrong passwords for m.iyer, then the correct one"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0073",
+    "statement": "The system accepted officer sign-in with the upper-case User ID \"M.IYER\" and password \"demo\", signing in as \"Meera Iyer · Credit Officer · limit ₹5,00,000\".",
+    "category": "access_control",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer sign-in",
+    "field": "uid",
+    "rule": {"type": "case_insensitive_match", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: case-insensitive user IDs are common, no defect signal"],
+    "claims": [
+      {"text": "\"M.IYER\" / \"demo\": console visible, user bar \"Meera Iyer · Credit Officer · limit ₹5,00,000\"", "evidence": ["EV-0081"]}
+    ],
+    "source_segments": ["SEG-console-login-officer"],
+    "confidence": 0.78,
+    "follow_up_charters": [],
+    "open_questions": ["Is the password also case-insensitive? Not tested."]
+  },
+  {
+    "dr_id": "DR-0074",
+    "statement": "When an Anonymous user opens officer.html directly without signing in, the system shall show the officer sign-in screen and keep the console hidden.",
+    "category": "access_control",
+    "actor": "Anonymous",
+    "roles_observed": ["Anonymous"],
+    "entity": "Officer console",
+    "field": null,
+    "rule": {"type": "authentication_required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["client_only_no_backend: page guard in browser; see DR-0076 for bypass"],
+    "claims": [
+      {"text": "login_visible true, console_visible false", "evidence": ["EV-0082"]}
+    ],
+    "source_segments": ["SEG-console-access-anonymous"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0075",
+    "statement": "When a signed-in Applicant opens officer.html in the same tab, the system shall show the officer sign-in screen and keep the console hidden.",
+    "category": "access_control",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Officer console",
+    "field": null,
+    "rule": {"type": "role_separation", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["client_only_no_backend: page guard in browser"],
+    "claims": [
+      {"text": "Signed in as applicant, then officer.html: login_visible true, console_visible false", "evidence": ["EV-0083"]}
+    ],
+    "source_segments": ["SEG-console-access-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0076",
+    "statement": "Setting the browser sessionStorage key \"laas.officer.session\" to \"r.kulkarni\" and reloading officer.html opens the officer console as \"Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000\" without a password.",
+    "category": "access_control",
+    "actor": "Anonymous",
+    "roles_observed": ["Anonymous"],
+    "entity": "Officer console",
+    "field": null,
+    "rule": {"type": "authentication_bypass", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["unauthorized_access_works: Anonymous is blocked via direct URL (EV-0082) but gains Senior Credit Officer access by setting a client-side value", "client_only_no_backend"],
+    "claims": [
+      {"text": "After setting sessionStorage and reloading: console_visible true, user bar \"Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000\"", "evidence": ["EV-0084"]},
+      {"text": "Without that value, Anonymous sees the sign-in screen", "evidence": ["EV-0082"]}
+    ],
+    "source_segments": ["SEG-console-access-anonymous"],
+    "confidence": 0.86,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0077",
+    "statement": "After a Credit Officer signs in, the console shall open with the queue filter \"Awaiting review\" active, the count \"3 awaiting review\", only applications in status Under review listed, and the detail text \"Select an application from the queue to review it.\"",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "filter",
+    "rule": {"type": "default_state", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Active filter \"Awaiting review\", count \"3 awaiting review\", rows for LN-2026-000124, -000125, -000126 (all Under review)", "evidence": ["EV-0085"]},
+      {"text": "Docs requested application LN-2026-000127 is not in the default list but appears under \"All\"", "evidence": ["EV-0085", "EV-0088"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0078",
+    "statement": "When the Credit Officer selects the queue filter \"Docs requested\", the system shall list only applications in status Docs requested.",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "filter",
+    "rule": {"type": "filter", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Active filter \"Docs requested\"; one row \"2d Sunita Rao LN-2026-000127 ₹2,00,000 24 mo C Docs requested\"", "evidence": ["EV-0086"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0079",
+    "statement": "When a queue filter matches no applications, the system shall show \"No applications match this filter.\"",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "filter",
+    "rule": {"type": "empty_state", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Filter \"Decided\" with no decided applications: no rows, \"No applications match this filter.\" visible", "evidence": ["EV-0087"]},
+      {"text": "Message hidden when the filter has rows", "evidence": ["EV-0086"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [
+      {"goal": "Check that the Decided filter lists applications after decisions", "screen": "officer.html queue", "inputs_to_try": ["Approve one application, then click filter Decided"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0080",
+    "statement": "When the Credit Officer selects the queue filter \"All\", the system shall list applications of every status (observed: 3 Under review and 1 Docs requested).",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "filter",
+    "rule": {"type": "filter", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Active filter \"All\"; 4 rows: LN-2026-000127 (Docs requested), -000124, -000125, -000126 (Under review)", "evidence": ["EV-0088"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0081",
+    "statement": "Clicking the \"Amount\" column header shall sort the queue by amount ascending; clicking it again shall sort descending.",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "amount",
+    "rule": {"type": "sort_toggle", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "First click: ₹2,00,000, ₹3,50,000, ₹6,50,000, ₹8,00,000", "evidence": ["EV-0089"]},
+      {"text": "Second click: ₹8,00,000, ₹6,50,000, ₹3,50,000, ₹2,00,000", "evidence": ["EV-0090"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer"],
+    "confidence": 0.86,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0082",
+    "statement": "The Credit Officer's queue lists applications routed to the Senior queue (rows labelled \"· Senior\"), and the Credit Officer can open them.",
+    "category": "access_control",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer review queue",
+    "field": "queue",
+    "rule": {"type": "visibility", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: Credit Officer sees Senior-queue items but Approve/Counter-offer are disabled above limit (DR-0084)"],
+    "claims": [
+      {"text": "Default view includes \"LN-2026-000124 · High risk · Senior\" and \"LN-2026-000126 · Senior\"", "evidence": ["EV-0085"]},
+      {"text": "Credit Officer opens the Senior-queue application LN-2026-000128 (₹5,05,000)", "evidence": ["EV-0072"]}
+    ],
+    "source_segments": ["SEG-console-queue-officer", "SEG-console-review-officer"],
+    "confidence": 0.78,
+    "follow_up_charters": [],
+    "open_questions": ["Is the Credit Officer meant to see Senior-queue applications?"]
+  },
+  {
+    "dr_id": "DR-0083",
+    "statement": "The application detail shall show a rule evaluation table with rules BR-H01 to BR-H07 (Age at submission, Net monthly income, Bureau score, Default in last 24 months, PAN verified, Identity verified, FOIR (post-loan)) and their Input, Threshold and Result.",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer application detail",
+    "field": "rules",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Rule table for LN-2026-000128 (Priya Sharma) with thresholds \"21–60\", \"≥ ₹20,000\", \"≥ 650\", \"None\", \"Verified\", \"Verified\", \"≤ 60%\"", "evidence": ["EV-0062"]},
+      {"text": "Rule table for Rohan Mehta with income threshold \"≥ ₹30,000\" and title \"Rule evaluation — 0 hard-rule failure(s) · 57 points → grade C · routing: Senior Queue\"", "evidence": ["EV-0091"]}
+    ],
+    "source_segments": ["SEG-console-review-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0084",
+    "statement": "When a Credit Officer (approval limit ₹5,00,000) opens an application whose requested amount exceeds ₹5,00,000, the system shall disable the \"Approve\" and \"Counter-offer\" outcomes and keep \"Reject\", \"Request documents\" and \"Escalate to senior officer\" enabled.",
+    "category": "access_control",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "outcome",
+    "rule": {"type": "approval_limit", "min": null, "max": 500000, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "₹5,05,000 application: Approve and Counter-offer disabled; Reject, Request documents, Escalate enabled", "evidence": ["EV-0072"]},
+      {"text": "₹8,00,000 application: same enabled/disabled outcomes", "evidence": ["EV-0091"]},
+      {"text": "₹50,000 application approved by the Credit Officer", "evidence": ["EV-0065"]},
+      {"text": "₹3,50,000 application counter-offered by the Credit Officer", "evidence": ["EV-0103"]}
+    ],
+    "source_segments": ["SEG-console-review-officer", "SEG-console-decision-officer"],
+    "confidence": 0.85,
+    "follow_up_charters": [
+      {"goal": "Confirm the limit boundary at exactly ₹5,00,000", "screen": "officer.html detail as m.iyer", "inputs_to_try": ["Application of exactly ₹5,00,000 that is Under review (e.g. grade B/C so it is not auto-approved)"]}
+    ],
+    "open_questions": ["Whether ₹5,00,000 exactly is approvable by the Credit Officer was not observed."]
+  },
+  {
+    "dr_id": "DR-0085",
+    "statement": "When a Credit Officer opens an application above the approval limit, the system shall show the banner \"Requested amount <amount> exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.\"",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer application detail",
+    "field": "banner",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Banner \"Requested amount ₹5,05,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.\"", "evidence": ["EV-0072"]},
+      {"text": "Banner \"Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.\"", "evidence": ["EV-0091"]}
+    ],
+    "source_segments": ["SEG-console-review-officer"],
+    "confidence": 0.88,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0086",
+    "statement": "After a Credit Officer saves the outcome \"Escalate to senior officer\", the system shall show the toast \"Escalated — sign in as r.kulkarni to decide\" and the application shall stay in status Under review.",
+    "category": "state_transition",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "outcome",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Toast \"Escalated — sign in as r.kulkarni to decide\"; header \"Rohan Mehta Grade C Under review\"", "evidence": ["EV-0092"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["Escalation produced no visible change to the Senior Credit Officer's outcome options (compare EV-0093 with EV-0095)."]
+  },
+  {
+    "dr_id": "DR-0087",
+    "statement": "After an escalation, the system shall add an activity entry \"<officer name> escalated to senior queue — <notes>\" (observed \"Meera Iyer escalated to senior queue — Above my limit\").",
+    "category": "data_handling",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Application activity log",
+    "field": "activity",
+    "rule": {"type": "audit_entry", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: log kept in browser storage"],
+    "claims": [
+      {"text": "Activity starts with \"04/12/26, 12:01 pmMeera Iyer escalated to senior queue — Above my limit\"", "evidence": ["EV-0092"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.78,
+    "follow_up_charters": [
+      {"goal": "Check activity entries for approve, reject, counter-offer and document requests", "screen": "officer.html detail", "inputs_to_try": ["Each outcome, then read the activity list"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0088",
+    "statement": "When a Senior Credit Officer (limit ₹15,00,000) opens a ₹8,00,000 application, the system shall enable \"Approve\", \"Reject\", \"Counter-offer\" and \"Request documents\" and not offer \"Escalate to senior officer\", whether or not the application was escalated.",
+    "category": "access_control",
+    "actor": "Senior Credit Officer",
+    "roles_observed": ["Senior Credit Officer"],
+    "entity": "Officer decision",
+    "field": "outcome",
+    "rule": {"type": "approval_limit", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Escalated application: user bar \"Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000\"; Approve, Reject, Counter-offer, Request documents enabled; no Escalate option", "evidence": ["EV-0093"]},
+      {"text": "Same application without escalation: same options", "evidence": ["EV-0095"]}
+    ],
+    "source_segments": ["SEG-console-review-senior"],
+    "confidence": 0.85,
+    "follow_up_charters": [
+      {"goal": "Confirm the Senior Credit Officer limit at ₹15,00,000 (amount slider max is ₹15,00,000)", "screen": "officer.html detail as r.kulkarni", "inputs_to_try": ["Application of ₹15,00,000"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0089",
+    "statement": "After a Senior Credit Officer approves a ₹8,00,000 application, the system shall set the status to Approved and show the toast \"Decision saved and applicant notified\".",
+    "category": "state_transition",
+    "actor": "Senior Credit Officer",
+    "roles_observed": ["Senior Credit Officer"],
+    "entity": "Officer decision",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Header \"Rohan Mehta Grade C Approved\"; toast \"Decision saved and applicant notified\"", "evidence": ["EV-0094"]}
+    ],
+    "source_segments": ["SEG-console-decision-senior"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0090",
+    "statement": "When an officer opens a grade C application within their approval limit, the system shall show the banner \"Flagged high risk — grade C. Review obligations and documents carefully.\"",
+    "category": "ui_behavior",
+    "actor": "Credit Officer, Senior Credit Officer",
+    "roles_observed": ["Credit Officer", "Senior Credit Officer"],
+    "entity": "Officer application detail",
+    "field": "banner",
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Credit Officer on Anjali Desai (grade C, ₹3,50,000): quoted banner", "evidence": ["EV-0096"]},
+      {"text": "Senior Credit Officer on Rohan Mehta (grade C, ₹8,00,000): quoted banner", "evidence": ["EV-0093", "EV-0095"]},
+      {"text": "Credit Officer on Rohan Mehta (over limit) sees the approval-limit banner instead", "evidence": ["EV-0091"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-console-review-senior", "SEG-console-review-officer"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0091",
+    "statement": "The system shall block \"Approve\" while any document is Pending with the message \"Verify all documents before approving.\"; after all four documents are verified, Approve succeeds.",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "documents",
+    "rule": {"type": "precondition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Approve with 4 Pending documents: \"Verify all documents before approving.\"; header still \"Under review\"", "evidence": ["EV-0063"]},
+      {"text": "After verifying all 4, Approve saves: header \"Priya Sharma Grade B Approved\"", "evidence": ["EV-0064", "EV-0065"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.88,
+    "follow_up_charters": [
+      {"goal": "Confirm the boundary with 3 of 4 documents verified", "screen": "officer.html detail", "inputs_to_try": ["Verify 3 of 4, then Approve"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0092",
+    "statement": "After an officer clicks \"Verify\" on a Pending document, the system shall change that document's status to \"Verified\".",
+    "category": "state_transition",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Application documents",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Before: 4 documents \"Pending\" with \"Verify\"", "evidence": ["EV-0062"]},
+      {"text": "After clicking Verify on all 4: each shows \"Verified\"", "evidence": ["EV-0064"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-console-review-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["No option to reject or un-verify a single document was observed."]
+  },
+  {
+    "dr_id": "DR-0093",
+    "statement": "After an officer decision is saved, the system shall show the toast \"Decision saved and applicant notified\".",
+    "category": "ui_behavior",
+    "actor": "Credit Officer, Senior Credit Officer",
+    "roles_observed": ["Credit Officer", "Senior Credit Officer"],
+    "entity": "Officer decision",
+    "field": null,
+    "rule": {"type": "confirmation", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Approve (Credit Officer)", "evidence": ["EV-0065"]},
+      {"text": "Approve (Senior Credit Officer)", "evidence": ["EV-0094"]},
+      {"text": "Reject", "evidence": ["EV-0099"]},
+      {"text": "Counter-offer", "evidence": ["EV-0103"]},
+      {"text": "Request documents", "evidence": ["EV-0115"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-console-decision-senior"],
+    "confidence": 0.92,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0094",
+    "statement": "After a decision is saved, the system shall remove the decision panel and show the banner \"No decision actions available in status <status>.\" (observed for Approved, Rejected, Counter-offered and Docs requested).",
+    "category": "state_transition",
+    "actor": "Credit Officer, Senior Credit Officer",
+    "roles_observed": ["Credit Officer", "Senior Credit Officer"],
+    "entity": "Officer decision",
+    "field": null,
+    "rule": {"type": "terminal_state", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "consistent_across_observations", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "\"No decision actions available in status Approved.\"; decision panel absent", "evidence": ["EV-0065", "EV-0094"]},
+      {"text": "\"No decision actions available in status Rejected.\"; decision panel absent", "evidence": ["EV-0099", "EV-0100"]},
+      {"text": "\"No decision actions available in status Counter-offered.\"", "evidence": ["EV-0103"]},
+      {"text": "\"No decision actions available in status Docs requested.\"", "evidence": ["EV-0115"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-console-decision-senior", "SEG-console-review-officer"],
+    "confidence": 0.92,
+    "follow_up_charters": [],
+    "open_questions": ["In Docs requested status the officer has no actions until the applicant re-uploads; whether an officer can cancel the request was not observed."]
+  },
+  {
+    "dr_id": "DR-0095",
+    "statement": "The system shall reject \"Save decision\" with no outcome chosen with the message \"Choose an outcome.\"",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "outcome",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Save decision without outcome: \"Choose an outcome.\"; header \"Anjali Desai Grade C Under review\"", "evidence": ["EV-0096"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0096",
+    "statement": "The system shall reject a \"Reject\" decision with no reason selected with the message \"A reason is required for reject and counter-offer.\" and keep the status Under review.",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "reason",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Reject with reason \"(none)\": \"A reason is required for reject and counter-offer.\"; stored status UnderReview, reason null", "evidence": ["EV-0097"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.84,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0097",
+    "statement": "The system shall reject a \"Counter-offer\" decision with no reason selected with the message \"A reason is required for reject and counter-offer.\" and keep the status Under review.",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "reason",
+    "rule": {"type": "required", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Counter-offer ₹2,00,000/48 months with reason \"(none)\": \"A reason is required for reject and counter-offer.\"; stored UnderReview, counter null", "evidence": ["EV-0098"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.84,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0098",
+    "statement": "After a Credit Officer saves \"Reject\" with reason \"Income could not be verified\", the system shall set the status to Rejected with stored reason INCOME_UNVERIFIABLE.",
+    "category": "state_transition",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Header \"Anjali Desai Grade C Rejected\"; stored status Rejected, reason INCOME_UNVERIFIABLE", "evidence": ["EV-0099"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0099",
+    "statement": "The system shall reject a Credit Officer counter-offer amount outside ₹50,000–₹5,00,000 with the message \"Revised amount must be between ₹50,000 and ₹5,00,000.\"",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Counter-offer",
+    "field": "amount",
+    "rule": {"type": "range", "min": 50000, "max": 500000, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "45000: \"Revised amount must be between ₹50,000 and ₹5,00,000.\"; stays Under review", "evidence": ["EV-0102"]},
+      {"text": "50000: saved, status Counter-offered", "evidence": ["EV-0103"]},
+      {"text": "500000: saved, status Counter-offered", "evidence": ["EV-0104"]},
+      {"text": "505000: \"Revised amount must be between ₹50,000 and ₹5,00,000.\"; stays Under review", "evidence": ["EV-0105"]},
+      {"text": "Field label \"Revised amount (₹, max ₹5,00,000)\"", "evidence": ["EV-0119"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.92,
+    "follow_up_charters": [
+      {"goal": "Check the counter-offer amount range for the Senior Credit Officer", "screen": "officer.html detail as r.kulkarni", "inputs_to_try": ["500000", "505000", "1500000", "1505000"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0100",
+    "statement": "The system shall reject a counter-offer tenure outside 12–60 months with the message \"Tenure must be 12–60 months.\"",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Counter-offer",
+    "field": "tenure",
+    "rule": {"type": "range", "min": 12, "max": 60, "min_confirmed": true, "max_confirmed": true},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["explicit_message", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "11 months: \"Tenure must be 12–60 months.\"", "evidence": ["EV-0106"]},
+      {"text": "12 months: saved, Counter-offered", "evidence": ["EV-0107"]},
+      {"text": "60 months: saved, Counter-offered", "evidence": ["EV-0108"]},
+      {"text": "61 months: \"Tenure must be 12–60 months.\"", "evidence": ["EV-0109"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.92,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0101",
+    "statement": "The system accepted a Credit Officer counter-offer of ₹5,00,000 on an application that requested ₹3,50,000, saving it as Counter-offered.",
+    "category": "validation",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Counter-offer",
+    "field": "amount",
+    "rule": {"type": "relative_limit", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["nonsensical_value_accepted: counter-offer amount above the requested amount, with reason \"Amount above risk appetite\""],
+    "claims": [
+      {"text": "Counter-offer 500000 / 48 months saved; stored counter.amount 500000, reason AMOUNT_ABOVE_RISK_APPETITE", "evidence": ["EV-0104"]},
+      {"text": "Anjali Desai LN-2026-000125 requested ₹3,50,000", "evidence": ["EV-0085", "EV-0111"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-console-queue-officer"],
+    "confidence": 0.8,
+    "follow_up_charters": [
+      {"goal": "Check what the applicant sees and can accept for a counter-offer above the requested amount", "screen": "applicant.html tracker", "inputs_to_try": ["Counter-offer 500000 on LN-2026-000125, then Accept revised offer"]}
+    ],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0102",
+    "statement": "For grade C application LN-2026-000125, the system stored counter-offer rates of 15.5% at 12 months, 16% at 48 months and 16.5% at 60 months.",
+    "category": "business_rule",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Counter-offer",
+    "field": "rate",
+    "rule": {"type": "pricing", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "pricing_rule_not_visible_in_ui"],
+    "claims": [
+      {"text": "₹2,00,000 / 12 months: rate 15.5", "evidence": ["EV-0107"]},
+      {"text": "₹2,00,000 / 48 months: rate 16; ₹50,000 and ₹5,00,000 / 48 months: rate 16", "evidence": ["EV-0110", "EV-0103", "EV-0104"]},
+      {"text": "₹2,00,000 / 60 months: rate 16.5", "evidence": ["EV-0108"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.7,
+    "follow_up_charters": [
+      {"goal": "Check counter-offer rate for other grades and tenure boundaries 24/25 and 48/49", "screen": "officer.html detail", "inputs_to_try": ["Grade A or B application with tenure 24, 25, 48, 49"]}
+    ],
+    "open_questions": ["Is the counter-offer rate linked to the grade and the step 2 tenure tiers?"]
+  },
+  {
+    "dr_id": "DR-0103",
+    "statement": "The system saved a \"Request documents\" decision with no reason selected and stored the document's re-upload reason as \"Unreadable\", which the applicant sees as \"Latest salary slip — Unreadable.\"",
+    "category": "data_handling",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer", "Applicant"],
+    "entity": "Officer decision",
+    "field": "reason",
+    "rule": {"type": "default_value", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["intent_unclear: label is \"Reason shown to applicant\" (not \"(required)\") and a default is applied, but the applicant sees a reason the officer did not choose"],
+    "claims": [
+      {"text": "RequestDocuments, reason \"(none)\", document SalarySlip: saved; status DocsRequested; SalarySlip status ReuploadRequested, reason \"Unreadable\"", "evidence": ["EV-0115"]},
+      {"text": "Applicant sees \"Latest salary slip — Unreadable. Only this step is reopened; nothing else changes.\"", "evidence": ["EV-0116"]},
+      {"text": "Reason label for Request documents is \"Reason shown to applicant\"", "evidence": ["EV-0119"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-tracker-docs-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": ["Is \"Unreadable\" an intended default reason for document requests?"]
+  },
+  {
+    "dr_id": "DR-0104",
+    "statement": "After a Credit Officer saves \"Request documents\" for Bank statements with reason \"Documents inconsistent with declared details\", the system shall set the status to Docs requested and mark Bank statements as ReuploadRequested with that reason.",
+    "category": "state_transition",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "status",
+    "rule": {"type": "transition", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Header \"Anjali Desai Grade C Docs requested\"; BankStatement status ReuploadRequested, reason \"Documents inconsistent with declared details\"; other documents stay Verified", "evidence": ["EV-0117"]},
+      {"text": "Applicant sees \"Bank statements — Documents inconsistent with declared details.\"", "evidence": ["EV-0118"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-tracker-docs-applicant"],
+    "confidence": 0.85,
+    "follow_up_charters": [],
+    "open_questions": ["Application-level stored reason stays null for Request documents (EV-0117)."]
+  },
+  {
+    "dr_id": "DR-0105",
+    "statement": "The decision form shall show fields by outcome: Reject shows \"Reason (required)\"; Counter-offer shows \"Reason (required)\" and the revised amount/tenure fields; Request documents shows \"Reason shown to applicant\" and a document selector; Approve shows no reason field.",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "outcome",
+    "rule": {"type": "conditional_fields", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "per_outcome visibility: Reject reason visible, counter hidden, document hidden; CounterOffer reason + counter visible; RequestDocuments reason (\"Reason shown to applicant\") + document visible; Approve reason hidden", "evidence": ["EV-0119"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": ["Counter-offer amount default was \"210000\" for a ₹3,50,000 application (EV-0119); the default rule is not known."]
+  },
+  {
+    "dr_id": "DR-0106",
+    "statement": "The decision reason list shall contain \"Select a reason…\" followed by: \"Age outside 21–60\", \"Income below minimum\", \"Credit score below minimum\", \"Recent default on credit report\", \"KYC verification failed\", \"Existing obligations too high for this loan\", \"Internal policy\", \"Income could not be verified\", \"Documents inconsistent with declared details\", \"Amount above risk appetite for profile\", \"Other\".",
+    "category": "ui_behavior",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer"],
+    "entity": "Officer decision",
+    "field": "reason",
+    "rule": {"type": "enumeration", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Reasons list as quoted", "evidence": ["EV-0119"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": ["The same reason list is shown for Reject, Counter-offer and Request documents; whether it differs per outcome was not captured."]
+  },
+  {
+    "dr_id": "DR-0107",
+    "statement": "Officer decision notes shall not be shown to the applicant: the notes field placeholder reads \"Visible to auditors; not shown to the applicant.\" and the applicant's rejection view does not contain the note \"Bank credits do not match payslip\".",
+    "category": "data_handling",
+    "actor": "Credit Officer",
+    "roles_observed": ["Credit Officer", "Applicant"],
+    "entity": "Officer decision",
+    "field": "notes",
+    "rule": {"type": "visibility", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: notes are stored in browser storage readable by any page user"],
+    "claims": [
+      {"text": "Notes placeholder \"Visible to auditors; not shown to the applicant.\"", "evidence": ["EV-0119"]},
+      {"text": "Reject saved with notes \"Bank credits do not match payslip\"", "evidence": ["EV-0099"]},
+      {"text": "Applicant outcome text shows only \"Reason: Income could not be verified. You can request a copy of the decision details from support.\" with no notes", "evidence": ["EV-0101"]}
+    ],
+    "source_segments": ["SEG-console-decision-officer", "SEG-tracker-status-applicant"],
+    "confidence": 0.78,
+    "follow_up_charters": [],
+    "open_questions": ["Notes are stored in browser storage; whether the applicant page can read them from storage was not checked."]
+  },
+  {
+    "dr_id": "DR-0108",
+    "statement": "The landing page shall show the heading \"Two applications, one set of rules\" with the links \"Apply for a loan\" (applicant.html) and \"Credit officer sign-in\" (officer.html).",
+    "category": "ui_behavior",
+    "actor": "Anonymous",
+    "roles_observed": ["Anonymous"],
+    "entity": "Landing page",
+    "field": null,
+    "rule": {"type": "display", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "uncertain",
+    "flag_reasons": ["no_defect_signal", "client_only_no_backend: intended requires UI and server enforcement; app has no backend"],
+    "claims": [
+      {"text": "Heading and two links with hrefs as quoted", "evidence": ["EV-0001"]}
+    ],
+    "source_segments": ["SEG-landing-view-anonymous"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0109",
+    "statement": "The OTP input (id \"otp\") on applicant.html has no associated label or aria-label; its only text cue is the placeholder \"••••••\".",
+    "category": "nfr_accessibility",
+    "actor": "Applicant (not signed in)",
+    "roles_observed": ["Anonymous"],
+    "entity": "Applicant sign-in",
+    "field": "otp",
+    "rule": {"type": "accessible_name", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["nfr_violation: form control without accessible name (also reported by nfr/results.json form_controls_without_label for applicant.html)"],
+    "claims": [
+      {"text": "DOM: <input id=\"otp\" class=\"otp\" inputmode=\"numeric\" maxlength=\"6\" placeholder=\"••••••\"> with no <label for=\"otp\"> and no aria-label", "evidence": ["EV-0005"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.82,
+    "follow_up_charters": [],
+    "open_questions": []
+  },
+  {
+    "dr_id": "DR-0110",
+    "statement": "The read-only mobile input (id \"mobileRO\") on step 1 has no accessible name: its visible label \"Mobile (verified)\" is not associated with the input (no for attribute, no aria-label).",
+    "category": "nfr_accessibility",
+    "actor": "Applicant",
+    "roles_observed": ["Applicant"],
+    "entity": "Loan application (step 1)",
+    "field": "mobileRO",
+    "rule": {"type": "accessible_name", "min": null, "max": null, "min_confirmed": false, "max_confirmed": false},
+    "enforced_at": "client",
+    "flag": "likely_defect",
+    "flag_reasons": ["nfr_violation: form control without accessible name (also reported by nfr/results.json form_controls_without_label for applicant.html)"],
+    "claims": [
+      {"text": "DOM: <label>Mobile (verified)</label><input id=\"mobileRO\" disabled=\"\"> with no for attribute or aria-label", "evidence": ["EV-0015"]}
+    ],
+    "source_segments": ["SEG-login-otp-applicant"],
+    "confidence": 0.8,
+    "follow_up_charters": [],
+    "open_questions": []
+  }
+]

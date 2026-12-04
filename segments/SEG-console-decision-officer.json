@@ -1,0 +1,690 @@
+{
+  "segment_id": "SEG-console-decision-officer",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Approve with documents still pending",
+      "evidence_id": "EV-0063",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": null,
+        "decision_error": "Verify all documents before approving.",
+        "toast": "",
+        "header": "Priya Sharma Grade B Under review"
+      }
+    },
+    {
+      "action": "Verify documents",
+      "evidence_id": "EV-0064",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "documents": "Documents\nIdentity proof\nidentityproof.pdf\nVerified\nAddress proof\naddressproof.pdf\nVerified\nBank statements\nbankstatement.pdf\nVerified\nLatest salary slip\nsalaryslip.pdf\nVerified"
+      }
+    },
+    {
+      "action": "Approve after all documents verified",
+      "evidence_id": "EV-0065",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Approved.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Priya Sharma Grade B Approved",
+        "decision_panel_present": false
+      }
+    },
+    {
+      "action": "Escalate to senior officer",
+      "evidence_id": "EV-0092",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "toast": "Escalated — sign in as r.kulkarni to decide",
+        "header": "Rohan Mehta Grade C Under review",
+        "queue_row": "31h\tRohan Mehta\nLN-2026-000124 · High risk · Senior\t₹8,00,000\n48 mo\tC\tUnder review",
+        "activity": "04/12/26, 12:01 pmMeera Iyer escalated to senior queue — Above my limit\n03/12/26, 5:02 amApplicant notified by SMS and email\n03/12/26, 5:02 amRouted to Senior queue — flagged high risk\n03/12/26, 5:02 amRule set v1.0 evaluated — 0 hard-rule failure(s), 57 points, grade C"
+      }
+    },
+    {
+      "action": "Decision: no outcome chosen",
+      "evidence_id": "EV-0096",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "Choose an outcome.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review"
+      }
+    },
+    {
+      "action": "Decision: Reject without reason",
+      "evidence_id": "EV-0097",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "A reason is required for reject and counter-offer.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer without reason",
+      "evidence_id": "EV-0098",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "A reason is required for reject and counter-offer.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Reject with reason Income could not be verified",
+      "evidence_id": "EV-0099",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Rejected.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Rejected",
+        "stored": {
+          "status": "Rejected",
+          "reason": "INCOME_UNVERIFIABLE",
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 45000, tenure 48",
+      "evidence_id": "EV-0102",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "Revised amount must be between ₹50,000 and ₹5,00,000.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 50000, tenure 48",
+      "evidence_id": "EV-0103",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 50000,
+            "tenure": 48,
+            "rate": 16,
+            "emi": 1417.0140402395873,
+            "expires": 1796970727090
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 500000, tenure 48",
+      "evidence_id": "EV-0104",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 500000,
+            "tenure": 48,
+            "rate": 16,
+            "emi": 14170.14040239587,
+            "expires": 1796970728975
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 505000, tenure 48",
+      "evidence_id": "EV-0105",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "Revised amount must be between ₹50,000 and ₹5,00,000.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 200000, tenure 11",
+      "evidence_id": "EV-0106",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "Tenure must be 12–60 months.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 200000, tenure 12",
+      "evidence_id": "EV-0107",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 200000,
+            "tenure": 12,
+            "rate": 15.5,
+            "emi": 18098.88327676867,
+            "expires": 1796970735786
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 200000, tenure 60",
+      "evidence_id": "EV-0108",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 200000,
+            "tenure": 60,
+            "rate": 16.5,
+            "emi": 4916.904219264477,
+            "expires": 1796970737539
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer amount 200000, tenure 61",
+      "evidence_id": "EV-0109",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "decision_error": "Tenure must be 12–60 months.",
+        "toast": "",
+        "header": "Anjali Desai Grade C Under review",
+        "stored": {
+          "status": "UnderReview",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer 200000 over 48 months",
+      "evidence_id": "EV-0110",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 200000,
+            "tenure": 48,
+            "rate": 16,
+            "emi": 5668.056160958349,
+            "expires": 1796970741094
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Counter-offer 200000 over 48 months (to decline)",
+      "evidence_id": "EV-0113",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Counter-offered.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Counter-offered",
+        "stored": {
+          "status": "CounterOffered",
+          "reason": "AMOUNT_ABOVE_RISK_APPETITE",
+          "counter": {
+            "amount": 200000,
+            "tenure": 48,
+            "rate": 16,
+            "emi": 5668.056160958349,
+            "expires": 1796970743755
+          },
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Request documents with no reason selected",
+      "evidence_id": "EV-0115",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Docs requested.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Docs requested",
+        "stored": {
+          "status": "DocsRequested",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "Verified",
+              "file": "bankstatement.pdf"
+            },
+            "SalarySlip": {
+              "status": "ReuploadRequested",
+              "file": "salaryslip.pdf",
+              "reason": "Unreadable"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision: Request documents with reason Documents inconsistent",
+      "evidence_id": "EV-0117",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "No decision actions available in status Docs requested.",
+        "decision_error": null,
+        "toast": "Decision saved and applicant notified",
+        "header": "Anjali Desai Grade C Docs requested",
+        "stored": {
+          "status": "DocsRequested",
+          "reason": null,
+          "counter": null,
+          "docs": {
+            "IdentityProof": {
+              "status": "Verified",
+              "file": "identityproof.pdf"
+            },
+            "AddressProof": {
+              "status": "Verified",
+              "file": "addressproof.pdf"
+            },
+            "BankStatement": {
+              "status": "ReuploadRequested",
+              "file": "bankstatement.pdf",
+              "reason": "Documents inconsistent with declared details"
+            },
+            "SalarySlip": {
+              "status": "Verified",
+              "file": "salaryslip.pdf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "action": "Decision form fields per outcome",
+      "evidence_id": "EV-0119",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "per_outcome": {
+          "Reject": {
+            "reason_visible": true,
+            "reason_label": "Reason (required)",
+            "counter_fields_visible": false,
+            "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+            "counter_amount_default": "210000",
+            "document_field_visible": false
+          },
+          "CounterOffer": {
+            "reason_visible": true,
+            "reason_label": "Reason (required)",
+            "counter_fields_visible": true,
+            "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+            "counter_amount_default": "210000",
+            "document_field_visible": false
+          },
+          "RequestDocuments": {
+            "reason_visible": true,
+            "reason_label": "Reason shown to applicant",
+            "counter_fields_visible": false,
+            "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+            "counter_amount_default": "210000",
+            "document_field_visible": true
+          },
+          "Approve": {
+            "reason_visible": false,
+            "reason_label": "Reason (required)",
+            "counter_fields_visible": false,
+            "counter_amount_label": "Revised amount (₹, max ₹5,00,000)",
+            "counter_amount_default": "210000",
+            "document_field_visible": false
+          }
+        },
+        "notes_placeholder": "Visible to auditors; not shown to the applicant.",
+        "reasons": [
+          "Select a reason…",
+          "Age outside 21–60",
+          "Income below minimum",
+          "Credit score below minimum",
+          "Recent default on credit report",
+          "KYC verification failed",
+          "Existing obligations too high for this loan",
+          "Internal policy",
+          "Income could not be verified",
+          "Documents inconsistent with declared details",
+          "Amount above risk appetite for profile",
+          "Other"
+        ]
+      }
+    }
+  ]
+}

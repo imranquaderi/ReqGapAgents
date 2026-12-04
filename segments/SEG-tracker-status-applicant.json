@@ -1,0 +1,51 @@
+{
+  "segment_id": "SEG-tracker-status-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Applicant sees officer approval",
+      "evidence_id": "EV-0066",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹50,000 over 60 months at 14% p.a. — EMI ₹1,163. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Sign in with a number that has an application under review",
+      "evidence_id": "EV-0076",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000124",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:01 am\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+        "toast": "OTP sent to +91 9820011111",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Applicant sees officer rejection",
+      "evidence_id": "EV-0101",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Income could not be verified. You can request a copy of the decision details from support.",
+        "toast": "OTP sent to +91 9820022222",
+        "start_new_button_visible": true
+      }
+    }
+  ]
+}

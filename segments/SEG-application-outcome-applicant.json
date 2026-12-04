@@ -1,0 +1,288 @@
+{
+  "segment_id": "SEG-application-outcome-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Submit: income 80000, EMIs 5000, 300000 over 36 months, PAN ABCDE1234F",
+      "evidence_id": "EV-0056",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {},
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Approved",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "action": "Submit: PAN ending in Z",
+      "evidence_id": "EV-0057",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "pan": "ABCDE1234Z"
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Credit score below minimum. You can request a copy of the decision details from support.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": true,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Rejected",
+          "reason": "SCORE_BELOW_MIN",
+          "queue": "Officer",
+          "grade": "B"
+        }
+      }
+    },
+    {
+      "action": "Submit: PAN ending in X",
+      "evidence_id": "EV-0059",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "pan": "ABCDE1234X"
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Recent default on credit report. You can request a copy of the decision details from support.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": true,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Rejected",
+          "reason": "RECENT_DEFAULT",
+          "queue": "Officer",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "action": "Submit: Salaried income 19999",
+      "evidence_id": "EV-0060",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "19999",
+          "emi0": "0",
+          "amount": 50000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Income below minimum. You can request a copy of the decision details from support.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": true,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Rejected",
+          "reason": "INCOME_BELOW_MIN",
+          "queue": "Officer",
+          "grade": "B"
+        }
+      }
+    },
+    {
+      "action": "Submit: Salaried income 20000",
+      "evidence_id": "EV-0061",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "20000",
+          "emi0": "0",
+          "amount": 50000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "UnderReview",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "B"
+        }
+      }
+    },
+    {
+      "action": "Submit: Self-employed income 29999",
+      "evidence_id": "EV-0067",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "emp": "SelfEmployed",
+          "employer": "Sharma Traders",
+          "income": "29999",
+          "emi0": "0",
+          "amount": 50000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Income below minimum. You can request a copy of the decision details from support.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": true,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Rejected",
+          "reason": "INCOME_BELOW_MIN",
+          "queue": "Officer",
+          "grade": "B"
+        }
+      }
+    },
+    {
+      "action": "Submit: Self-employed income 30000",
+      "evidence_id": "EV-0068",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "emp": "SelfEmployed",
+          "employer": "Sharma Traders",
+          "income": "30000",
+          "emi0": "0",
+          "amount": 50000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "UnderReview",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "B"
+        }
+      }
+    },
+    {
+      "action": "Submit: FOIR above 60% (income 30000, EMIs 15000, 500000 over 12 months)",
+      "evidence_id": "EV-0069",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "30000",
+          "emi0": "15000",
+          "amount": 500000,
+          "tenure": 12
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Existing obligations too high for this loan. You can request a copy of the decision details from support.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": true,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Rejected",
+          "reason": "FOIR_EXCEEDED",
+          "queue": "Officer",
+          "grade": "D"
+        }
+      }
+    },
+    {
+      "action": "Submit: income 200000, 500000 over 60 months",
+      "evidence_id": "EV-0070",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "200000",
+          "emi0": "0",
+          "amount": 500000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹5,00,000 over 60 months at 12.5% p.a. — EMI ₹11,249. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Approved",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "action": "Submit: income 200000, 505000 over 60 months",
+      "evidence_id": "EV-0071",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "income": "200000",
+          "emi0": "0",
+          "amount": 505000,
+          "tenure": 60
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "UnderReview",
+          "reason": null,
+          "queue": "Senior",
+          "grade": "A"
+        }
+      }
+    },
+    {
+      "action": "Submit: name containing HTML markup",
+      "evidence_id": "EV-0073",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "inputs": {
+          "name": "<i id=\"xss-probe\">Probe</i> Sharma"
+        },
+        "reference": "LN-2026-000128",
+        "tracker": "✓\nSubmitted\n4 Dec 2026, 12:01 pm\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nNot needed — decided automatically\n✓\nDecision\n4 Dec 2026, 12:01 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹3,00,000 over 36 months at 12% p.a. — EMI ₹9,964. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "Application submitted — reference LN-2026-000128 sent by SMS and email",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000128",
+          "status": "Approved",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "A"
+        }
+      }
+    }
+  ]
+}

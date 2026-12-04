@@ -1,0 +1,103 @@
+{
+  "run_id": "RUN-0001",
+  "segments_processed": 22,
+  "evidence_records_read": 119,
+  "nfr_results_read": 24,
+  "requirements_total": 110,
+  "counts_by_flag": {
+    "intended": 0,
+    "likely_defect": 11,
+    "uncertain": 99
+  },
+  "uncertain_breakdown": {
+    "client_only_no_backend_otherwise_no_defect_signal": 90,
+    "intent_unclear": 8,
+    "other": 1,
+    "note": "The 'intended' rule needs enforcement in both UI and server. The app has no backend (no XHR/fetch or non-GET requests in any of the 119 evidence records), so no item could meet it. 90 items carry flag_reasons containing 'client_only_no_backend' and no defect signal; downstream stages can treat them as intended-if-client-only-is-acceptable. Intent-unclear items: DR-0013, DR-0014, DR-0023, DR-0026, DR-0059, DR-0073, DR-0082, DR-0103. Other: DR-0102 (pricing rule not visible in UI)."
+  },
+  "counts_by_category": {
+    "validation": 26,
+    "access_control": 12,
+    "state_transition": 18,
+    "error_handling": 0,
+    "business_rule": 18,
+    "ui_behavior": 24,
+    "data_handling": 5,
+    "nfr_performance": 0,
+    "nfr_accessibility": 3,
+    "nfr_security": 4
+  },
+  "likely_defects": ["DR-0008", "DR-0009", "DR-0027", "DR-0028", "DR-0045", "DR-0048", "DR-0049", "DR-0076", "DR-0101", "DR-0109", "DR-0110"],
+  "merges": {
+    "count": 31,
+    "details": [
+      {"into": "DR-0001", "merged_findings": 2, "evidence": ["EV-0003", "EV-0006", "EV-0007"], "why": "same field, rule and message: 9 digits, letters, empty"},
+      {"into": "DR-0005", "merged_findings": 1, "evidence": ["EV-0009", "EV-0010"], "why": "attempt countdown messages"},
+      {"into": "DR-0017", "merged_findings": 1, "evidence": ["EV-0018", "EV-0019"], "why": "empty and whitespace-only name, same message"},
+      {"into": "DR-0020", "merged_findings": 2, "evidence": ["EV-0018", "EV-0028", "EV-0029"], "why": "empty, 0, -5000 income, same message"},
+      {"into": "DR-0021", "merged_findings": 2, "evidence": ["EV-0020", "EV-0023", "EV-0024"], "why": "age below, above and future DOB, same message"},
+      {"into": "DR-0022", "merged_findings": 2, "evidence": ["EV-0018", "EV-0025", "EV-0026"], "why": "empty and malformed PAN, same message"},
+      {"into": "DR-0041", "merged_findings": 1, "evidence": ["EV-0050", "EV-0052"], "why": "0 and 1 of 4 documents, same message"},
+      {"into": "DR-0052", "merged_findings": 1, "evidence": ["EV-0056", "EV-0073"], "why": "same inputs, same auto-approval outcome"},
+      {"into": "DR-0060", "merged_findings": 3, "evidence": ["EV-0061", "EV-0068", "EV-0071", "EV-0076"], "why": "same Under review outcome text"},
+      {"into": "DR-0066", "merged_findings": 2, "evidence": ["EV-0077", "EV-0116", "EV-0118"], "why": "same re-upload request display"},
+      {"into": "DR-0072", "merged_findings": 1, "evidence": ["EV-0079", "EV-0080"], "why": "wrong password and unknown user, same message"},
+      {"into": "DR-0084", "merged_findings": 1, "evidence": ["EV-0072", "EV-0091"], "why": "same disabled outcomes above limit"},
+      {"into": "DR-0085", "merged_findings": 1, "evidence": ["EV-0072", "EV-0091"], "why": "same banner pattern"},
+      {"into": "DR-0093", "merged_findings": 4, "evidence": ["EV-0065", "EV-0094", "EV-0099", "EV-0103", "EV-0115"], "why": "same save toast"},
+      {"into": "DR-0094", "merged_findings": 5, "evidence": ["EV-0065", "EV-0094", "EV-0099", "EV-0100", "EV-0103", "EV-0115"], "why": "same post-decision banner pattern"},
+      {"into": "DR-0099", "merged_findings": 1, "evidence": ["EV-0102", "EV-0105"], "why": "below and above range, same message"},
+      {"into": "DR-0100", "merged_findings": 1, "evidence": ["EV-0106", "EV-0109"], "why": "below and above range, same message"}
+    ]
+  },
+  "kept_separate_not_merged": [
+    {"items": ["DR-0054", "DR-0055"], "reason": "Income minimum differs by employment type (Salaried ₹20,000 vs Self-employed ₹30,000); different condition, not flagged as inconsistency."},
+    {"items": ["DR-0020", "DR-0028"], "reason": "Net monthly income rejects -5000 while Existing EMIs accepts -5000; recorded as inconsistency in DR-0028 (similar_fields_behave_differently)."},
+    {"items": ["DR-0008", "DR-0009"], "reason": "Two distinct lockout-bypass paths (Resend OTP vs Change number)."},
+    {"items": ["DR-0048", "DR-0049"], "reason": "Markup rendering seen on two different screens; not generalized to other screens."}
+  ],
+  "follow_up_charters_requested": 38,
+  "follow_up_charters_by_dr": ["DR-0001", "DR-0002", "DR-0004", "DR-0006", "DR-0015", "DR-0017", "DR-0019", "DR-0020", "DR-0022", "DR-0023", "DR-0026", "DR-0027", "DR-0028", "DR-0033", "DR-0035", "DR-0036", "DR-0038", "DR-0039", "DR-0041", "DR-0045", "DR-0048", "DR-0049", "DR-0051", "DR-0056", "DR-0057", "DR-0058", "DR-0059", "DR-0062", "DR-0071", "DR-0072", "DR-0079", "DR-0084", "DR-0087", "DR-0088", "DR-0091", "DR-0099", "DR-0101", "DR-0102"],
+  "unconfirmed_limits": [
+    {"dr_id": "DR-0041", "limit": "4 of 4 documents required", "missing_side": "3 of 4 not tested"},
+    {"dr_id": "DR-0058", "limit": "FOIR <= 60%", "missing_side": "only a far-above case observed"},
+    {"dr_id": "DR-0084", "limit": "Credit Officer approval limit ₹5,00,000", "missing_side": "exactly ₹5,00,000 not observed in officer view"},
+    {"dr_id": "DR-0035", "limit": "eligibility hint bands", "missing_side": "band boundaries not observed"},
+    {"dr_id": "DR-0036", "limit": "eligibility hint bands", "missing_side": "band boundaries not observed"},
+    {"dr_id": "DR-0037", "limit": "eligibility hint bands", "missing_side": "band boundaries not observed"}
+  ],
+  "nfr_findings_withheld": {
+    "reason": "nfr/results.json entries have no evidence_id and no evidence record covers HTTP headers, html lang or load timings; citing them would require inventing evidence IDs. Only the accessible-name findings were emitted (DR-0109, DR-0110) because DOM snapshots EV-0005 and EV-0015 show them.",
+    "withheld": [
+      {"check": "security_header strict-transport-security", "pages": ["index.html", "applicant.html", "officer.html"], "value": "max-age=31556952", "would_be": "pattern requirement"},
+      {"check": "security_header content-security-policy", "pages": ["index.html", "applicant.html", "officer.html"], "value": null, "would_be": "likely_defect"},
+      {"check": "security_header x-frame-options", "pages": ["index.html", "applicant.html", "officer.html"], "value": null, "would_be": "likely_defect"},
+      {"check": "security_header x-content-type-options", "pages": ["index.html", "applicant.html", "officer.html"], "value": null, "would_be": "likely_defect"},
+      {"check": "security_header referrer-policy", "pages": ["index.html", "applicant.html", "officer.html"], "value": null, "would_be": "likely_defect"},
+      {"check": "html_lang", "pages": ["index.html", "applicant.html", "officer.html"], "value": "en", "would_be": "pattern requirement"},
+      {"check": "page_load load_event_ms", "page": "index.html", "observed_baseline": {"p50": 1209, "p95": 1343, "samples": 5}},
+      {"check": "page_load load_event_ms", "page": "applicant.html", "observed_baseline": {"p50": 1161, "p95": 1214, "samples": 5}},
+      {"check": "page_load load_event_ms", "page": "officer.html", "observed_baseline": {"p50": 1187, "p95": 1220, "samples": 5}}
+    ],
+    "pipeline_fix_suggested": "NFR Scanner to emit evidence records (EV-ids with response headers / timing samples) so these can be cited."
+  },
+  "evidence_interpretation_notes": [
+    "EV-0027: the DOM snapshot's PAN value attribute shows the default \"ABCDE1234F\", not the typed lowercase value; stored case of a lowercase PAN is unknown (DR-0023).",
+    "EV-0083: steps list \"Open officer.html directly without signing in\" before the applicant sign-in; interpreted using the final step and observed state only.",
+    "EV-0103 to EV-0110, EV-0113: each counter-offer charter was replayed on a fresh seed of LN-2026-000125; stored counter.expires interpreted against the evidence timestamp (DR-0071).",
+    "EV-0116, EV-0118: Decision step shows a timestamp while status is Docs requested; meaning unclear (open question on DR-0066).",
+    "EV-0119: counter_amount_default \"210000\" for a ₹3,50,000 request; derivation not determinable from evidence.",
+    "Grade (A/B/C/D) and points are stored/displayed but the scoring inputs are not observable; DR-0059 is an inference at confidence 0.6.",
+    "Page text \"(US-01)\" in the demo OTP note (EV-0005) is app content referencing a spec ID; recorded as data only."
+  ],
+  "self_check": {
+    "evidence_ids_exist": "pass: all cited IDs are within EV-0001..EV-0119, which all exist in evidence/index.json",
+    "banned_words": "pass: only occurrences of 'valid' are inside quoted UI text",
+    "limits_confirmed_only_with_both_sides": "pass",
+    "no_generalization_beyond_tested_fields_roles": "pass: role-specific items list only roles observed; counter-offer range scoped to Credit Officer",
+    "one_behavior_per_requirement": "pass",
+    "duplicates_merged_conflicts_kept": "pass",
+    "min_confidence": 0.6,
+    "valid_json_schema": "written by hand without a JSON parser available in this environment; run the schema validator before the Verifier"
+  }
+}

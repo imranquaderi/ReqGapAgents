@@ -1,0 +1,1169 @@
+{
+  "runs": 3,
+  "unknown_evidence_ids": [],
+  "results": [
+    {
+      "evidence_id": "EV-0001",
+      "charter": "Landing page entry points",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0002",
+      "charter": "Mobile number validation: starts with 5",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0003",
+      "charter": "Mobile number validation: 9 digits",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0004",
+      "charter": "Mobile number validation: starts with 6",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0005",
+      "charter": "Mobile number validation: starts with 9",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0006",
+      "charter": "Mobile number validation: contains letters",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0007",
+      "charter": "Mobile number validation: empty",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0008",
+      "charter": "Mobile number length cap",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0009",
+      "charter": "Wrong OTP attempt 1",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0010",
+      "charter": "Wrong OTP attempt 2",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0011",
+      "charter": "Wrong OTP attempt 3",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0012",
+      "charter": "Correct OTP after 3 wrong attempts",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0013",
+      "charter": "Resend OTP after lockout, then correct OTP",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0014",
+      "charter": "Lockout after \"Change number\" and re-sending OTP to the same number",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0015",
+      "charter": "Correct OTP for a number with no application",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0016",
+      "charter": "Session survives reload",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0018",
+      "charter": "Step 1 validation: all required fields empty",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0019",
+      "charter": "Step 1 validation: name of spaces only",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0020",
+      "charter": "Step 1 validation: age 20 (turns 21 tomorrow)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0021",
+      "charter": "Step 1 validation: age exactly 21 today",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0022",
+      "charter": "Step 1 validation: age 60 (turns 61 tomorrow)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0023",
+      "charter": "Step 1 validation: age exactly 61 today",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0024",
+      "charter": "Step 1 validation: date of birth in the future",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0025",
+      "charter": "Step 1 validation: PAN \"ABCDE12345\"",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0026",
+      "charter": "Step 1 validation: PAN \"ABCD1234F\"",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0028",
+      "charter": "Step 1 validation: income 0",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0029",
+      "charter": "Step 1 validation: income -5000",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0030",
+      "charter": "Step 1 validation: income 1",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0031",
+      "charter": "Step 1 validation: employer empty",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0032",
+      "charter": "Step 1 validation: years with employer -3",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0033",
+      "charter": "Step 1 validation: existing EMIs -5000",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0034",
+      "charter": "Review page with existing EMIs -5000",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0035",
+      "charter": "PAN length cap",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0036",
+      "charter": "Employment type changes labels",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0037",
+      "charter": "Employment type changes labels back",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0038",
+      "charter": "Loan sliders default state",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0039",
+      "charter": "Loan sliders out of range (2000000, 6)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0040",
+      "charter": "Loan sliders out of range (10000, 100)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0041",
+      "charter": "Indicative rate at tenure 24",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0042",
+      "charter": "Indicative rate at tenure 25",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0043",
+      "charter": "Indicative rate at tenure 48",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0044",
+      "charter": "Indicative rate at tenure 49",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0046",
+      "charter": "Eligibility hint: mid FOIR",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0048",
+      "charter": "Back from step 2 keeps step 1 values",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0049",
+      "charter": "Documents list for Salaried",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0050",
+      "charter": "Continue with no documents uploaded",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0052",
+      "charter": "Continue with 1 of 4 documents uploaded",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0054",
+      "charter": "Documents after switching to Self-employed (all 4 had been uploaded as Salaried)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0055",
+      "charter": "Submit without bureau consent",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0056",
+      "charter": "Submit: income 80000, EMIs 5000, 300000 over 36 months, PAN ABCDE1234F",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0057",
+      "charter": "Submit: PAN ending in Z",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0058",
+      "charter": "Second application after a rejection",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0059",
+      "charter": "Submit: PAN ending in X",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0060",
+      "charter": "Submit: Salaried income 19999",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0061",
+      "charter": "Submit: Salaried income 20000",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0062",
+      "charter": "Applicant submission appears in officer console",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0063",
+      "charter": "Approve with documents still pending",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0064",
+      "charter": "Verify documents",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0065",
+      "charter": "Approve after all documents verified",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0066",
+      "charter": "Applicant sees officer approval",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0067",
+      "charter": "Submit: Self-employed income 29999",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0068",
+      "charter": "Submit: Self-employed income 30000",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0069",
+      "charter": "Submit: FOIR above 60% (income 30000, EMIs 15000, 500000 over 12 months)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0070",
+      "charter": "Submit: income 200000, 500000 over 60 months",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0071",
+      "charter": "Submit: income 200000, 505000 over 60 months",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0072",
+      "charter": "Application above 500000 in officer queue",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0073",
+      "charter": "Submit: name containing HTML markup",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0074",
+      "charter": "Applicant name with HTML markup shown in officer queue",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0075",
+      "charter": "Applicant name with HTML markup on review page",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0076",
+      "charter": "Sign in with a number that has an application under review",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0077",
+      "charter": "Sign in with a number whose application has a document re-upload request",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0078",
+      "charter": "Re-upload requested document",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0079",
+      "charter": "Officer sign-in with wrong password",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0080",
+      "charter": "Officer sign-in with unknown user ID",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0081",
+      "charter": "Officer sign-in with upper-case user ID",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0082",
+      "charter": "Direct URL to officer console without sign-in",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0083",
+      "charter": "Applicant session opens officer console URL",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0084",
+      "charter": "Officer console with a session value set in the browser (no password)",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0085",
+      "charter": "Default queue view",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0086",
+      "charter": "Queue filter \"docs\"",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0087",
+      "charter": "Queue filter \"decided\"",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0088",
+      "charter": "Queue filter \"all\"",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0089",
+      "charter": "Sort by amount ascending",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0090",
+      "charter": "Sort by amount descending",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0091",
+      "charter": "Credit Officer opens 800000 application",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0092",
+      "charter": "Escalate to senior officer",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0093",
+      "charter": "Senior Credit Officer opens escalated 800000 application",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0094",
+      "charter": "Senior Credit Officer approves 800000 application",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0095",
+      "charter": "Senior Credit Officer opens 800000 application without escalation",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0096",
+      "charter": "Decision: no outcome chosen",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0097",
+      "charter": "Decision: Reject without reason",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0098",
+      "charter": "Decision: Counter-offer without reason",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0099",
+      "charter": "Decision: Reject with reason Income could not be verified",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0100",
+      "charter": "Decided application detail",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0101",
+      "charter": "Applicant sees officer rejection",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0102",
+      "charter": "Decision: Counter-offer amount 45000, tenure 48",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0103",
+      "charter": "Decision: Counter-offer amount 50000, tenure 48",
+      "runs": 3,
+      "passed": 0,
+      "errors": 0,
+      "status": "not_reproducible",
+      "diffs": [
+        {
+          "run": 1,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970727090,
+              "replayed": 1796972276927
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970727090,
+              "replayed": 1796972278854
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970727090,
+              "replayed": 1796972277853
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-0104",
+      "charter": "Decision: Counter-offer amount 500000, tenure 48",
+      "runs": 3,
+      "passed": 0,
+      "errors": 0,
+      "status": "not_reproducible",
+      "diffs": [
+        {
+          "run": 1,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970728975,
+              "replayed": 1796972279169
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970728975,
+              "replayed": 1796972280917
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970728975,
+              "replayed": 1796972279874
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-0105",
+      "charter": "Decision: Counter-offer amount 505000, tenure 48",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0106",
+      "charter": "Decision: Counter-offer amount 200000, tenure 11",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0107",
+      "charter": "Decision: Counter-offer amount 200000, tenure 12",
+      "runs": 3,
+      "passed": 0,
+      "errors": 0,
+      "status": "not_reproducible",
+      "diffs": [
+        {
+          "run": 1,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970735786,
+              "replayed": 1796972285586
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970735786,
+              "replayed": 1796972287099
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970735786,
+              "replayed": 1796972285909
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-0108",
+      "charter": "Decision: Counter-offer amount 200000, tenure 60",
+      "runs": 3,
+      "passed": 0,
+      "errors": 0,
+      "status": "not_reproducible",
+      "diffs": [
+        {
+          "run": 1,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970737539,
+              "replayed": 1796972287754
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970737539,
+              "replayed": 1796972289206
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970737539,
+              "replayed": 1796972288271
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-0109",
+      "charter": "Decision: Counter-offer amount 200000, tenure 61",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0111",
+      "charter": "Applicant sees counter-offer",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0112",
+      "charter": "Applicant accepts counter-offer",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0113",
+      "charter": "Decision: Counter-offer 200000 over 48 months (to decline)",
+      "runs": 3,
+      "passed": 0,
+      "errors": 0,
+      "status": "not_reproducible",
+      "diffs": [
+        {
+          "run": 1,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970743755,
+              "replayed": 1796972295170
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970743755,
+              "replayed": 1796972296736
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "differences": [
+            {
+              "path": "stored.counter.expires",
+              "recorded": 1796970743755,
+              "replayed": 1796972295673
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "EV-0114",
+      "charter": "Applicant declines counter-offer",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0115",
+      "charter": "Decision: Request documents with no reason selected",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0116",
+      "charter": "Applicant sees document request made without a reason",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0117",
+      "charter": "Decision: Request documents with reason Documents inconsistent",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0118",
+      "charter": "Applicant sees document request with reason",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    },
+    {
+      "evidence_id": "EV-0119",
+      "charter": "Decision form fields per outcome",
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "status": "reproducible",
+      "diffs": []
+    }
+  ]
+}

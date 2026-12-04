@@ -1,0 +1,43 @@
+{
+  "segment_id": "SEG-console-login-officer",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Anonymous",
+    "Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Officer sign-in with wrong password",
+      "evidence_id": "EV-0079",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "error": "User ID or password is incorrect.",
+        "console_visible": false
+      }
+    },
+    {
+      "action": "Officer sign-in with unknown user ID",
+      "evidence_id": "EV-0080",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "error": "User ID or password is incorrect.",
+        "console_visible": false
+      }
+    },
+    {
+      "action": "Officer sign-in with upper-case user ID",
+      "evidence_id": "EV-0081",
+      "role": "Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "console_visible": true,
+        "user_bar": "Meera Iyer · Credit Officer · limit ₹5,00,000"
+      }
+    }
+  ]
+}

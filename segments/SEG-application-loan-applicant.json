@@ -1,0 +1,171 @@
+{
+  "segment_id": "SEG-application-loan-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Loan sliders default state",
+      "evidence_id": "EV-0038",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "slider_attributes": [
+          {
+            "id": "amount",
+            "min": "50000",
+            "max": "1500000",
+            "step": "5000",
+            "value": "300000"
+          },
+          {
+            "id": "tenure",
+            "min": "12",
+            "max": "60",
+            "step": "1",
+            "value": "36"
+          }
+        ],
+        "amount_label": "₹3,00,000",
+        "tenure_label": "36 months",
+        "emi": "₹10,181",
+        "rate": "13.5%",
+        "foir": "19%",
+        "eligibility": "Likely eligible\nBased on your declared income and EMIs. This is an indication, not a decision.",
+        "purposes": [
+          "Home renovation",
+          "Medical",
+          "Education",
+          "Wedding",
+          "Travel",
+          "Debt consolidation",
+          "Other"
+        ]
+      }
+    },
+    {
+      "action": "Loan sliders out of range (2000000, 6)",
+      "evidence_id": "EV-0039",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "requested_amount": 2000000,
+        "requested_tenure": 6,
+        "amount_value": "1500000",
+        "amount_label": "₹15,00,000",
+        "tenure_value": "12",
+        "tenure_label": "12 months"
+      }
+    },
+    {
+      "action": "Loan sliders out of range (10000, 100)",
+      "evidence_id": "EV-0040",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "requested_amount": 10000,
+        "requested_tenure": 100,
+        "amount_value": "50000",
+        "amount_label": "₹50,000",
+        "tenure_value": "60",
+        "tenure_label": "60 months"
+      }
+    },
+    {
+      "action": "Indicative rate at tenure 24",
+      "evidence_id": "EV-0041",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "tenure": 24,
+        "rate_label": "13%",
+        "emi": "₹14,263"
+      }
+    },
+    {
+      "action": "Indicative rate at tenure 25",
+      "evidence_id": "EV-0042",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "tenure": 25,
+        "rate_label": "13.5%",
+        "emi": "₹13,833"
+      }
+    },
+    {
+      "action": "Indicative rate at tenure 48",
+      "evidence_id": "EV-0043",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "tenure": 48,
+        "rate_label": "13.5%",
+        "emi": "₹8,123"
+      }
+    },
+    {
+      "action": "Indicative rate at tenure 49",
+      "evidence_id": "EV-0044",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "tenure": 49,
+        "rate_label": "14%",
+        "emi": "₹8,073"
+      }
+    },
+    {
+      "action": "Eligibility hint: low FOIR",
+      "evidence_id": "EV-0045",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "income": 80000,
+        "existing_emis": 5000,
+        "amount": 300000,
+        "tenure": 36,
+        "emi": "₹10,181",
+        "foir": "19%",
+        "eligibility": "Likely eligible\nBased on your declared income and EMIs. This is an indication, not a decision.",
+        "eligibility_class": "elig ok"
+      }
+    },
+    {
+      "action": "Eligibility hint: mid FOIR",
+      "evidence_id": "EV-0046",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "income": 80000,
+        "existing_emis": 5000,
+        "amount": 1000000,
+        "tenure": 36,
+        "emi": "₹33,935",
+        "foir": "49%",
+        "eligibility": "Borderline\nConsider a lower amount or a longer tenure. This is an indication, not a decision.",
+        "eligibility_class": "elig warn"
+      }
+    },
+    {
+      "action": "Eligibility hint: high FOIR",
+      "evidence_id": "EV-0047",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "income": 80000,
+        "existing_emis": 5000,
+        "amount": 1500000,
+        "tenure": 12,
+        "emi": "₹1,33,976",
+        "foir": "174%",
+        "eligibility": "Unlikely to be approved at this amount\nEMIs would exceed 60% of your income. You can still submit.",
+        "eligibility_class": "elig bad"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html
+
+=== VISIBLE TEXT ===
+Personal loan
+Credit officer console
+Officer sign-in
+
+Internal system. Access is role-based; your role sets your approval limit.
+
+User ID
+Password
+User ID or password is incorrect.
+Sign in
+Demo users (password demo):
+m.iyer — Credit Officer, limit ₹5,00,000
+r.kulkarni — Senior Credit Officer, limit ₹15,00,000
+
+=== MAIN HTML ===
+<main>
+<!-- ===== LOGIN ===== -->
+<section id="login" class="login">
+  <div class="card">
+    <h1>Officer sign-in</h1>
+    <p class="lede">Internal system. Access is role-based; your role sets your approval limit.</p>
+    <div class="field"><label for="uid">User ID</label><input id="uid" value="m.iyer" autocomplete="username" style=""></div>
+    <div class="field"><label for="pwd">Password</label><input id="pwd" type="password" value="demo" autocomplete="current-password" style=""><div class="err" id="e-login">User ID or password is incorrect.</div></div>
+    <button class="btn primary" style="width:100%" onclick="signIn()">Sign in</button>
+    <div class="demo-box">Demo users (password <code>demo</code>):<br><code>m.iyer</code> — Credit Officer, limit ₹5,00,000<br><code>r.kulkarni</code> — Senior Credit Officer, limit ₹15,00,000</div>
+  </div>
+</section>
+
+<!-- ===== CONSOLE ===== -->
+<section id="console" class="hidden">
+  <div class="console-head">
+    <h1>Review queue</h1>
+    <span class="tag pending" id="queueCount"></span>
+    <span class="hint" style="margin-left:auto">Rule set v1.0 · <button class="btn sm" onclick="refresh()">Refresh</button></span>
+  </div>
+  <div class="console">
+    <div class="card">
+      <div class="qfilters" id="qfilters">
+        <button class="chip" aria-pressed="true" data-f="open" onclick="setFilter('open')">Awaiting review</button>
+        <button class="chip" aria-pressed="false" data-f="docs" onclick="setFilter('docs')">Docs requested</button>
+        <button class="chip" aria-pressed="false" data-f="decided" onclick="setFilter('decided')">Decided</button>
+        <button class="chip" aria-pressed="false" data-f="all" onclick="setFilter('all')">All</button>
+      </div>
+      <table>
+        <thead><tr>
+          <th onclick="setSort('submitted')">Age <span class="arrow" id="s-submitted"></span></th>
+          <th>Applicant</th>
+          <th onclick="setSort('amount')">Amount <span class="arrow" id="s-amount"></span></th>
+          <th onclick="setSort('grade')">Grade <span class="arrow" id="s-grade"></span></th>
+          <th>Status</th>
+        </tr></thead>
+        <tbody id="queueBody"></tbody>
+      </table>
+      <div class="empty hidden" id="queueEmpty">No applications match this filter.</div>
+    </div>
+    <div class="card detail" id="detail"><div class="empty">Select an application from the queue to review it.</div></div>
+  </div>
+</section>
+</main>

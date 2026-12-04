@@ -1,0 +1,71 @@
+{
+  "segment_id": "SEG-tracker-docs-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Sign in with a number whose application has a document re-upload request",
+      "evidence_id": "EV-0077",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000127",
+        "tracker": "✓\nSubmitted\n2 Dec 2026, 10:01 am\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "One document needs to be uploaded again\nLatest salary slip — Unreadable. Only this step is reopened; nothing else changes.\nUpload again",
+        "toast": "OTP sent to +91 9820044444",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Re-upload requested document",
+      "evidence_id": "EV-0078",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000127",
+        "tracker": "✓\nSubmitted\n2 Dec 2026, 10:01 am\n✓\nVerification\nPAN, identity and documents checked\n3\nUnder review\nA credit officer is reviewing your application\n4\nDecision\n5\nSent for disbursement",
+        "outcome": "In progress\nWe'll message you as soon as there's an update. Most applications are decided within 3 working days.",
+        "toast": "Uploaded — back with the credit team",
+        "start_new_button_visible": false,
+        "stored": {
+          "ref": "LN-2026-000127",
+          "status": "UnderReview",
+          "reason": null,
+          "queue": "Officer",
+          "grade": "C"
+        }
+      }
+    },
+    {
+      "action": "Applicant sees document request made without a reason",
+      "evidence_id": "EV-0116",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "One document needs to be uploaded again\nLatest salary slip — Unreadable. Only this step is reopened; nothing else changes.\nUpload again",
+        "toast": "OTP sent to +91 9820022222",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Applicant sees document request with reason",
+      "evidence_id": "EV-0118",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n2\nVerification\nWe need one document again — see below\n3\nUnder review\n4\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "One document needs to be uploaded again\nBank statements — Documents inconsistent with declared details. Only this step is reopened; nothing else changes.\nUpload again",
+        "toast": "OTP sent to +91 9820022222",
+        "start_new_button_visible": false
+      }
+    }
+  ]
+}

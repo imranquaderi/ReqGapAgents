@@ -1,0 +1,42 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html
+
+=== VISIBLE TEXT ===
+Personal loan · Application & approval
+Clickable prototype for requirements review
+Two applications, one set of rules
+
+Applicants apply and track their loan in the customer portal. Credit officers review and decide in the console. Both run the credit rules defined in business-rules.md, and anything submitted in one appears in the other.
+
+Apply for a loan
+
+Customer portal. Sign in with your mobile number and OTP, complete a four-step application, and track its progress.
+
+Open applicant portal
+Credit officer sign-in
+
+Internal console. Work the review queue, see rule results and documents, and approve, reject, counter-offer or request documents.
+
+Open officer console
+
+Demo data is kept in this browser only and is never sent anywhere. Sign-in details and the outcome cheat-sheet are in the README. Reset demo data
+
+=== MAIN HTML ===
+<main>
+  <div class="landing">
+    <h1>Two applications, one set of rules</h1>
+    <p class="lede">Applicants apply and track their loan in the customer portal. Credit officers review and decide in the console. Both run the credit rules defined in <code>business-rules.md</code>, and anything submitted in one appears in the other.</p>
+    <div class="doors">
+      <a class="door" href="applicant.html">
+        <h2>Apply for a loan</h2>
+        <p>Customer portal. Sign in with your mobile number and OTP, complete a four-step application, and track its progress.</p>
+        <span>Open applicant portal</span>
+      </a>
+      <a class="door" href="officer.html">
+        <h2>Credit officer sign-in</h2>
+        <p>Internal console. Work the review queue, see rule results and documents, and approve, reject, counter-offer or request documents.</p>
+        <span>Open officer console</span>
+      </a>
+    </div>
+    <p class="meta">Demo data is kept in this browser only and is never sent anywhere. Sign-in details and the outcome cheat-sheet are in the README. <button class="btn sm" onclick="resetDemo();toast('Demo data reset')">Reset demo data</button></p>
+  </div>
+</main>

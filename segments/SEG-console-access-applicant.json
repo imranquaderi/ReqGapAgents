@@ -1,0 +1,22 @@
+{
+  "segment_id": "SEG-console-access-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Applicant session opens officer console URL",
+      "evidence_id": "EV-0083",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "login_visible": true,
+        "console_visible": false
+      }
+    }
+  ]
+}

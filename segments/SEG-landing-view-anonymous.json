@@ -1,0 +1,31 @@
+{
+  "segment_id": "SEG-landing-view-anonymous",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Anonymous"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html"
+  ],
+  "actions": [
+    {
+      "action": "Landing page entry points",
+      "evidence_id": "EV-0001",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html",
+      "observed": {
+        "heading": "Two applications, one set of rules",
+        "links": [
+          {
+            "text": "Apply for a loan",
+            "href": "applicant.html"
+          },
+          {
+            "text": "Credit officer sign-in",
+            "href": "officer.html"
+          }
+        ]
+      }
+    }
+  ]
+}

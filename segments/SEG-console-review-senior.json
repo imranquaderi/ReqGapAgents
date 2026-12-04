@@ -1,0 +1,85 @@
+{
+  "segment_id": "SEG-console-review-senior",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Senior Credit Officer"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Senior Credit Officer opens escalated 800000 application",
+      "evidence_id": "EV-0093",
+      "role": "Senior Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "user_bar": "Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000",
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "outcome_options": [
+          {
+            "value": "",
+            "label": "Choose…",
+            "disabled": false
+          },
+          {
+            "value": "Approve",
+            "label": "Approve",
+            "disabled": false
+          },
+          {
+            "value": "Reject",
+            "label": "Reject",
+            "disabled": false
+          },
+          {
+            "value": "CounterOffer",
+            "label": "Counter-offer",
+            "disabled": false
+          },
+          {
+            "value": "RequestDocuments",
+            "label": "Request documents",
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "Senior Credit Officer opens 800000 application without escalation",
+      "evidence_id": "EV-0095",
+      "role": "Senior Credit Officer",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "banner": "Flagged high risk — grade C. Review obligations and documents carefully.",
+        "outcome_options": [
+          {
+            "value": "",
+            "label": "Choose…",
+            "disabled": false
+          },
+          {
+            "value": "Approve",
+            "label": "Approve",
+            "disabled": false
+          },
+          {
+            "value": "Reject",
+            "label": "Reject",
+            "disabled": false
+          },
+          {
+            "value": "CounterOffer",
+            "label": "Counter-offer",
+            "disabled": false
+          },
+          {
+            "value": "RequestDocuments",
+            "label": "Request documents",
+            "disabled": false
+          }
+        ]
+      }
+    }
+  ]
+}

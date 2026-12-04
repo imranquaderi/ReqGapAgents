@@ -1,0 +1,161 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html
+
+=== VISIBLE TEXT ===
+Personal loan
+Credit officer console
+Meera Iyer · Credit Officer · limit ₹5,00,000
+Sign out
+Review queue
+3 awaiting review
+Rule set v1.0 · Refresh
+Awaiting review
+Docs requested
+Decided
+All
+Age ↑	Applicant	Amount	Grade	Status
+2d	Sunita Rao
+LN-2026-000127	₹2,00,000
+24 mo	C	Docs requested
+31h	Rohan Mehta
+LN-2026-000124 · High risk · Senior	₹8,00,000
+48 mo	C	Under review
+19h	Anjali Desai
+LN-2026-000125 · High risk	₹3,50,000
+48 mo	C	Under review
+7h	Vikram Nair
+LN-2026-000126 · Senior	₹6,50,000
+60 mo	A	Under review
+<1h	Priya Sharma
+LN-2026-000128	₹50,000
+60 mo	B	Approved
+Priya Sharma Grade B Approved
+LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Officer queue · mobile +91 9000000005
+No decision actions available in status Approved.
+Applicant
+Age
+32
+PAN
+ABCDE1234F Verified
+Identity
+Verified
+Employment
+Salaried · Meridian Software Pvt Ltd
+Tenure with employer
+4 yrs
+Net monthly income
+₹20,000
+Existing EMIs
+₹0
+Loan request
+Amount
+₹50,000
+Tenure
+60 months
+Purpose
+Home renovation
+Grid rate (grade B)
+14% p.a.
+Proposed EMI
+₹1,163
+FOIR post-loan
+6%
+Loan-to-income
+0.21×
+Bureau score
+683 · fetched at submission
+Rule evaluation — 0 hard-rule failure(s) · 70 points → grade B · routing: Officer Queue
+Rule	Check	Input	Threshold	Result
+BR-H01	Age at submission	32 yrs	21–60	Pass
+BR-H02	Net monthly income	₹20,000	≥ ₹20,000	Pass
+BR-H03	Bureau score	683	≥ 650	Pass
+BR-H04	Default in last 24 months	None	None	Pass
+BR-H05	PAN verified	Verified	Verified	Pass
+BR-H06	Identity verified	Verified	Verified	Pass
+BR-H07	FOIR (post-loan)	6%	≤ 60%	Pass
+Documents
+Identity proof
+identityproof.pdf
+Verified
+Address proof
+addressproof.pdf
+Verified
+Bank statements
+bankstatement.pdf
+Verified
+Latest salary slip
+salaryslip.pdf
+Verified
+Activity
+04/12/26, 12:01 pmAudit event written · applicant notified by SMS and email
+04/12/26, 12:01 pmMeera Iyer approved at 14% p.a.
+04/12/26, 12:01 pmMeera Iyer verified SalarySlip
+04/12/26, 12:01 pmMeera Iyer verified BankStatement
+04/12/26, 12:01 pmMeera Iyer verified AddressProof
+04/12/26, 12:01 pmMeera Iyer verified IdentityProof
+04/12/26, 12:01 pmApplicant notified by SMS and email
+04/12/26, 12:01 pmRouted to Officer queue
+04/12/26, 12:01 pmRule set v1.0 evaluated — 0 hard-rule failure(s), 70 points, grade B
+04/12/26, 12:01 pmPAN verified · Identity verified · Bureau score 683
+04/12/26, 12:01 pmSubmitted with bureau consent
+Decision saved and applicant notified
+
+=== MAIN HTML ===
+<main>
+<!-- ===== LOGIN ===== -->
+<section id="login" class="login hidden">
+  <div class="card">
+    <h1>Officer sign-in</h1>
+    <p class="lede">Internal system. Access is role-based; your role sets your approval limit.</p>
+    <div class="field"><label for="uid">User ID</label><input id="uid" value="m.iyer" autocomplete="username" style=""></div>
+    <div class="field"><label for="pwd">Password</label><input id="pwd" type="password" value="demo" autocomplete="current-password" style=""><div class="err" id="e-login"></div></div>
+    <button class="btn primary" style="width:100%" onclick="signIn()">Sign in</button>
+    <div class="demo-box">Demo users (password <code>demo</code>):<br><code>m.iyer</code> — Credit Officer, limit ₹5,00,000<br><code>r.kulkarni</code> — Senior Credit Officer, limit ₹15,00,000</div>
+  </div>
+</section>
+
+<!-- ===== CONSOLE ===== -->
+<section id="console" class="">
+  <div class="console-head">
+    <h1>Review queue</h1>
+    <span class="tag pending" id="queueCount">3 awaiting review</span>
+    <span class="hint" style="margin-left:auto">Rule set v1.0 · <button class="btn sm" onclick="refresh()">Refresh</button></span>
+  </div>
+  <div class="console">
+    <div class="card">
+      <div class="qfilters" id="qfilters">
+        <button class="chip" aria-pressed="false" data-f="open" onclick="setFilter('open')">Awaiting review</button>
+        <button class="chip" aria-pressed="false" data-f="docs" onclick="setFilter('docs')">Docs requested</button>
+        <button class="chip" aria-pressed="false" data-f="decided" onclick="setFilter('decided')">Decided</button>
+        <button class="chip" aria-pressed="true" data-f="all" onclick="setFilter('all')">All</button>
+      </div>
+      <table>
+        <thead><tr>
+          <th onclick="setSort('submitted')">Age <span class="arrow" id="s-submitted">↑</span></th>
+          <th>Applicant</th>
+          <th onclick="setSort('amount')">Amount <span class="arrow" id="s-amount"></span></th>
+          <th onclick="setSort('grade')">Grade <span class="arrow" id="s-grade"></span></th>
+          <th>Status</th>
+        </tr></thead>
+        <tbody id="queueBody"><tr class="item " onclick="select('LN-2026-000127')"><td>2d</td><td><b>Sunita Rao</b><br><small>LN-2026-000127</small></td><td>₹2,00,000<br><small>24 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag pending">Docs requested</span></td></tr><tr class="item " onclick="select('LN-2026-000124')"><td>31h</td><td><b>Rohan Mehta</b><br><small>LN-2026-000124 · <span class="tag bad">High risk</span> · <span class="tag pending">Senior</span></small></td><td>₹8,00,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000125')"><td>19h</td><td><b>Anjali Desai</b><br><small>LN-2026-000125 · <span class="tag bad">High risk</span></small></td><td>₹3,50,000<br><small>48 mo</small></td><td><span class="tag grade">C</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item " onclick="select('LN-2026-000126')"><td>7h</td><td><b>Vikram Nair</b><br><small>LN-2026-000126 · <span class="tag pending">Senior</span></small></td><td>₹6,50,000<br><small>60 mo</small></td><td><span class="tag grade">A</span></td><td><span class="tag warn">Under review</span></td></tr><tr class="item sel" onclick="select('LN-2026-000128')"><td>&lt;1h</td><td><b>Priya Sharma</b><br><small>LN-2026-000128</small></td><td>₹50,000<br><small>60 mo</small></td><td><span class="tag grade">B</span></td><td><span class="tag ok">Approved</span></td></tr></tbody>
+      </table>
+      <div class="empty hidden" id="queueEmpty">No applications match this filter.</div>
+    </div>
+    <div class="card detail" id="detail">
+    <h2>Priya Sharma <span class="tag grade">Grade B</span> <span class="tag ok">Approved</span></h2>
+    <div class="sub">LN-2026-000128 · submitted 4 Dec 2026, 12:01 pm · Officer queue · mobile +91 9000000005</div>
+    <div class="banner info">No decision actions available in status <span class="tag ok">Approved</span>.</div>
+    <div class="grid2">
+      <div class="panel"><h3>Applicant</h3><div class="kv"><span>Age</span><span>32</span><span>PAN</span><span>ABCDE1234F <span class="tag ok">Verified</span></span><span>Identity</span><span><span class="tag ok">Verified</span></span><span>Employment</span><span>Salaried · Meridian Software Pvt Ltd</span><span>Tenure with employer</span><span>4 yrs</span><span>Net monthly income</span><span>₹20,000</span><span>Existing EMIs</span><span>₹0</span></div></div>
+      <div class="panel"><h3>Loan request</h3><div class="kv"><span>Amount</span><span>₹50,000</span><span>Tenure</span><span>60 months</span><span>Purpose</span><span>Home renovation</span><span>Grid rate (grade B)</span><span>14% p.a.</span><span>Proposed EMI</span><span>₹1,163</span><span>FOIR post-loan</span><span>6%</span><span>Loan-to-income</span><span>0.21×</span><span>Bureau score</span><span><b>683</b> · fetched at submission</span></div></div>
+    </div>
+    <div class="panel"><h3>Rule evaluation — 0 hard-rule failure(s) · 70 points → grade B · routing: Officer Queue</h3>
+      <table class="rules"><thead><tr><th>Rule</th><th>Check</th><th>Input</th><th>Threshold</th><th>Result</th></tr></thead><tbody>
+      <tr class=""><td>BR-H01</td><td>Age at submission</td><td>32 yrs</td><td>21–60</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H02</td><td>Net monthly income</td><td>₹20,000</td><td>≥ ₹20,000</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H03</td><td>Bureau score</td><td>683</td><td>≥ 650</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H04</td><td>Default in last 24 months</td><td>None</td><td>None</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H05</td><td>PAN verified</td><td>Verified</td><td>Verified</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H06</td><td>Identity verified</td><td>Verified</td><td>Verified</td><td class="pass">Pass</td></tr><tr class=""><td>BR-H07</td><td>FOIR (post-loan)</td><td>6%</td><td>≤ 60%</td><td class="pass">Pass</td></tr></tbody></table></div>
+    <div class="grid2">
+      <div class="panel"><h3>Documents</h3><div class="doc"><div class="name">Identity proof<small>identityproof.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Address proof<small>addressproof.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Bank statements<small>bankstatement.pdf</small></div><span class="tag ok">Verified</span></div><div class="doc"><div class="name">Latest salary slip<small>salaryslip.pdf</small></div><span class="tag ok">Verified</span></div></div>
+      <div class="panel"><h3>Activity</h3><ul class="history"><li><time>04/12/26, 12:01 pm</time>Audit event written · applicant notified by SMS and email</li><li><time>04/12/26, 12:01 pm</time>Meera Iyer approved at 14% p.a.</li><li><time>04/12/26, 12:01 pm</time>Meera Iyer verified SalarySlip</li><li><time>04/12/26, 12:01 pm</time>Meera Iyer verified BankStatement</li><li><time>04/12/26, 12:01 pm</time>Meera Iyer verified AddressProof</li><li><time>04/12/26, 12:01 pm</time>Meera Iyer verified IdentityProof</li><li><time>04/12/26, 12:01 pm</time>Applicant notified by SMS and email</li><li><time>04/12/26, 12:01 pm</time>Routed to Officer queue</li><li><time>04/12/26, 12:01 pm</time>Rule set v1.0 evaluated — 0 hard-rule failure(s), 70 points, grade B</li><li><time>04/12/26, 12:01 pm</time>PAN verified · Identity verified · Bureau score 683</li><li><time>04/12/26, 12:01 pm</time>Submitted with bureau consent</li></ul></div>
+    </div>
+    </div>
+  </div>
+</section>
+</main>

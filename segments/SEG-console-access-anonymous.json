@@ -1,0 +1,32 @@
+{
+  "segment_id": "SEG-console-access-anonymous",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Anonymous"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html"
+  ],
+  "actions": [
+    {
+      "action": "Direct URL to officer console without sign-in",
+      "evidence_id": "EV-0082",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "login_visible": true,
+        "console_visible": false
+      }
+    },
+    {
+      "action": "Officer console with a session value set in the browser (no password)",
+      "evidence_id": "EV-0084",
+      "role": "Anonymous",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+      "observed": {
+        "console_visible": true,
+        "user_bar": "Rahul Kulkarni · Senior Credit Officer · limit ₹15,00,000"
+      }
+    }
+  ]
+}

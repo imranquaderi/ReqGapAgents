@@ -1,0 +1,51 @@
+{
+  "segment_id": "SEG-tracker-counteroffer-applicant",
+  "run_id": "RUN-0001",
+  "roles": [
+    "Applicant"
+  ],
+  "screens": [
+    "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html"
+  ],
+  "actions": [
+    {
+      "action": "Applicant sees counter-offer",
+      "evidence_id": "EV-0111",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "We can offer revised terms\nThe requested amount wasn't approved, but you're eligible for the following. This offer is valid for 7 days.\nYou asked for\n₹3,50,000 · 48 mo\nEMI ₹9,919\nWe can offer\n₹2,00,000 · 48 mo\nEMI ₹5,668 at 16%\nAccept revised offer Decline",
+        "toast": "OTP sent to +91 9820022222",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Applicant accepts counter-offer",
+      "evidence_id": "EV-0112",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "Approved\n₹2,00,000 over 48 months at 16% p.a. — EMI ₹5,668. We are preparing your loan for disbursement; you will hear from us within one working day.",
+        "toast": "Offer accepted — approved at revised terms",
+        "start_new_button_visible": false
+      }
+    },
+    {
+      "action": "Applicant declines counter-offer",
+      "evidence_id": "EV-0114",
+      "role": "Applicant",
+      "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+      "observed": {
+        "reference": "LN-2026-000125",
+        "tracker": "✓\nSubmitted\n3 Dec 2026, 5:02 pm\n✓\nVerification\nPAN, identity and documents checked\n✓\nUnder review\n✓\nDecision\n4 Dec 2026, 12:02 pm\n5\nSent for disbursement",
+        "outcome": "We couldn't approve this application\nReason: Other. Counter-offer declined by applicant. You can request a copy of the decision details from support.",
+        "toast": "OTP sent to +91 9820022222",
+        "start_new_button_visible": true
+      }
+    }
+  ]
+}

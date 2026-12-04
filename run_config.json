@@ -1,0 +1,45 @@
+{
+  "run_id": "RUN-0001",
+  "base_url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/",
+  "environment": "test",
+  "environment_note": "Public static clickable prototype; all data is kept in browser localStorage, no backend. Treated as a test environment.",
+  "roles": {
+    "Anonymous": {},
+    "Applicant": {
+      "sign_in": "mobile + demo OTP shown on page"
+    },
+    "Credit Officer": {
+      "user_id": "m.iyer"
+    },
+    "Senior Credit Officer": {
+      "user_id": "r.kulkarni"
+    }
+  },
+  "roles_explored": [
+    "Anonymous",
+    "Applicant",
+    "Credit Officer",
+    "Senior Credit Officer"
+  ],
+  "reset_command": "Fresh browser context per charter (empty localStorage reseeds demo data)",
+  "allow_api_replay": false,
+  "destructive_action_blocklist": {
+    "url_patterns": [],
+    "actions": []
+  },
+  "budgets": {
+    "max_actions": 2000,
+    "max_minutes": 30
+  },
+  "retrieval": {
+    "top_k": 8,
+    "widen_top_k": 15,
+    "threshold": 0.35
+  },
+  "replay": {
+    "runs": 3,
+    "sample_rate": 0.3,
+    "priority_confidence": 0.8
+  },
+  "explorer_errors": []
+}

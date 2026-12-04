@@ -1,0 +1,3268 @@
+[
+  {
+    "dr_id": "DR-0001",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 5,
+      "claims_total": 5,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0003",
+      "EV-0006",
+      "EV-0007",
+      "EV-0004",
+      "EV-0005"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0002",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0002",
+      "EV-0004",
+      "EV-0005"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0003",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0008"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0004",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0004",
+      "EV-0005"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0005",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0009",
+      "EV-0010"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0006",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0010",
+      "EV-0011"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0007",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0012"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0008",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Page says three wrong attempts lock the number for 15 minutes, yet Resend OTP then the demo OTP signs in immediately (EV-0011, EV-0013)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0011",
+      "EV-0012",
+      "EV-0013",
+      "EV-0005"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0009",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Lockout is bypassed by Change number and re-sending to the same number (EV-0014)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0014",
+      "EV-0011"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0010",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0015"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0011",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0015"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0012",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0076",
+      "EV-0077"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0013",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0005",
+      "EV-0015"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0014",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0015",
+      "EV-0056",
+      "EV-0076",
+      "EV-0013"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0015",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0016"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0016",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.67,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0017"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0017",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018",
+      "EV-0019"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0018",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0019",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0020",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018",
+      "EV-0028",
+      "EV-0029",
+      "EV-0030"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0021",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 5,
+      "claims_total": 5,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0020",
+      "EV-0021",
+      "EV-0022",
+      "EV-0023",
+      "EV-0024"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0022",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018",
+      "EV-0025",
+      "EV-0026",
+      "EV-0034"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0023",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.67,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0027"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0024",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0035"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0025",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0018",
+      "EV-0020",
+      "EV-0021",
+      "EV-0028",
+      "EV-0030"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0026",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0031"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0027",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Negative years of employment accepted without error (EV-0032)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0032"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0028",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Negative existing EMIs accepted while negative income is rejected (EV-0033, EV-0029)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0033",
+      "EV-0034",
+      "EV-0029"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0029",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0036",
+      "EV-0037"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0030",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0038",
+      "EV-0039",
+      "EV-0040"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0031",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0038",
+      "EV-0039",
+      "EV-0040"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0032",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0038"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0033",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0041",
+      "EV-0042",
+      "EV-0043",
+      "EV-0044"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0034",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.73,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0038",
+      "EV-0027"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0035",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.73,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0045",
+      "EV-0038"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0036",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0046"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0037",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.67,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0047"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0038",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.8,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0045",
+      "EV-0046",
+      "EV-0047"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0039",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0048"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0040",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0049"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0041",
+    "status": "flagged",
+    "flag_reasons": [
+      "unconfirmed_boundary"
+    ],
+    "route": "explorer_followup",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.9,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0050",
+      "EV-0052",
+      "EV-0034"
+    ],
+    "rationale": "Claims are grounded and replay matched, but the limit boundary is not fully observed, so it goes back to the Explorer.",
+    "boundary_note": "Only 0 and 1 of 4 documents were seen blocked and 4 of 4 accepted; 2 and 3 of 4 (adjacent to the limit) were not observed."
+  },
+  {
+    "dr_id": "DR-0042",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.67,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0051"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0043",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.67,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0053"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0044",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0054",
+      "EV-0049"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0045",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Uploaded documents common to both employment types are lost on switching (EV-0054)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0054"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0046",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0055"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0047",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0055",
+      "EV-0034"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0048",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Markup typed into Full name is rendered as a live element on review (EV-0075)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0075"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0049",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Applicant-supplied markup is rendered as a live element in the officer queue (EV-0074)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0073",
+      "EV-0074"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0050",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0056",
+      "EV-0061",
+      "EV-0070",
+      "EV-0058"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0051",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0058"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0052",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0056",
+      "EV-0073"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0053",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0070",
+      "EV-0071",
+      "EV-0072"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0054",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0060",
+      "EV-0061",
+      "EV-0062"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0055",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0067",
+      "EV-0068"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0056",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0057"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0057",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0059"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0058",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0069",
+      "EV-0062"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0059",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 4,
+      "trimmed": [
+        "Removed the \"up to\" scope: auto-approval of grade A was observed only at ₹3,00,000 and ₹5,00,000."
+      ]
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": "Applications stored with grade B and no hard-rule rejection were placed in status Under review (Officer queue) rather than auto-approved; grade A applications at ₹3,00,000 and ₹5,00,000 were auto-approved.",
+    "evidence_checked": [
+      "EV-0061",
+      "EV-0068",
+      "EV-0056",
+      "EV-0070"
+    ],
+    "rationale": "Core claims are grounded and replay matched, but the statement scope was wider than the evidence, so it is narrowed."
+  },
+  {
+    "dr_id": "DR-0060",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0061",
+      "EV-0068",
+      "EV-0071",
+      "EV-0076"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0061",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0057",
+      "EV-0059",
+      "EV-0060",
+      "EV-0067",
+      "EV-0069",
+      "EV-0101",
+      "EV-0114",
+      "EV-0056",
+      "EV-0066",
+      "EV-0070",
+      "EV-0112",
+      "EV-0061",
+      "EV-0068",
+      "EV-0071",
+      "EV-0076",
+      "EV-0077",
+      "EV-0111"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0062",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0058"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0063",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0058"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0064",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0065",
+      "EV-0066"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0065",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0099",
+      "EV-0101"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0066",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0077",
+      "EV-0116",
+      "EV-0118"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0067",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0078"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0068",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0111"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0069",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0112"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0070",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0113 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0113",
+      "EV-0114"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0071",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0103 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0103",
+      "EV-0111"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0072",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0079",
+      "EV-0080"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0073",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0081"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0074",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0082"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0075",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0083"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0076",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Setting a sessionStorage value opens the Senior Credit Officer console without a password, while the direct URL is otherwise blocked (EV-0084, EV-0082)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0084",
+      "EV-0082"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0077",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0085",
+      "EV-0088"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0078",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0086"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0079",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0087",
+      "EV-0086"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0080",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0088"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0081",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0089",
+      "EV-0090"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0082",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0085",
+      "EV-0072"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0083",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0062",
+      "EV-0091"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0084",
+    "status": "flagged",
+    "flag_reasons": [
+      "unconfirmed_boundary"
+    ],
+    "route": "explorer_followup",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0103 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.9,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0072",
+      "EV-0091",
+      "EV-0065",
+      "EV-0103"
+    ],
+    "rationale": "Claims are grounded and replay matched, but the limit boundary is not fully observed, so it goes back to the Explorer.",
+    "boundary_note": "Approve/Counter-offer disabled at 5,05,000 and 8,00,000 and enabled at 50,000 and 3,50,000; exactly 5,00,000 was not observed (rule max_confirmed false)."
+  },
+  {
+    "dr_id": "DR-0085",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0072",
+      "EV-0091"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0086",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0092"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0087",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0092"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0088",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0093",
+      "EV-0095"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0089",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0094"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0090",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0096",
+      "EV-0093",
+      "EV-0095",
+      "EV-0091"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0091",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0063",
+      "EV-0064",
+      "EV-0065"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0092",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0062",
+      "EV-0064"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0093",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0103 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 5,
+      "claims_total": 6,
+      "trimmed": [
+        "Narrowed from \"an officer decision\": Escalate shows a different toast (EV-0092, DR-0086); Reject, Counter-offer and Request documents were observed for the Credit Officer only."
+      ]
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.95,
+    "revised_statement": "After a Credit Officer or Senior Credit Officer saves an Approve decision, or a Credit Officer saves a Reject, Counter-offer or Request documents decision, the system shall show the toast \"Decision saved and applicant notified\".",
+    "evidence_checked": [
+      "EV-0065",
+      "EV-0094",
+      "EV-0099",
+      "EV-0103",
+      "EV-0115"
+    ],
+    "rationale": "Core claims are grounded and replay matched, but the statement scope was wider than the evidence, so it is narrowed."
+  },
+  {
+    "dr_id": "DR-0094",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0103 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 5,
+      "trimmed": [
+        "Narrowed from \"a decision\": Escalate (EV-0092) leaves the application Under review and shows no such banner."
+      ]
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.94,
+    "revised_statement": "After an Approve, Reject, Counter-offer or Request documents decision is saved, the system shall remove the decision panel and show the banner \"No decision actions available in status <status>.\" (observed for Approved, Rejected, Counter-offered and Docs requested).",
+    "evidence_checked": [
+      "EV-0065",
+      "EV-0094",
+      "EV-0099",
+      "EV-0100",
+      "EV-0103",
+      "EV-0115"
+    ],
+    "rationale": "Core claims are grounded and replay matched, but the statement scope was wider than the evidence, so it is narrowed."
+  },
+  {
+    "dr_id": "DR-0095",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0096"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0096",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0097"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0097",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0098"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0098",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0099"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0099",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed",
+      "note": "Replay tool reported not_reproducible for EV-0103, EV-0104 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 5,
+      "claims_total": 5,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0102",
+      "EV-0103",
+      "EV-0104",
+      "EV-0105",
+      "EV-0119"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0100",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "passed",
+      "note": "Replay tool reported not_reproducible for EV-0107, EV-0108 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 4,
+      "claims_total": 4,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0106",
+      "EV-0107",
+      "EV-0108",
+      "EV-0109"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0101",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Counter-offer above the requested amount accepted although the reason is \"Amount above risk appetite\" (EV-0104)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Replay tool reported not_reproducible for EV-0104 only because stored.counter.expires (epoch ms) is not normalized; the value equals replay time + 7 days, so it is treated as matching."
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0104",
+      "EV-0085",
+      "EV-0111"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0102",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 0,
+      "passed": 0,
+      "errors": 0,
+      "control": "not_applicable",
+      "note": "Not replayed: not selected by the sampling rule and not all cited evidence was covered by another replay."
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.8,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0107",
+      "EV-0110",
+      "EV-0103",
+      "EV-0104",
+      "EV-0108"
+    ],
+    "rationale": "Every claim matches the cited evidence; not replayed under the sampling rule."
+  },
+  {
+    "dr_id": "DR-0103",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0115",
+      "EV-0116",
+      "EV-0119"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0104",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 2,
+      "claims_total": 2,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.93,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0117",
+      "EV-0118"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0105",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0119"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0106",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0119"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0107",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 3,
+      "claims_total": 3,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 1,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0119",
+      "EV-0099",
+      "EV-0101"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0108",
+    "status": "verified",
+    "flag_reasons": [],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "uncertain",
+      "reason": "No defect signal in the evidence; intent is not confirmable from the evidence alone (client-side only prototype, no backend)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0001"
+    ],
+    "rationale": "Every claim matches the cited evidence and 3/3 replays matched."
+  },
+  {
+    "dr_id": "DR-0109",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "OTP input has no label or aria-label in the DOM (EV-0005)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0005"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  },
+  {
+    "dr_id": "DR-0110",
+    "status": "verified",
+    "flag_reasons": [
+      "likely_defect"
+    ],
+    "route": "auditor",
+    "own_assessment": {
+      "flag": "likely_defect",
+      "reason": "Read-only mobile input has a visible label not associated with it (EV-0015)."
+    },
+    "replay": {
+      "runs": 3,
+      "passed": 3,
+      "errors": 0,
+      "control": "not_applicable"
+    },
+    "grounding": {
+      "claims_supported": 1,
+      "claims_total": 1,
+      "trimmed": []
+    },
+    "defect_flag_review": "agree",
+    "confidence": 0.87,
+    "revised_statement": null,
+    "evidence_checked": [
+      "EV-0015"
+    ],
+    "rationale": "Claims are grounded and 3/3 replays matched; I independently judge this a likely defect, same as the Synthesizer."
+  }
+]

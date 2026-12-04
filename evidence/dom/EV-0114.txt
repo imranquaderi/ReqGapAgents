@@ -1,0 +1,120 @@
+URL: https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html
+
+=== VISIBLE TEXT ===
+Personal loan
+Customer portal
++91 9820022222
+Sign out
+Application reference LN-2026-000125
+Your application status
+✓
+Submitted
+3 Dec 2026, 5:02 pm
+✓
+Verification
+PAN, identity and documents checked
+✓
+Under review
+✓
+Decision
+4 Dec 2026, 12:02 pm
+5
+Sent for disbursement
+We couldn't approve this application
+Reason: Other. Counter-offer declined by applicant. You can request a copy of the decision details from support.
+Start a new application
+OTP sent to +91 9820022222
+
+=== MAIN HTML ===
+<main>
+<!-- ===== LOGIN ===== -->
+<section id="login" class="login hidden">
+  <div class="card">
+    <div id="loginStep1" class="hidden">
+      <h1>Sign in to apply</h1>
+      <p class="lede">We'll send a one-time password to your mobile. No password to remember.</p>
+      <div class="field"><label for="mobile">Mobile number</label><input id="mobile" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" value="9876543210" style=""><div class="err" id="e-mobile"></div></div>
+      <button class="btn primary" style="width:100%" onclick="sendOtp()">Send OTP</button>
+      <div class="demo-box">Demo: any 10-digit number starting 6–9 works. New numbers start a fresh application; a number with an existing application opens its tracker. Seeded examples: <code>9820011111</code> (under review), <code>9820044444</code> (document requested).</div>
+    </div>
+    <div id="loginStep2" class="">
+      <h1>Enter the OTP</h1>
+      <p class="lede">Sent to <b id="otpTo">+91 9820022222</b>. Valid for 5 minutes.</p>
+      <div class="field"><input id="otp" class="otp" inputmode="numeric" maxlength="6" placeholder="••••••" style=""><div class="err" id="e-otp"></div></div>
+      <button class="btn primary" style="width:100%" onclick="verifyOtp()">Verify and continue</button>
+      <div class="actions" style="justify-content:center;margin-top:12px"><button class="btn sm" onclick="showLogin(1)">Change number</button><button class="btn sm" onclick="sendOtp()">Resend OTP</button></div>
+      <div class="demo-box">Demo OTP: <code id="demoOtp">482913</code> — three wrong attempts lock the number for 15 minutes (US-01).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APPLICATION ===== -->
+<section id="app" class="applicant">
+  <div id="formView" class="hidden">
+    <div class="rail" id="rail"><div>1 · Personal &amp; KYC</div><div>2 · Loan details</div><div>3 · Documents</div><div>4 · Review &amp; submit</div></div>
+
+    <div class="card" id="step1">
+      <h1>Tell us about yourself</h1>
+      <p class="lede">Enter your details exactly as they appear on your PAN card.</p>
+      <div class="row">
+        <div class="field"><label for="name">Full name (as per PAN)</label><input id="name" value="Priya Sharma" style=""><div class="err" id="e-name"></div></div>
+        <div class="field"><label for="dob">Date of birth</label><input id="dob" type="date" value="1994-03-12" style=""><div class="err" id="e-dob"></div></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="pan">PAN</label><input id="pan" value="ABCDE1234F" maxlength="10" style="text-transform: uppercase;"><div class="err" id="e-pan"></div></div>
+        <div class="field"><label>Mobile (verified)</label><input id="mobileRO" disabled="" style=""></div>
+      </div>
+      <div class="field"><label for="addr">Current address</label><input id="addr" value="14, Marine Lines, Mumbai 400002" style=""><div class="err" id="e-addr"></div></div>
+      <div class="row">
+        <div class="field"><label for="emp">Employment type</label><select id="emp"><option value="Salaried">Salaried</option><option value="SelfEmployed">Self-employed</option></select></div>
+        <div class="field"><label for="employer" id="employerLbl">Employer</label><input id="employer" value="Meridian Software Pvt Ltd" style=""></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="years" id="yearsLbl">Years with employer</label><input id="years" type="number" value="4" min="0" step="0.5" style=""></div>
+        <div class="field"><label for="income">Net monthly income (₹)</label><input id="income" type="number" value="80000" min="0" step="1000" style=""><div class="err" id="e-income"></div></div>
+      </div>
+      <div class="field"><label for="emi0">Existing monthly EMIs (₹)</label><input id="emi0" type="number" value="5000" min="0" step="500" style=""></div>
+      <div class="actions"><span></span><span class="saved" id="saved1"></span><button class="btn primary" onclick="next(1)">Continue</button></div>
+    </div>
+
+    <div class="card hidden" id="step2">
+      <h1>How much do you need?</h1>
+      <p class="lede">Your EMI updates as you adjust the amount and tenure.</p>
+      <div class="field"><div class="range-head"><label for="amount">Loan amount</label><span id="amountLbl"></span></div><input id="amount" type="range" min="50000" max="1500000" step="5000" value="300000" oninput="calc()" style=""></div>
+      <div class="field"><div class="range-head"><label for="tenure">Tenure</label><span id="tenureLbl"></span></div><input id="tenure" type="range" min="12" max="60" step="1" value="36" oninput="calc()" style=""></div>
+      <div class="field"><label for="purpose">Purpose</label><select id="purpose"><option>Home renovation</option><option>Medical</option><option>Education</option><option>Wedding</option><option>Travel</option><option>Debt consolidation</option><option>Other</option></select></div>
+      <div class="emi">
+        <div><div class="big" id="emiBig">₹0</div><div class="lbl">Indicative monthly EMI at <span id="rateLbl"></span> p.a. — final rate depends on assessment</div></div>
+        <div class="foir"><div class="big" id="foirBig">0%</div><div class="lbl">Share of income going to EMIs (FOIR)</div><div class="gauge"><i id="gauge"></i></div></div>
+      </div>
+      <div class="elig" id="elig"></div>
+      <div class="actions"><button class="btn" onclick="goto(1)">Back</button><span class="saved" id="saved2"></span><button class="btn primary" onclick="next(2)">Continue</button></div>
+    </div>
+
+    <div class="card hidden" id="step3">
+      <h1>Upload your documents</h1>
+      <p class="lede">PDF, JPG or PNG, up to 5 MB each. Tap "Upload" to simulate a file upload.</p>
+      <div id="docList"></div>
+      <div class="err" id="e-docs" style="margin-top:8px"></div>
+      <div class="actions"><button class="btn" onclick="goto(2)">Back</button><span class="saved" id="saved3"></span><button class="btn primary" onclick="next(3)">Continue</button></div>
+    </div>
+
+    <div class="card hidden" id="step4">
+      <h1>Review and submit</h1>
+      <p class="lede">Check everything once. You can go back to change any section.</p>
+      <dl class="review" id="reviewList"></dl>
+      <div class="consent" id="consentBox"><input type="checkbox" id="consent" style=""><label for="consent">I authorise the lender to obtain my credit report from a credit bureau to assess this application, and I have read the privacy notice. This is required to proceed.</label></div>
+      <div class="actions"><button class="btn" onclick="goto(3)">Back</button><span></span><button class="btn primary" onclick="submitApp()">Submit application</button></div>
+    </div>
+  </div>
+
+  <div class="card" id="trackerView">
+    <div class="ref">Application reference <b id="refNo">LN-2026-000125</b></div>
+    <h1 style="margin-top:6px">Your application status</h1>
+    <ul class="tracker" id="tracker"><li class="done"><div class="dot">✓</div><div class="t">Submitted<small>3 Dec 2026, 5:02 pm</small></div></li><li class="done"><div class="dot">✓</div><div class="t">Verification<small>PAN, identity and documents checked</small></div></li><li class="done"><div class="dot">✓</div><div class="t">Under review<small></small></div></li><li class="done"><div class="dot">✓</div><div class="t">Decision<small>4 Dec 2026, 12:02 pm</small></div></li><li class=""><div class="dot">5</div><div class="t">Sent for disbursement<small></small></div></li></ul>
+    <div id="outcome"><div class="outcome bad"><h3>We couldn't approve this application</h3>Reason: Other. Counter-offer declined by applicant. You can request a copy of the decision details from support.</div></div>
+    <div id="pastBox" class="past hidden"></div>
+    <div class="actions" style="justify-content:flex-start"><button class="btn" id="newAppBtn" onclick="startNew()">Start a new application</button></div>
+  </div>
+</section>
+</main>
