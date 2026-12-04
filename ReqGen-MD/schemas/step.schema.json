@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exploration step (Behavior Graph transition)",
+  "description": "One line in steps.jsonl per action attempted, including blocked ones.",
+  "type": "object",
+  "required": ["step", "from_state", "action", "target", "value", "input_kind", "outcome", "to_state", "new_state",
+               "messages", "dialogs", "console_errors", "network", "screenshot"],
+  "additionalProperties": false,
+  "properties": {
+    "step": {"type": "integer", "minimum": 1},
+    "from_state": {"type": "string", "description": "State ID like S3"},
+    "action": {"enum": ["navigate", "click", "fill", "select", "check", "uncheck", "press", "upload", "back"]},
+    "target": {"type": ["string", "null"], "description": "Role + accessible name, e.g. 'button \"Send OTP\"'"},
+    "value": {"type": ["string", "null"], "description": "Typed text, option, key or URL. Long values: first 80 chars + ' …(N chars)'"},
+    "input_kind": {"type": ["string", "null"], "description": "Edge-case class from playbooks/edge-cases.md, e.g. 'max_length_plus_1'"},
+    "outcome": {"enum": ["ok", "blocked", "error"]},
+    "reason": {"type": ["string", "null"], "description": "Why blocked, or the error text"},
+    "to_state": {"type": "string"},
+    "new_state": {"type": "boolean"},
+    "messages": {"type": "array", "items": {"type": "string"}, "description": "Alerts, status and validation text visible after the action, verbatim"},
+    "dialogs": {"type": "array", "items": {"type": "string"}},
+    "console_errors": {"type": "array", "items": {"type": "string"}},
+    "network": {"type": "array", "items": {"type": "string"}, "description": "'METHOD url status' for document/XHR/fetch calls made by this action"},
+    "screenshot": {"type": ["string", "null"], "description": "Path to the step screenshot, relative to output/"}
+  }
+}

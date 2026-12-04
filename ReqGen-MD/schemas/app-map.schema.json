@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "App map (generated)",
+  "description": "input/apps/<project>.mapped.json, written by the App Mapper from the live app and input/apps/<project>.json. The Explorer and NFR Scanner read it. Never edit by hand; re-run /setup-app.",
+  "type": "object",
+  "required": ["base_url", "mapped_at", "roles", "role_aliases", "deny", "allow", "pages", "unresolved"],
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["page", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "page": {"type": "string", "description": "Path relative to base_url where it was seen"},
+        "text": {"type": "string", "description": "Visible text that supports the value, verbatim and short"}
+      }
+    }
+  },
+  "properties": {
+    "base_url": {"type": "string", "minLength": 1},
+    "mapped_at": {"type": "string", "description": "ISO timestamp"},
+    "roles": {
+      "type": "object",
+      "description": "One entry per charter role. A role is usable when start_path is non-empty and credentials is not 'missing'.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["start_path", "login", "credentials", "evidence"],
+        "additionalProperties": false,
+        "properties": {
+          "start_path": {"type": "string", "description": "Path relative to base_url; empty when not found"},
+          "login": {"type": "string", "description": "How to sign in. For credentials 'user', a pointer to the input file, never the secret itself"},
+          "credentials": {
+            "enum": ["none", "user", "app", "missing"],
+            "description": "none: no sign-in (guest). user: from input/apps/<project>.json. app: sign-in details the app itself displays. missing: not found"
+          },
+          "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}}
+        }
+      }
+    },
+    "role_aliases": {"type": "object", "additionalProperties": {"type": "string"}},
+    "deny": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["phrase", "source", "page"],
+        "additionalProperties": false,
+        "properties": {
+          "phrase": {"type": "string"},
+          "source": {"enum": ["user", "app"]},
+          "page": {"type": ["string", "null"], "description": "Where the control was seen (source app); null for source user"}
+        }
+      }
+    },
+    "allow": {"type": "array", "items": {"type": "string"}},
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "heading", "sign_in"],
+        "additionalProperties": false,
+        "properties": {
+          "path": {"type": "string"},
+          "heading": {"type": "string"},
+          "sign_in": {"type": "boolean", "description": "The page has a sign-in form"}
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "description": "Everything the user must still supply",
+      "items": {
+        "type": "object",
+        "required": ["role", "field", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "role": {"type": ["string", "null"]},
+          "field": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    }
+  }
+}

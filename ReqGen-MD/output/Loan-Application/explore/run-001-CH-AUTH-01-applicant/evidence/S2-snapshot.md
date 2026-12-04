@@ -1,0 +1,20 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Personal loan Customer portal" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=e4]: Customer portal
+  - main [ref=e5]:
+    - generic [ref=e19]:
+      - heading "Enter the OTP" [level=1] [ref=e20]
+      - paragraph [ref=e21]: Sent to +91 9876543210. Valid for 5 minutes.
+      - textbox "••••••" [active] [ref=e23]
+      - button "Verify and continue" [ref=e25] [cursor=pointer]
+      - generic [ref=e26]:
+        - button "Change number" [ref=e27] [cursor=pointer]
+        - button "Resend OTP" [ref=e28] [cursor=pointer]
+      - generic [ref=e29]:
+        - text: "Demo OTP:"
+        - code [ref=e30]: "482913"
+        - text: — three wrong attempts lock the number for 15 minutes (US-01).
+  - status: OTP sent to +91 9876543210

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exploration note",
+  "description": "One line in notes.jsonl. These are the Explorer's findings, read later by the Synthesizer and Auditor.",
+  "type": "object",
+  "required": ["step", "state", "kind", "text", "spec_ids", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "step": {"type": "integer", "minimum": 0, "description": "Latest step when the note was written"},
+    "state": {"type": "string"},
+    "kind": {"enum": ["observation", "suspected_gap", "question"]},
+    "text": {"type": "string", "description": "What was seen, with exact message text and values used"},
+    "spec_ids": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "string"}, "description": "Step numbers or files that show it, e.g. 'step 29', 'evidence/step-029.png'"}
+  }
+}

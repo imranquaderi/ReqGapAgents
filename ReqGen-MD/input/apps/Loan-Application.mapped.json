@@ -1,0 +1,70 @@
+{
+  "base_url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html",
+  "mapped_at": "2026-12-04T11:00:30Z",
+  "roles": {
+    "guest": {
+      "start_path": "index.html",
+      "login": "Do not sign in. Explore what is reachable without an account.",
+      "credentials": "none",
+      "evidence": []
+    },
+    "applicant": {
+      "start_path": "applicant.html",
+      "login": "Demo: any 10-digit number starting 6–9 works. New numbers start a fresh application; a number with an existing application opens its tracker. Seeded examples: 9820011111 (under review), 9820044444 (document requested).",
+      "credentials": "app",
+      "evidence": [
+        {"page": "index.html", "text": "Apply for a loan — Customer portal. Sign in with your mobile number and OTP"},
+        {"page": "applicant.html", "text": "Sign in to apply"},
+        {"page": "applicant.html", "text": "Demo: any 10-digit number starting 6–9 works."}
+      ]
+    },
+    "credit_officer": {
+      "start_path": "officer.html",
+      "login": "Demo users (password demo): m.iyer — Credit Officer, limit ₹5,00,000",
+      "credentials": "app",
+      "evidence": [
+        {"page": "index.html", "text": "Credit officer sign-in"},
+        {"page": "officer.html", "text": "Officer sign-in"},
+        {"page": "officer.html", "text": "Demo users (password demo): m.iyer — Credit Officer, limit ₹5,00,000"}
+      ]
+    },
+    "senior_credit_officer": {
+      "start_path": "officer.html",
+      "login": "Demo users (password demo): r.kulkarni — Senior Credit Officer, limit ₹15,00,000",
+      "credentials": "app",
+      "evidence": [
+        {"page": "officer.html", "text": "Officer sign-in"},
+        {"page": "officer.html", "text": "r.kulkarni — Senior Credit Officer, limit ₹15,00,000"}
+      ]
+    },
+    "system_administrator": {
+      "start_path": "",
+      "login": "",
+      "credentials": "missing",
+      "evidence": []
+    },
+    "credit_risk_manager": {
+      "start_path": "",
+      "login": "",
+      "credentials": "missing",
+      "evidence": []
+    }
+  },
+  "role_aliases": {},
+  "deny": [
+    {"phrase": "reset demo data", "source": "app", "page": "index.html"}
+  ],
+  "allow": [],
+  "pages": [
+    {"path": "index.html", "heading": "Two applications, one set of rules", "sign_in": false},
+    {"path": "applicant.html", "heading": "Sign in to apply", "sign_in": true},
+    {"path": "officer.html", "heading": "Officer sign-in", "sign_in": true}
+  ],
+  "unresolved": [
+    {"role": "applicant", "field": "otp", "reason": "The sign-in page explains which mobile numbers work but shows no OTP before 'Send OTP' is pressed (not pressed while mapping). If the OTP is not displayed after sending, add it to credentials.applicant.notes in input/apps/Loan-Application.json."},
+    {"role": "system_administrator", "field": "start_path", "reason": "No visited page (index.html, applicant.html, officer.html) names a System Administrator or an admin console. Add the admin page or confirm it is not in this prototype."},
+    {"role": "system_administrator", "field": "credentials", "reason": "No sign-in details for this role are shown by the app. Add username/password to credentials.system_administrator in input/apps/Loan-Application.json."},
+    {"role": "credit_risk_manager", "field": "start_path", "reason": "No visited page names a Credit Risk Manager; officer.html lists only Credit Officer and Senior Credit Officer demo users. Add the start page or confirm the role is not in this prototype."},
+    {"role": "credit_risk_manager", "field": "credentials", "reason": "No sign-in details for this role are shown by the app. Add username/password to credentials.credit_risk_manager in input/apps/Loan-Application.json."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "base_url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html",
+  "credentials": {
+    "applicant": { "username": "", "password": "", "notes": "" },
+    "credit_officer": { "username": "", "password": "", "notes": "" },
+    "senior_credit_officer": { "username": "", "password": "", "notes": "" },
+    "system_administrator": { "username": "", "password": "", "notes": "" },
+    "credit_risk_manager": { "username": "", "password": "", "notes": "" }
+  },
+  "deny": [],
+  "allow": []
+}

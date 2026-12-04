@@ -1,0 +1,39 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link "Personal loan Customer portal" [ref=f3e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=f3e4]: Customer portal
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]: +91 9820011111
+      - button "Sign out" [ref=f3e7] [cursor=pointer]
+  - main [ref=f3e8]:
+    - generic [ref=f3e10]:
+      - generic [ref=f3e11]: Application reference LN-2026-000124
+      - heading "Your application status" [level=1] [ref=f3e12]
+      - list [ref=f3e13]:
+        - listitem [ref=f3e14]:
+          - generic [ref=f3e15]: ✓
+          - generic [ref=f3e16]:
+            - text: Submitted
+            - generic [ref=f3e17]: 3 Dec 2026, 9:32 am
+        - listitem [ref=f3e18]:
+          - generic [ref=f3e19]: ✓
+          - generic [ref=f3e20]:
+            - text: Verification
+            - generic [ref=f3e21]: PAN, identity and documents checked
+        - listitem [ref=f3e22]:
+          - generic [ref=f3e23]: "3"
+          - generic [ref=f3e24]:
+            - text: Under review
+            - generic [ref=f3e25]: A credit officer is reviewing your application
+        - listitem [ref=f3e26]:
+          - generic [ref=f3e27]: "4"
+          - generic [ref=f3e28]: Decision
+        - listitem [ref=f3e29]:
+          - generic [ref=f3e30]: "5"
+          - generic [ref=f3e31]: Sent for disbursement
+      - generic [ref=f3e33]:
+        - heading "In progress" [level=3] [ref=f3e34]
+        - text: We'll message you as soon as there's an update. Most applications are decided within 3 working days.
+  - status: OTP sent to +91 9820011111

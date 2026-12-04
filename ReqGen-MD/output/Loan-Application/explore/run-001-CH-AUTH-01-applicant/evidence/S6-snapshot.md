@@ -1,0 +1,38 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - link "Personal loan Customer portal" [ref=f6e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=f6e4]: Customer portal
+    - generic [ref=f6e5]:
+      - generic [ref=f6e6]: +91 9820044444
+      - button "Sign out" [ref=f6e7] [cursor=pointer]
+  - main [ref=f6e8]:
+    - generic [ref=f6e10]:
+      - generic [ref=f6e11]: Application reference LN-2026-000127
+      - heading "Your application status" [level=1] [ref=f6e12]
+      - list [ref=f6e13]:
+        - listitem [ref=f6e14]:
+          - generic [ref=f6e15]: ✓
+          - generic [ref=f6e16]:
+            - text: Submitted
+            - generic [ref=f6e17]: 2 Dec 2026, 2:32 pm
+        - listitem [ref=f6e18]:
+          - generic [ref=f6e19]: "2"
+          - generic [ref=f6e20]:
+            - text: Verification
+            - generic [ref=f6e21]: We need one document again — see below
+        - listitem [ref=f6e22]:
+          - generic [ref=f6e23]: "3"
+          - generic [ref=f6e24]: Under review
+        - listitem [ref=f6e25]:
+          - generic [ref=f6e26]: "4"
+          - generic [ref=f6e27]: Decision
+        - listitem [ref=f6e28]:
+          - generic [ref=f6e29]: "5"
+          - generic [ref=f6e30]: Sent for disbursement
+      - generic [ref=f6e32]:
+        - heading "One document needs to be uploaded again" [level=3] [ref=f6e33]
+        - text: Latest salary slip — Unreadable. Only this step is reopened; nothing else changes.
+        - button "Upload again" [ref=f6e35] [cursor=pointer]
+  - status: OTP sent to +91 9820044444

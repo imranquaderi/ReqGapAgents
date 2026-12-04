@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "App input (user-supplied)",
+  "description": "input/apps/<project>.json. The only app file a person edits: the URL and any credentials. The Extractor creates it with empty values; the App Mapper reads it and writes <project>.mapped.json.",
+  "type": "object",
+  "required": ["base_url", "credentials", "deny", "allow"],
+  "additionalProperties": false,
+  "properties": {
+    "base_url": {"type": "string", "description": "Full URL of the app's folder, ending with /. Empty until the user fills it in."},
+    "credentials": {
+      "type": "object",
+      "description": "One entry per charter role that needs to sign in (not guest). Leave fields empty when the app shows its own demo sign-in details.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["username", "password", "notes"],
+        "additionalProperties": false,
+        "properties": {
+          "username": {"type": "string"},
+          "password": {"type": "string"},
+          "notes": {"type": "string", "description": "Anything else needed to sign in, e.g. a test mobile number or how the OTP arrives"}
+        }
+      }
+    },
+    "deny": {"type": "array", "items": {"type": "string"}, "description": "Extra control names the Explorer must never click"},
+    "allow": {"type": "array", "items": {"type": "string"}, "description": "Control names to exempt from the built-in deny list"}
+  }
+}

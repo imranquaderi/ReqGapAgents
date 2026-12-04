@@ -1,0 +1,57 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - link "Personal loan Customer portal" [ref=f1e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=f1e4]: Customer portal
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]: +91 9876543210
+      - button "Sign out" [ref=f1e7] [cursor=pointer]
+  - main [ref=f1e8]:
+    - generic [ref=f1e10]:
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: 1 · Personal & KYC
+        - generic [ref=f1e13]: 2 · Loan details
+        - generic [ref=f1e14]: 3 · Documents
+        - generic [ref=f1e15]: 4 · Review & submit
+      - generic [ref=f1e16]:
+        - heading "Tell us about yourself" [level=1] [ref=f1e17]
+        - paragraph [ref=f1e18]: Enter your details exactly as they appear on your PAN card.
+        - generic [ref=f1e19]:
+          - generic [ref=f1e20]:
+            - generic [ref=f1e21]: Full name (as per PAN)
+            - textbox "Full name (as per PAN)" [ref=f1e22]: Priya Sharma
+          - generic [ref=f1e24]:
+            - generic [ref=f1e25]: Date of birth
+            - textbox "Date of birth" [ref=f1e26]: 1994-03-12
+        - generic [ref=f1e28]:
+          - generic [ref=f1e29]:
+            - generic [ref=f1e30]: PAN
+            - textbox "PAN" [ref=f1e31]: ABCDE1234F
+          - generic [ref=f1e33]:
+            - generic [ref=f1e34]: Mobile (verified)
+            - textbox [disabled] [ref=f1e35]: +91 9876543210
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: Current address
+          - textbox "Current address" [ref=f1e38]: 14, Marine Lines, Mumbai 400002
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]:
+            - generic [ref=f1e42]: Employment type
+            - combobox "Employment type" [ref=f1e43]:
+              - option "Salaried" [selected]
+              - option "Self-employed"
+          - generic [ref=f1e44]:
+            - generic [ref=f1e45]: Employer
+            - textbox "Employer" [ref=f1e46]: Meridian Software Pvt Ltd
+        - generic [ref=f1e47]:
+          - generic [ref=f1e48]:
+            - generic [ref=f1e49]: Years with employer
+            - spinbutton "Years with employer" [ref=f1e50]: "4"
+          - generic [ref=f1e51]:
+            - generic [ref=f1e52]: Net monthly income (₹)
+            - spinbutton "Net monthly income (₹)" [ref=f1e53]: "80000"
+        - generic [ref=f1e55]:
+          - generic [ref=f1e56]: Existing monthly EMIs (₹)
+          - spinbutton "Existing monthly EMIs (₹)" [ref=f1e57]: "5000"
+        - button "Continue" [ref=f1e59] [cursor=pointer]
+  - status
