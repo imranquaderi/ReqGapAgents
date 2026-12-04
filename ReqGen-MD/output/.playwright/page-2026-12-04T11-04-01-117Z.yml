@@ -1,0 +1,24 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Personal loan Customer portal" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=e4]: Customer portal
+  - main [ref=e5]:
+    - generic [ref=e8]:
+      - heading "Sign in to apply" [level=1] [ref=e9]
+      - paragraph [ref=e10]: We'll send a one-time password to your mobile. No password to remember.
+      - generic [ref=e11]:
+        - generic [ref=e12]: Mobile number
+        - textbox "Mobile number" [ref=e13]:
+          - /placeholder: 10-digit mobile
+          - text: "98765"
+        - generic [ref=e14]: Enter a valid 10-digit mobile number
+      - button "Send OTP" [active] [ref=e15] [cursor=pointer]
+      - generic [ref=e16]:
+        - text: "Demo: any 10-digit number starting 6–9 works. New numbers start a fresh application; a number with an existing application opens its tracker. Seeded examples:"
+        - code [ref=e17]: "9820011111"
+        - text: (under review),
+        - code [ref=e18]: "9820044444"
+        - text: (document requested).
+  - status

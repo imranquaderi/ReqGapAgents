@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exploration session",
+  "description": "explore/run-NNN-<charter>-<role>/session.json. Written at start, updated at stop.",
+  "type": "object",
+  "required": ["run", "project", "charter_id", "role", "start_url", "step_budget", "started_at", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "run": {"type": "integer"},
+    "project": {"type": "string"},
+    "charter_id": {"type": "string"},
+    "role": {"type": "string"},
+    "start_url": {"type": "string"},
+    "step_budget": {"type": "integer"},
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": ["string", "null"], "format": "date-time"},
+    "status": {"enum": ["running", "completed", "failed"]},
+    "stop_reason": {"enum": ["budget", "no_new_states", "charter_done", "error", "manual", null]},
+    "steps": {"type": "integer"},
+    "states": {"type": "integer"},
+    "blocked": {"type": "integer"},
+    "errors": {"type": "integer"},
+    "notes": {"type": "integer"},
+    "skipped_spec_ids": {"type": "array", "items": {"type": "string"}, "description": "Linked spec IDs the session could not reach, with reason in notes"}
+  }
+}

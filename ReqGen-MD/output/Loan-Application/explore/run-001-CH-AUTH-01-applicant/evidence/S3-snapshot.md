@@ -1,0 +1,57 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Personal loan Customer portal" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=e4]: Customer portal
+    - generic [ref=e31]:
+      - generic [ref=e32]: +91 9876543210
+      - button "Sign out" [ref=e33] [cursor=pointer]
+  - main [ref=e5]:
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 1 · Personal & KYC
+        - generic [ref=e38]: 2 · Loan details
+        - generic [ref=e39]: 3 · Documents
+        - generic [ref=e40]: 4 · Review & submit
+      - generic [ref=e41]:
+        - heading "Tell us about yourself" [level=1] [ref=e42]
+        - paragraph [ref=e43]: Enter your details exactly as they appear on your PAN card.
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]: Full name (as per PAN)
+            - textbox "Full name (as per PAN)" [ref=e47]: Priya Sharma
+          - generic [ref=e49]:
+            - generic [ref=e50]: Date of birth
+            - textbox "Date of birth" [ref=e51]: 1994-03-12
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e55]: PAN
+            - textbox "PAN" [ref=e56]: ABCDE1234F
+          - generic [ref=e58]:
+            - generic [ref=e59]: Mobile (verified)
+            - textbox [disabled] [ref=e60]: +91 9876543210
+        - generic [ref=e61]:
+          - generic [ref=e62]: Current address
+          - textbox "Current address" [ref=e63]: 14, Marine Lines, Mumbai 400002
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: Employment type
+            - combobox "Employment type" [ref=e68]:
+              - option "Salaried" [selected]
+              - option "Self-employed"
+          - generic [ref=e69]:
+            - generic [ref=e70]: Employer
+            - textbox "Employer" [ref=e71]: Meridian Software Pvt Ltd
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: Years with employer
+            - spinbutton "Years with employer" [ref=e75]: "4"
+          - generic [ref=e76]:
+            - generic [ref=e77]: Net monthly income (₹)
+            - spinbutton "Net monthly income (₹)" [ref=e78]: "80000"
+        - generic [ref=e80]:
+          - generic [ref=e81]: Existing monthly EMIs (₹)
+          - spinbutton "Existing monthly EMIs (₹)" [ref=e82]: "5000"
+        - button "Continue" [ref=e84] [cursor=pointer]
+  - status: OTP sent to +91 9876543210

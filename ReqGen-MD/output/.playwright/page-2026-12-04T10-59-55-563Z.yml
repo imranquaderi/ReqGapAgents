@@ -1,0 +1,26 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - link "Personal loan Credit officer console" [ref=f2e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan
+      - generic [ref=f2e4]: Credit officer console
+  - main [ref=f2e5]:
+    - generic [ref=f2e7]:
+      - heading "Officer sign-in" [level=1] [ref=f2e8]
+      - paragraph [ref=f2e9]: Internal system. Access is role-based; your role sets your approval limit.
+      - generic [ref=f2e10]:
+        - generic [ref=f2e11]: User ID
+        - textbox "User ID" [ref=f2e12]: m.iyer
+      - generic [ref=f2e13]:
+        - generic [ref=f2e14]: Password
+        - textbox "Password" [ref=f2e15]: demo
+      - button "Sign in" [ref=f2e17] [cursor=pointer]
+      - generic [ref=f2e18]:
+        - text: Demo users (password
+        - code [ref=f2e19]: demo
+        - text: "):"
+        - code [ref=f2e20]: m.iyer
+        - text: — Credit Officer, limit ₹5,00,000
+        - code [ref=f2e21]: r.kulkarni
+        - text: — Senior Credit Officer, limit ₹15,00,000
+  - status

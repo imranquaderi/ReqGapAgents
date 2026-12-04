@@ -1,0 +1,28 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Personal loan · Application & approval Clickable prototype for requirements review" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+      - text: Personal loan · Application & approval
+      - generic [ref=e4]: Clickable prototype for requirements review
+  - main [ref=e5]:
+    - generic [ref=e6]:
+      - heading "Two applications, one set of rules" [level=1] [ref=e7]
+      - paragraph [ref=e8]:
+        - text: Applicants apply and track their loan in the customer portal. Credit officers review and decide in the console. Both run the credit rules defined in
+        - code [ref=e9]: business-rules.md
+        - text: ", and anything submitted in one appears in the other."
+      - generic [ref=e10]:
+        - link [ref=e11] [cursor=pointer]:
+          - /url: applicant.html
+          - heading "Apply for a loan" [level=2] [ref=e12]
+          - paragraph [ref=e13]: Customer portal. Sign in with your mobile number and OTP, complete a four-step application, and track its progress.
+          - text: Open applicant portal
+        - link [ref=e14] [cursor=pointer]:
+          - /url: officer.html
+          - heading "Credit officer sign-in" [level=2] [ref=e15]
+          - paragraph [ref=e16]: Internal console. Work the review queue, see rule results and documents, and approve, reject, counter-offer or request documents.
+          - text: Open officer console
+      - paragraph [ref=e17]:
+        - text: Demo data is kept in this browser only and is never sent anywhere. Sign-in details and the outcome cheat-sheet are in the README.
+        - button "Reset demo data" [ref=e18] [cursor=pointer]
+  - status

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "cmd",
+      "args": [
+        "/c", "npx", "-y", "@playwright/mcp@0.0.86",
+        "--isolated",
+        "--viewport-size", "1280x900",
+        "--output-dir", "output/.playwright",
+        "--console-level", "error",
+        "--image-responses", "omit"
+      ]
+    }
+  }
+}

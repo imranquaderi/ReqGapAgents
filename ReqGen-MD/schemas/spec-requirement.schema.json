@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Spec requirement",
+  "description": "One atomic, testable requirement from a client document. spec/requirements.json is {\"requirements\": [ ... ]}.",
+  "type": "object",
+  "required": ["id", "source_doc", "source_ref", "feature_area", "actor", "precondition", "action", "expected_outcome",
+               "req_type", "nfr_category", "priority", "ambiguous", "ambiguity_reason", "original_text"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^SPEC-[A-Z]{2,6}-\\d{3}$", "description": "SPEC-<FEATURE_CODE>-<NNN>"},
+    "source_doc": {"type": "string", "description": "File name of the client document"},
+    "source_ref": {"type": "string", "description": "Nearest section heading, or page number for PDFs"},
+    "feature_area": {"type": "string", "description": "Short feature name reused consistently, e.g. 'Authentication'"},
+    "actor": {"type": "string"},
+    "precondition": {"type": "string", "description": "Empty string if none"},
+    "action": {"type": "string"},
+    "expected_outcome": {"type": "string"},
+    "req_type": {"enum": ["FR", "NFR"]},
+    "nfr_category": {"enum": ["performance", "security", "accessibility", "usability", "reliability", "compatibility", "other", null],
+                     "description": "Set only when req_type is NFR"},
+    "priority": {"type": ["string", "null"], "description": "Exactly as the document states it; null if not stated"},
+    "ambiguous": {"type": "boolean"},
+    "ambiguity_reason": {"type": "string", "description": "Empty string when not ambiguous"},
+    "original_text": {"type": "string", "description": "Exact source sentence(s), verbatim"}
+  }
+}

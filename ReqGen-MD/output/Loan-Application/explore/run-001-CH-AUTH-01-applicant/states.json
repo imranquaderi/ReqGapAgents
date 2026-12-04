@@ -1,0 +1,161 @@
+{
+ "states": [
+  {
+   "id": "S1",
+   "key": "/Loan-Application-Approval-System-BA-case-study/applicant.html|Sign in to apply|button \"Send OTP\", link \"Personal loan Customer portal\", textbox \"Mobile number\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+   "title": "Apply for a personal loan",
+   "headings": [
+    "Sign in to apply"
+   ],
+   "controls": [
+    "button \"Send OTP\"",
+    "link \"Personal loan Customer portal\"",
+    "textbox \"Mobile number\""
+   ],
+   "first_step": 0,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S1-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-000.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S2",
+   "key": "/Loan-Application-Approval-System-BA-case-study/applicant.html|Enter the OTP|button \"Change number\", button \"Resend OTP\", button \"Verify and continue\", link \"Personal loan Customer portal\", textbox \"••••••\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+   "title": "Apply for a personal loan",
+   "headings": [
+    "Enter the OTP"
+   ],
+   "controls": [
+    "button \"Change number\"",
+    "button \"Resend OTP\"",
+    "button \"Verify and continue\"",
+    "link \"Personal loan Customer portal\"",
+    "textbox \"••••••\""
+   ],
+   "first_step": 8,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S2-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-008.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S3",
+   "key": "/Loan-Application-Approval-System-BA-case-study/applicant.html|Tell us about yourself|button \"Continue\", button \"Sign out\", combobox \"Employment type\", link \"Personal loan Customer portal\", spinbutton \"Existing monthly EMIs (₹)\", spinbutton \"Net monthly income (₹)\", spinbutton \"Years with employer\", textbox \"\", textbox \"Current address\", textbox \"Date of birth\", textbox \"Employer\", textbox \"Full name (as per PAN)\", textbox \"PAN\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+   "title": "Apply for a personal loan",
+   "headings": [
+    "Tell us about yourself"
+   ],
+   "controls": [
+    "button \"Continue\"",
+    "button \"Sign out\"",
+    "combobox \"Employment type\"",
+    "link \"Personal loan Customer portal\"",
+    "spinbutton \"Existing monthly EMIs (₹)\"",
+    "spinbutton \"Net monthly income (₹)\"",
+    "spinbutton \"Years with employer\"",
+    "textbox \"\"",
+    "textbox \"Current address\"",
+    "textbox \"Date of birth\"",
+    "textbox \"Employer\"",
+    "textbox \"Full name (as per PAN)\"",
+    "textbox \"PAN\""
+   ],
+   "first_step": 20,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S3-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-020.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S4",
+   "key": "/Loan-Application-Approval-System-BA-case-study/applicant.html|Your application status|button \"Sign out\", link \"Personal loan Customer portal\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+   "title": "Apply for a personal loan",
+   "headings": [
+    "Your application status",
+    "In progress"
+   ],
+   "controls": [
+    "button \"Sign out\"",
+    "link \"Personal loan Customer portal\""
+   ],
+   "first_step": 28,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S4-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-028.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S5",
+   "key": "/Loan-Application-Approval-System-BA-case-study/officer.html|Officer sign-in|button \"Sign in\", link \"Personal loan Credit officer console\", textbox \"Password\", textbox \"User ID\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+   "title": "Credit officer console",
+   "headings": [
+    "Officer sign-in"
+   ],
+   "controls": [
+    "button \"Sign in\"",
+    "link \"Personal loan Credit officer console\"",
+    "textbox \"Password\"",
+    "textbox \"User ID\""
+   ],
+   "first_step": 29,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S5-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-029.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S6",
+   "key": "/Loan-Application-Approval-System-BA-case-study/applicant.html|Your application status|button \"Sign out\", button \"Upload again\", link \"Personal loan Customer portal\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+   "title": "Apply for a personal loan",
+   "headings": [
+    "Your application status",
+    "One document needs to be uploaded again"
+   ],
+   "controls": [
+    "button \"Sign out\"",
+    "button \"Upload again\"",
+    "link \"Personal loan Customer portal\""
+   ],
+   "first_step": 37,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S6-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-037.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S7",
+   "key": "/Loan-Application-Approval-System-BA-case-study/index.html|Two applications, one set of rules|button \"Reset demo data\", link \"Apply for a loan Customer portal. Sign in with your mobile number and OTP, complete a four-step application, and track its progress. Open applicant portal\", link \"Credit officer sign-in Internal console. Work the review queue, see rule results and documents, and approve, reject, counter-offer or request documents. Open officer console\", link \"Personal loan · Application & approval Clickable prototype for requirements review\"",
+   "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/index.html",
+   "title": "Loan Application & Approval — prototype",
+   "headings": [
+    "Two applications, one set of rules",
+    "Apply for a loan",
+    "Credit officer sign-in"
+   ],
+   "controls": [
+    "button \"Reset demo data\"",
+    "link \"Apply for a loan Customer portal. Sign in with your mobile number and OTP, complete a four-step application, and track its progress. Open applicant portal\"",
+    "link \"Credit officer sign-in Internal console. Work the review queue, see rule results and documents, and approve, reject, counter-offer or request documents. Open officer console\"",
+    "link \"Personal loan · Application & approval Clickable prototype for requirements review\""
+   ],
+   "first_step": 38,
+   "snapshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/S7-snapshot.md",
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-038.png",
+   "nfr_scanned": true
+  },
+  {
+   "id": "S8",
+   "key": "about:blank||",
+   "url": "about:blank",
+   "title": "",
+   "headings": [
+    ""
+   ],
+   "controls": [],
+   "first_step": 23,
+   "snapshot": null,
+   "screenshot": "Loan-Application/explore/run-001-CH-AUTH-01-applicant/evidence/step-023.png",
+   "nfr_scanned": false
+  }
+ ]
+}

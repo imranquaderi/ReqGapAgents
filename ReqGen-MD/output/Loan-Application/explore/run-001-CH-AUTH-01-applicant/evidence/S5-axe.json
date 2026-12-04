@@ -1,0 +1,17 @@
+{
+  "violations": [],
+  "passes": 32,
+  "incomplete": [],
+  "inputs": [
+    {
+      "id": "uid",
+      "type": "text",
+      "autocomplete": "username"
+    },
+    {
+      "id": "pwd",
+      "type": "password",
+      "autocomplete": "current-password"
+    }
+  ]
+}

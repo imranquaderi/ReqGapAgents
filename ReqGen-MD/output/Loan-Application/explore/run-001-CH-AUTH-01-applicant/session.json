@@ -1,0 +1,18 @@
+{
+ "run": 1,
+ "project": "Loan-Application",
+ "charter_id": "CH-AUTH-01",
+ "role": "applicant",
+ "start_url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+ "step_budget": 40,
+ "started_at": "2026-12-04T11:01:56Z",
+ "finished_at": "2026-12-04T11:12:07Z",
+ "status": "completed",
+ "stop_reason": "budget",
+ "steps": 40,
+ "states": 8,
+ "blocked": 1,
+ "errors": 0,
+ "notes": 18,
+ "skipped_spec_ids": []
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NFR finding",
+  "description": "One line in nfr/findings.jsonl per check outcome, passed or failed.",
+  "type": "object",
+  "required": ["source", "url", "state", "check", "rule_id", "category", "severity", "passed", "summary", "details", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "source": {"type": "string", "description": "'explore run-003' for live-page checks, 'nfr-scan <ISO date>' for per-URL checks"},
+    "url": {"type": "string"},
+    "state": {"type": ["string", "null"], "description": "State ID for live-page checks; null for per-URL checks"},
+    "check": {"enum": ["axe", "responsive", "cookies", "client_storage", "headers", "https", "lighthouse"]},
+    "rule_id": {"type": "string", "description": "Rule name from playbooks/nfr-rules.md or the axe rule ID"},
+    "category": {"enum": ["performance", "security", "accessibility", "usability", "reliability", "compatibility", "other"]},
+    "severity": {"enum": ["critical", "serious", "moderate", "minor", "info"]},
+    "passed": {"type": "boolean"},
+    "summary": {"type": "string", "description": "One line a reviewer can read"},
+    "details": {"type": "object", "description": "Measured values, failing selectors, header values. Never personal data values."},
+    "evidence": {"type": ["string", "null"], "description": "File path relative to output/"}
+  }
+}

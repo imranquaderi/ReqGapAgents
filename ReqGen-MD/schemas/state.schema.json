@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Page state",
+  "description": "states.json is {\"states\": [ ... ]}. A state is a distinct screen; see 'State key' in .claude/agents/explorer.md.",
+  "type": "object",
+  "required": ["id", "key", "url", "title", "headings", "controls", "first_step", "snapshot", "screenshot", "nfr_scanned"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^S\\d+$"},
+    "key": {"type": "string", "description": "url path template | main heading | sorted control list"},
+    "url": {"type": "string"},
+    "title": {"type": "string"},
+    "headings": {"type": "array", "items": {"type": "string"}},
+    "controls": {"type": "array", "items": {"type": "string"}, "description": "'role \"name\"' of each interactive element, sorted"},
+    "first_step": {"type": "integer", "minimum": 0},
+    "snapshot": {"type": ["string", "null"], "description": "Accessibility snapshot file, relative to output/"},
+    "screenshot": {"type": ["string", "null"]},
+    "nfr_scanned": {"type": "boolean"}
+  }
+}
