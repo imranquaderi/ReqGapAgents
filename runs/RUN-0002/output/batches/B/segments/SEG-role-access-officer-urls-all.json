@@ -1,0 +1,5 @@
+{"segment":"SEG-role-access-officer-urls-all","matrix":[
+{"url":"/officer.html","Anonymous":"login form EV-0053","Applicant":"login form EV-0076","CreditOfficer":"queue EV-0097","SeniorCreditOfficer":"queue EV-0036"},
+{"url":"/applicant.html","Anonymous":"sign-in EV-0070","Applicant":"step 1 form EV-0079","CreditOfficer":"sign-in EV-0094"},
+{"url":"/console.html","Anonymous":"404 EV-0059"}],
+"sessions":"officer session in sessionStorage; applicant and officer sessions independent"}

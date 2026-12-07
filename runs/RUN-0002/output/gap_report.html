@@ -1,0 +1,1116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requirements gap report – RUN-0002</title>
+<style>
+:root{--ink:#1d2430;--mut:#5b6575;--line:#dfe3ea;--bg:#f6f7f9;--card:#fff;--miss:#b4441f;--part:#9a6700;--conf:#a3123a;--ok:#1a7f37;--bug:#7a1fa2;--rev:#0b5cad}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1100px;margin:0 auto;padding:24px 20px 60px}h1{margin:0 0 4px;font-size:26px}h2{margin:36px 0 10px;font-size:20px}
+.sub{color:var(--mut);margin:0 0 18px}.draft{background:#fff4d6;border:1px solid #e9c46a;padding:8px 12px;border-radius:6px}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.glance div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.glance b{display:block;font-size:24px}.glance span{color:var(--mut);font-size:13px}
+.key{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 16px}.key dt{font-weight:600;margin-top:8px}.key dd{margin:0 0 6px;color:var(--mut)}
+.filters{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:2;border-bottom:1px solid var(--line)}
+.filters select,.filters input{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}.filters input{flex:1;min-width:180px}
+.gap{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}.gap h3{margin:8px 0;font-size:17px}
+.gap header{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.cat{margin-left:auto;color:var(--mut);font-size:13px}
+.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.missing{color:var(--miss)}.partial{color:var(--part)}.conflicting{color:var(--conf)}.covered{color:var(--ok)}.bug{color:var(--bug)}.rev{color:var(--rev)}.prio{color:var(--mut)}.p-Critical,.p-High{color:var(--conf)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+h4{margin:6px 0 2px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+blockquote{margin:4px 0;padding:6px 10px;border-left:3px solid var(--line);background:#fafbfc;font-style:italic}.none{color:var(--mut);font-style:italic}
+.ask{background:#eef5ff;border-radius:6px;padding:8px 10px}.note{background:#f6eefa;border-radius:6px;padding:8px 10px}.conf{background:#fdecef;border-radius:6px;padding:8px 10px}
+details summary{cursor:pointer;color:var(--rev)}.ids{color:var(--mut);font-size:13px}
+details.rev{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin:8px 0}.explain{color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;border-top:1px solid var(--line);padding:6px}th{color:var(--mut);font-weight:600}
+ul.limits li{margin:4px 0}.hidden{display:none}
+</style></head><body><main>
+<h1>Requirements gap report</h1>
+<p class="sub">Run RUN-0002 · generated 2026-12-07 07:57 UTC</p>
+<p class="draft"><b>Draft – pending QA review.</b> This report compares what the app was seen doing with what the client documents say. Each item is backed by recorded evidence (screenshots and network logs), but none has been confirmed by the client yet.</p>
+
+<h2>At a glance</h2>
+<div class="glance">
+<div><b>52</b><span>gaps between the app and the spec</span></div>
+<div><b>16</b><span>not in the spec at all</span></div>
+<div><b>36</b><span>only partly in the spec</span></div>
+<div><b>0</b><span>spec and app disagree</span></div>
+<div><b>4</b><span>look like possible bugs</span></div>
+<div><b>2</b><span>need a person to decide</span></div>
+<div><b>23.4%</b><span>of spec items (36 of 154) seen in the app</span></div>
+<div><b>118</b><span>spec items not seen in the app</span></div>
+</div>
+
+<h2>How to read this report</h2>
+<dl class="key"><dt><span class="badge missing">Not in the spec</span></dt><dd>The app does this, but the client documents never mention it. Someone needs to decide whether it is wanted and write it down.</dd><dt><span class="badge partial">Only partly in the spec</span></dt><dd>The documents mention this area, but leave out details the app actually has (a limit, a message, a role or a state).</dd><dt><span class="badge conflicting">Spec and app disagree</span></dt><dd>The documents say one thing and the app does another. One of them is wrong.</dd>
+<dt><span class="badge bug">Possible bug</span></dt><dd>The independent check thinks the app may be wrong here, not just the documents. QA should decide whether to raise a bug.</dd>
+<dt><span class="badge rev">Needs a person to decide</span></dt><dd>The automatic comparison could not settle this (e.g. unclear or contradicting spec text).</dd>
+<dt>Priority</dt><dd>How much it matters if this gap is left open: security, access and money come first.</dd></dl>
+
+<h2>Gaps found (52)</h2>
+<p class="explain">Possible bugs are listed first, then by priority. Open “Why this label, and the proof” on any item to see the reasoning and the screenshots.</p>
+<div class="filters">
+<select id="fl"><option value="">All types</option><option value="missing">Not in the spec (16)</option><option value="partial">Only partly in the spec (36)</option></select>
+<select id="fp"><option value="">All priorities</option><option>High</option><option>Medium</option></select>
+<select id="fx"><option value="">Everything</option><option value="defect">Possible bugs only (4)</option><option value="review">Needs a person (2)</option></select>
+<input id="fq" type="search" placeholder="Search, e.g. OTP, FOIR, loan amount…"><span id="fc"></span></div>
+<div id="gaps"><article class="gap" data-label="partial" data-priority="High" data-defect="1" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  <span class="badge bug">Possible bug</span>
+  <span class="cat">Who can access what</span></header>
+  <h3>OTP lockout after Resend OTP</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>While the OTP lockout was active, clicking &quot;Resend OTP&quot; showed &quot;OTP sent to +91 9876543210&quot;, and entering the correct OTP &quot;482913&quot; then opened the &quot;Tell us about yourself&quot; step. This reproduced in 3 of 3 replays in fresh sessions.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall authenticate customers using an OTP-based verification mechanism. ... The system shall prevent unauthorized access to customer information.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; when it applies (state); the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Must the OTP lockout continue to apply after the Applicant clicks &quot;Resend OTP&quot;?</p>
+  
+  
+  <p class="note"><b>Note for QA:</b> An independent re-check thinks this may be a bug: Lockout bypass reproduced 3/3: after three failed OTPs, Resend OTP then the correct OTP reaches step 1 (unauthorized access works). It is written as a question for now; QA decides whether to raise it as a bug instead.</p>
+  <details><summary>Why this label, and the proof</summary>
+  <p class="ids"><b>Technical note:</b> The Verifier&#39;s own assessment is likely_defect (unauthorized access works, reproduced 3/3); the Synthesizer flagged uncertain, so per the disagreement rule the finding is uncertain and is drafted as a clarification. QA may decide to raise it as a defect instead.</p>
+  <p><b>Reason:</b> Spec requires OTP authentication and preventing unauthorized access but states no lockout rule, so the Resend-OTP bypass cannot be judged against a stated rule.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-002</b>: “The system shall authenticate customers using an OTP-based verification mechanism.”</li><li><b>BR-003</b>: “The system shall prevent unauthorized access to customer information.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0215.png" target="_blank" title="Open the screenshot taken at this step">EV-0215</a>, <a href="../evidence/screens/EV-0221.png" target="_blank" title="Open the screenshot taken at this step">EV-0221</a>, <a href="../evidence/screens/EV-0223.png" target="_blank" title="Open the screenshot taken at this step">EV-0223</a></p>
+  <p class="ids">Finding DR-0007 · draft WR-0007 (OQ-NEW-07) · risk score 0.34 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="High" data-defect="1" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-High">High priority</span>
+  <span class="badge bug">Possible bug</span>
+  <span class="cat">Data handling</span></header>
+  <h3>Decision notes containing HTML markup</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Notes entered as &quot;QA_AUTO &lt;b&gt;QA&lt;/b&gt; O&#39;Brien Zoë 😀&quot; on a Senior Credit Officer Approve decision were shown in the activity without the literal &quot;&lt;b&gt;&quot; tags.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses how free-text decision notes containing HTML are stored or displayed.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> How must decision notes that contain HTML markup be stored and displayed?</p>
+  
+  
+  <p class="note"><b>Note for QA:</b> An independent re-check thinks this may be a bug: The activity HTML contains a real &lt;b&gt;QA&lt;/b&gt; element, so markup typed into notes is interpreted rather than escaped (stored HTML injection risk). It is written as a question for now; QA decides whether to raise it as a bug instead.</p>
+  <details><summary>Why this label, and the proof</summary>
+  <p class="ids"><b>Technical note:</b> The Verifier&#39;s own assessment is likely_defect: the activity DOM contains a real &lt;b&gt;QA&lt;/b&gt; element, so the markup is interpreted rather than shown as text. The Synthesizer flagged uncertain, so per the disagreement rule the finding is uncertain and is drafted as a clarification. QA may decide to raise it as a defect instead.</p>
+  <p><b>Reason:</b> No spec item addresses how free-text decision notes containing HTML are stored or displayed.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0481.png" target="_blank" title="Open the screenshot taken at this step">EV-0481</a></p>
+  <p class="ids">Finding DR-0058 · draft WR-0049 (OQ-NEW-49) · risk score 0.27 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="High" data-defect="1" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-High">High priority</span>
+  <span class="badge bug">Possible bug</span>
+  <span class="cat">Data handling</span></header>
+  <h3>Counter-offer amount precision and rounding</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Senior Credit Officer counter-offer amount of 480000.5 was accepted and the activity showed ₹4,80,001.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement states precision or rounding rules for counter-offer amounts.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Which precision must counter-offer amounts have, and how must a fractional amount be handled?</p>
+  
+  
+  <p class="note"><b>Note for QA:</b> An independent re-check thinks this may be a bug: A fractional amount 480000.5 on a field with step 5000 is accepted and silently rounded to ₹4,80,001: nonsensical value accepted, UI constraint and behavior disagree. It is written as a question for now; QA decides whether to raise it as a bug instead.</p>
+  <details><summary>Why this label, and the proof</summary>
+  <p class="ids"><b>Technical note:</b> The Verifier&#39;s own assessment is likely_defect (nonsensical value accepted and rounded); the Synthesizer flagged uncertain, so per the disagreement rule the finding is uncertain and is drafted as a clarification. QA may decide to raise it as a defect instead.</p>
+  <p><b>Reason:</b> No spec item states precision or rounding rules for counter-offer amounts.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0452.png" target="_blank" title="Open the screenshot taken at this step">EV-0452</a></p>
+  <p class="ids">Finding DR-0056 · draft WR-0047 (OQ-NEW-47) · risk score 0.22 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="1" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  <span class="badge bug">Possible bug</span>
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Document request shown in activity and document</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>After a Request documents decision, the activity showed the value &quot;IdentityProof&quot; and the document was marked Re-upload · Unreadable, although no reason was chosen.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses how a document request is shown in the activity log or marked on the document.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> How must a document request be shown in the activity log and on the requested document?</p>
+  
+  
+  <p class="note"><b>Note for QA:</b> An independent re-check thinks this may be a bug: Raw internal key &quot;IdentityProof&quot; shown and the document marked Unreadable although no reason was chosen: inconsistent data. It is written as a question for now; QA decides whether to raise it as a bug instead.</p>
+  <details><summary>Why this label, and the proof</summary>
+  <p class="ids"><b>Technical note:</b> The Verifier&#39;s own assessment is likely_defect (internal key shown, document marked Unreadable with no reason chosen); the Synthesizer flagged uncertain, so per the disagreement rule the finding is uncertain and is drafted as a clarification. QA may decide to raise it as a defect instead.</p>
+  <p><b>Reason:</b> No spec item addresses how a document request is shown in the activity log or marked on the document.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0560.png" target="_blank" title="Open the screenshot taken at this step">EV-0560</a></p>
+  <p class="ids">Finding DR-0060 · draft WR-0051 (OQ-NEW-51) · risk score 0.11 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Who can access what</span></header>
+  <h3>Roles allowed to open the review queue</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Opening /officer.html directly without signing in, or as a signed-in Applicant, showed the Credit Officer sign-in form, not the review queue; a signed-in Credit Officer saw the review queue.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall prevent unauthorized access to customer information.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> which user roles it applies to; the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which roles may open the Credit Officer review queue?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec generically requires preventing unauthorized access but does not name which roles may open the officer review queue.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-003</b>: “The system shall prevent unauthorized access to customer information.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0053.png" target="_blank" title="Open the screenshot taken at this step">EV-0053</a>, <a href="../evidence/screens/EV-0076.png" target="_blank" title="Open the screenshot taken at this step">EV-0076</a>, <a href="../evidence/screens/EV-0097.png" target="_blank" title="Open the screenshot taken at this step">EV-0097</a></p>
+  <p class="ids">Finding DR-0034 · draft WR-0025 (OQ-NEW-25) · risk score 0.67 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Business rules</span></header>
+  <h3>Eligibility pre-check FOIR bands and labels</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>With the default profile and 36 months tenure, the step 2 FOIR indicator showed &quot;Likely eligible&quot; at ₹7,90,000 (40%) and &quot;Borderline&quot; at ₹8,00,000 (40%) and at ₹12,50,000 (59%).</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall provide an eligibility pre-check before final submission. ... The system shall calculate the applicant&#39;s Fixed Obligation to Income Ratio (FOIR).</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which FOIR bands and labels must the eligibility pre-check show, and is the band applied to the rounded or the unrounded FOIR?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires an eligibility pre-check and FOIR calculation but defines no pre-check bands or labels (&quot;Likely eligible&quot;, &quot;Borderline&quot;).</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-011</b>: “The system shall provide an eligibility pre-check before final submission.”</li><li><b>BR-020</b>: “The system shall calculate the applicant&#39;s Fixed Obligation to Income Ratio (FOIR).”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0074.png" target="_blank" title="Open the screenshot taken at this step">EV-0074</a>, <a href="../evidence/screens/EV-0043.png" target="_blank" title="Open the screenshot taken at this step">EV-0043</a>, <a href="../evidence/screens/EV-0077.png" target="_blank" title="Open the screenshot taken at this step">EV-0077</a></p>
+  <p class="ids">Finding DR-0017 · draft WR-0014 (OQ-NEW-14) · risk score 0.6 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="1">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  <span class="badge rev">Needs a person to decide</span>
+  <span class="cat">Business rules</span></header>
+  <h3>Pre-check FOIR 60% warning threshold</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>With the default profile and 36 months tenure, the step 2 FOIR indicator showed &quot;Unlikely to be approved at this amount&quot; and &quot;EMIs would exceed 60% of your income. You can still submit.&quot; at ₹12,70,000 (displayed 60%), ₹13,00,000 (61%) and ₹15,00,000 (70%).</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall provide an eligibility pre-check before final submission. ... Post-loan FOIR must not exceed 60%.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear; a measurement that can be compared.</p>
+  <p class="ask"><b>Question for the client:</b> At which FOIR value must the pre-check show &quot;EMIs would exceed 60% of your income. You can still submit.&quot;?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec caps post-loan FOIR at 60% (marked illustrative, AMB-60e9e328) while the pre-check shows &quot;exceed 60%&quot; at a displayed 60%; the rule engine could not compare an unconfirmed boundary, so a person should check it.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-011</b>: “The system shall provide an eligibility pre-check before final submission.”</li><li><b>BR-H07</b>: “Post-loan FOIR must not exceed 60%.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0080.png" target="_blank" title="Open the screenshot taken at this step">EV-0080</a>, <a href="../evidence/screens/EV-0084.png" target="_blank" title="Open the screenshot taken at this step">EV-0084</a>, <a href="../evidence/screens/EV-0051.png" target="_blank" title="Open the screenshot taken at this step">EV-0051</a></p>
+  <p class="ids">Finding DR-0018 · draft WR-0015 (OQ-NEW-15) · risk score 0.6 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Business rules</span></header>
+  <h3>Decline message for FOIR auto-rejection</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A submitted application of ₹15,00,000 (step 2 FOIR 70%) with the default profile was declined automatically with &quot;We couldn&#39;t approve this application&quot; and &quot;Reason: Existing obligations too high for this loan. You can request a copy of the decision details from support.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>Post-loan FOIR must not exceed 60%. ... The system shall automatically reject applications that fail mandatory eligibility rules. ... AC-07. Applications failing mandatory eligibility rules are automatically rejected.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which message must the Applicant see when an application is automatically rejected because the post-loan FOIR exceeds the limit?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Same condition and outcome (FOIR 70% above the 60% cap is auto-rejected) but the 60% threshold is flagged illustrative (AMB-60e9e328) and the decline message is not in the spec.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-H07</b>: “Post-loan FOIR must not exceed 60%.”</li><li><b>BR-025</b>: “The system shall automatically reject applications that fail mandatory eligibility rules.”</li><li><b>AC-07</b>: “AC-07. Applications failing mandatory eligibility rules are automatically rejected.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0114.png" target="_blank" title="Open the screenshot taken at this step">EV-0114</a>, <a href="../evidence/screens/EV-0307.png" target="_blank" title="Open the screenshot taken at this step">EV-0307</a></p>
+  <p class="ids">Finding DR-0025 · draft WR-0022 (OQ-NEW-22) · risk score 0.47 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Who can access what</span></header>
+  <h3>Credit Officer approval limit and disabled actions</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer opening LN-2026-000124 saw &quot;Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.&quot; (₹6,50,000 for LN-2026-000126); Approve and Counter-offer were disabled and &quot;Escalate to senior officer&quot; was offered.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to approve eligible applications within their approval authority. ... Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What is the Credit Officer approval limit, and must Approve and Counter-offer be disabled for applications above it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Same condition and outcome (above approval authority: no approve, escalate) but the spec gives no limit value (AMB-9181239f), no message, and does not mention disabling counter-offer.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-030</b>: “Credit officers shall be able to approve eligible applications within their approval authority.”</li><li><b>BR-030.I1</b>: “Credit officers shall be able to approve eligible applications within their approval authority.”</li><li><b>BR-034</b>: “Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0208.png" target="_blank" title="Open the screenshot taken at this step">EV-0208</a>, <a href="../evidence/screens/EV-0301.png" target="_blank" title="Open the screenshot taken at this step">EV-0301</a></p>
+  <p class="ids">Finding DR-0041 · draft WR-0032 (OQ-NEW-32) · risk score 0.32 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Who can access what</span></header>
+  <h3>Separate Credit Officer and Applicant sessions</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Opening /applicant.html as a signed-in Credit Officer showed the Applicant sign-in page.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses session separation between the Credit Officer and Applicant portals.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must Credit Officer and Applicant sessions be kept separate, so that a signed-in Credit Officer is shown the Applicant sign-in page on /applicant.html?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses session separation between the officer and applicant portals.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0094.png" target="_blank" title="Open the screenshot taken at this step">EV-0094</a></p>
+  <p class="ids">Finding DR-0035 · draft WR-0026 (OQ-NEW-26) · risk score 0.3 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Who can access what</span></header>
+  <h3>Approval limit and Reject above the limit</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer (limit ₹5,00,000) rejected LN-2026-000124 (₹8,00,000) with reason Other; the decision was saved with &quot;Decision saved and applicant notified&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>AC-09. Credit officers can approve, reject, request documents and issue counter-offers. ... Credit officers shall be able to reject applications with an appropriate rejection reason. ... Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Does the Credit Officer approval limit also apply to rejecting an application?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets officers reject applications and says above-authority applications are escalated, but does not say whether the authority limit applies to rejection.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>AC-09.2</b>: “AC-09. Credit officers can approve, reject, request documents and issue counter-offers.”</li><li><b>BR-031.1</b>: “Credit officers shall be able to reject applications with an appropriate rejection reason.”</li><li><b>BR-034</b>: “Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0240.png" target="_blank" title="Open the screenshot taken at this step">EV-0240</a></p>
+  <p class="ids">Finding DR-0042 · draft WR-0033 (OQ-NEW-33) · risk score 0.3 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Who can access what</span></header>
+  <h3>Senior Credit Officer approval limit and actions</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Senior Credit Officer opening LN-2026-000124 (₹8,00,000) saw Approve, Reject, Counter-offer and Request documents enabled, no Escalate option and no limit banner.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Review applications exceeding standard approval limits ... approve/reject high-value applications</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What is the Senior Credit Officer approval limit, and which decision actions must be available to a Senior Credit Officer?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets senior officers review and approve/reject high-value applications but gives no senior limit and does not mention counter-offer or request documents.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BL-4468860963</b>: “Review applications exceeding standard approval limits”</li><li><b>BL-ba5c131eb2.1</b>: “approve/reject high-value applications”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0354.png" target="_blank" title="Open the screenshot taken at this step">EV-0354</a></p>
+  <p class="ids">Finding DR-0057 · draft WR-0048 (OQ-NEW-48) · risk score 0.3 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Data handling</span></header>
+  <h3>Credentials shown on Credit Officer sign-in page</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>The Credit Officer sign-in page showed demo user IDs and the password &quot;demo&quot; in plain text and prefilled User ID &quot;m.iyer&quot; and the password.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses showing or prefilling credentials on the sign-in page.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> May the Credit Officer sign-in page display or prefill user IDs and passwords?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses showing or prefilling credentials on the sign-in page; BR-003 is a generic access rule about a different mechanism.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0054.png" target="_blank" title="Open the screenshot taken at this step">EV-0054</a></p>
+  <p class="ids">Finding DR-0033 · draft WR-0024 (OQ-NEW-24) · risk score 0.27 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Senior Credit Officer counter-offer amount range</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Senior Credit Officer counter-offer amounts of 1500001, 49999 and empty were rejected with &quot;Revised amount must be between ₹50,000 and ₹15,00,000.&quot;; 50000 (tenure 60) was saved.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms. ... approve/reject high-value applications</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; which user roles it applies to; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What amount range must a Senior Credit Officer counter-offer allow, and may it exceed the requested amount?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec allows counter-offers with revised terms and senior approval of high-value applications but gives no senior counter-offer range.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li><li><b>BL-ba5c131eb2.1</b>: “approve/reject high-value applications”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0424.png" target="_blank" title="Open the screenshot taken at this step">EV-0424</a>, <a href="../evidence/screens/EV-0431.png" target="_blank" title="Open the screenshot taken at this step">EV-0431</a>, <a href="../evidence/screens/EV-0648.png" target="_blank" title="Open the screenshot taken at this step">EV-0648</a>, <a href="../evidence/screens/EV-0655.png" target="_blank" title="Open the screenshot taken at this step">EV-0655</a></p>
+  <p class="ids">Finding DR-0052 · draft WR-0043 (OQ-NEW-43) · risk score 0.24 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Business rules</span></header>
+  <h3>Interest rate used for indicative EMI by tenure</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>For a ₹50,000 loan, step 2 showed &quot;Indicative monthly EMI at 13% p.a. — final rate depends on assessment&quot; at 12 months tenure and &quot;Indicative monthly EMI at 13.5% p.a. — final rate depends on assessment&quot; at 36 months tenure.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall calculate the proposed monthly EMI based on loan amount, interest rate and tenure.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which interest rate per tenure must the indicative EMI on step 2 use?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec says the EMI uses loan amount, interest rate and tenure but gives no rate grid (AMB-f832d356), so 13% / 13.5% by tenure is unstated.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-009</b>: “The system shall calculate the proposed monthly EMI based on loan amount, interest rate and tenure.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0093.png" target="_blank" title="Open the screenshot taken at this step">EV-0093</a>, <a href="../evidence/screens/EV-0089.png" target="_blank" title="Open the screenshot taken at this step">EV-0089</a></p>
+  <p class="ids">Finding DR-0015 · draft WR-0013 (OQ-NEW-13) · risk score 0.22 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Credit Officer counter-offer maximum amount</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer counter-offer amount of 500001 was rejected with &quot;Revised amount must be between ₹50,000 and ₹5,00,000.&quot;; 500000 (tenure 12) was saved.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What amount range must a Credit Officer counter-offer allow, and which message must show for an amount above it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets officers issue counter-offers with revised terms but gives no amount range or message for them.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li><li><b>AC-09.4</b>: “AC-09. Credit officers can approve, reject, request documents and issue counter-offers.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0598.png" target="_blank" title="Open the screenshot taken at this step">EV-0598</a>, <a href="../evidence/screens/EV-0622.png" target="_blank" title="Open the screenshot taken at this step">EV-0622</a></p>
+  <p class="ids">Finding DR-0050 · draft WR-0041 (OQ-NEW-41) · risk score 0.22 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Credit Officer counter-offer minimum amount</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Credit Officer counter-offer amounts of 49999 and 0 were rejected with &quot;Revised amount must be between ₹50,000 and ₹5,00,000.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What is the minimum Credit Officer counter-offer amount, and which message must show for an amount below it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets officers issue counter-offers with revised terms but gives no minimum amount or message for them.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li><li><b>AC-09.4</b>: “AC-09. Credit officers can approve, reject, request documents and issue counter-offers.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0603.png" target="_blank" title="Open the screenshot taken at this step">EV-0603</a>, <a href="../evidence/screens/EV-0288.png" target="_blank" title="Open the screenshot taken at this step">EV-0288</a></p>
+  <p class="ids">Finding DR-0051 · draft WR-0042 (OQ-NEW-42) · risk score 0.22 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Business rules</span></header>
+  <h3>Counter-offer equal to the requested amount</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer counter-offer equal to the requested amount (₹3,50,000 over 48 months, reason Other) was accepted and the status became Counter-offered.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> May a counter-offer have the same amount as the requested amount?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec says counter-offers carry revised loan terms but does not say whether an amount equal to the request is allowed.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0290.png" target="_blank" title="Open the screenshot taken at this step">EV-0290</a></p>
+  <p class="ids">Finding DR-0055 · draft WR-0046 (OQ-NEW-46) · risk score 0.21 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Minimum loan amount and behaviour below it</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Typing 40000 into the step 2 Loan amount slider set the amount to ₹50,000 without a message.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow customers to select the requested loan amount and repayment tenure.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What is the minimum permissible loan amount, and what must the Applicant see when entering an amount below it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets customers select a loan amount but gives no minimum (AMB-39da3bb7); observed silent clamp at 50,000.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-008.1</b>: “The system shall allow customers to select the requested loan amount and repayment tenure.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0089.png" target="_blank" title="Open the screenshot taken at this step">EV-0089</a></p>
+  <p class="ids">Finding DR-0013 · draft WR-0011 (OQ-NEW-11) · risk score 0.15 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="High" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-High">High priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Maximum loan amount and behaviour above it</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Typing 1500001 into the step 2 Loan amount slider set the amount to ₹15,00,000 without a message.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow customers to select the requested loan amount and repayment tenure.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What is the maximum permissible loan amount, and what must the Applicant see when entering an amount above it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets customers select a loan amount but gives no maximum (AMB-39da3bb7); observed silent clamp at 15,00,000.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-008.1</b>: “The system shall allow customers to select the requested loan amount and repayment tenure.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0039.png" target="_blank" title="Open the screenshot taken at this step">EV-0039</a></p>
+  <p class="ids">Finding DR-0012 · draft WR-0010 (OQ-NEW-10) · risk score 0.11 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Required supporting documents and blocking message</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking Continue on step 3 with no or missing documents showed &quot;Upload all required documents to continue.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow applicants to upload supporting documents.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which supporting documents are required, and which message must the system show when one is missing?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets applicants upload supporting documents but the required document types are to be defined (AMB-649b212c) and no blocking message is stated.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-015</b>: “The system shall allow applicants to upload supporting documents.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0067.png" target="_blank" title="Open the screenshot taken at this step">EV-0067</a>, <a href="../evidence/screens/EV-0125.png" target="_blank" title="Open the screenshot taken at this step">EV-0125</a>, <a href="../evidence/screens/EV-0130.png" target="_blank" title="Open the screenshot taken at this step">EV-0130</a></p>
+  <p class="ids">Finding DR-0019 · draft WR-0016 (OQ-NEW-16) · risk score 0.47 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Decision actions available per application status</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Applications in status Docs requested, Rejected, Counter-offered or Approved showed &quot;No decision actions available in status &lt;status&gt;.&quot; in place of the decision form.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. The BRD lists the application statuses (section 10) but states no rule on which decision actions are available in each status.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Which decision actions must be available to a Credit Officer in each application status?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lists the application statuses but states no rule on which decision actions are available in each status.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0338.png" target="_blank" title="Open the screenshot taken at this step">EV-0338</a>, <a href="../evidence/screens/EV-0240.png" target="_blank" title="Open the screenshot taken at this step">EV-0240</a>, <a href="../evidence/screens/EV-0290.png" target="_blank" title="Open the screenshot taken at this step">EV-0290</a>, <a href="../evidence/screens/EV-0481.png" target="_blank" title="Open the screenshot taken at this step">EV-0481</a></p>
+  <p class="ids">Finding DR-0049 · draft WR-0040 (OQ-NEW-40) · risk score 0.47 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Error handling</span></header>
+  <h3>Consent required before submission</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking &quot;Submit application&quot; on step 4 with the consent box unchecked kept the Applicant on step 4 and showed no message.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement mentions a consent checkbox or what happens when submitting without consent.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must the Applicant give consent before submitting, and which message must the system show when consent is not given?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item mentions a consent checkbox or what happens when submitting without consent.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0111.png" target="_blank" title="Open the screenshot taken at this step">EV-0111</a>, <a href="../evidence/screens/EV-0146.png" target="_blank" title="Open the screenshot taken at this step">EV-0146</a></p>
+  <p class="ids">Finding DR-0021 · draft WR-0018 (OQ-NEW-18) · risk score 0.44 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Submission confirmation message, reference and channels</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>After &quot;Submit application&quot; with consent checked, the status page showed &quot;Application submitted — reference LN-2026-000128 sent by SMS and email&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>AC-01. Customers can successfully authenticate and submit personal loan applications. ... Application successfully submitted.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the error message; the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which confirmation message, reference format and notification channels must follow a successful submission?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec states customers can submit and the status &quot;Submitted&quot; exists, but gives no confirmation message, reference format or notification channel (AMB-ce87f08b).</p>
+  <p><b>Related spec items:</b></p><ul><li><b>AC-01.2</b>: “AC-01. Customers can successfully authenticate and submit personal loan applications.”</li><li><b>BL-7f30e5afb5</b>: “Application successfully submitted.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0113.png" target="_blank" title="Open the screenshot taken at this step">EV-0113</a>, <a href="../evidence/screens/EV-0114.png" target="_blank" title="Open the screenshot taken at this step">EV-0114</a></p>
+  <p class="ids">Finding DR-0022 · draft WR-0019 (OQ-NEW-19) · risk score 0.44 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Rejection reason values and missing-reason message</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Reject decision without a reason showed &quot;A reason is required for reject and counter-offer.&quot; for a Credit Officer (no notes) and for a Senior Credit Officer (notes filled).</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to reject applications with an appropriate rejection reason.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which rejection reasons are acceptable, and which message must the system show when no reason is given?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Same rule (a rejection needs a reason) but &quot;appropriate rejection reason&quot; is vague (AMB-fdabf727) and no message is stated.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-031.2</b>: “Credit officers shall be able to reject applications with an appropriate rejection reason.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0226.png" target="_blank" title="Open the screenshot taken at this step">EV-0226</a>, <a href="../evidence/screens/EV-0684.png" target="_blank" title="Open the screenshot taken at this step">EV-0684</a></p>
+  <p class="ids">Finding DR-0046 · draft WR-0037 (OQ-NEW-37) · risk score 0.44 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Rejection notes and actions after rejection</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Reject decision with a reason and empty notes was saved with &quot;Decision saved and applicant notified&quot; and the panel then showed &quot;No decision actions available in status Rejected.&quot; (seen for a Credit Officer without notes and a Senior Credit Officer with notes).</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to reject applications with an appropriate rejection reason. ... Loan application rejected.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; when it applies (state); the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Are notes optional on a rejection, and must no further decision actions be available once an application is Rejected?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires a rejection reason and defines status Rejected, but does not say notes are optional or that no further actions are allowed after rejection.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-031.2</b>: “Credit officers shall be able to reject applications with an appropriate rejection reason.”</li><li><b>BL-3735539c18</b>: “Loan application rejected.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0240.png" target="_blank" title="Open the screenshot taken at this step">EV-0240</a>, <a href="../evidence/screens/EV-0689.png" target="_blank" title="Open the screenshot taken at this step">EV-0689</a></p>
+  <p class="ids">Finding DR-0048 · draft WR-0039 (OQ-NEW-39) · risk score 0.44 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Mobile number format rule and message at sign-in</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>On &quot;Sign in to apply&quot;, clicking &quot;Send OTP&quot; with the mobile number &quot;&quot;, &quot;12345&quot;, &quot;abcdefghij&quot;, &quot;98765 4321&quot;, &quot;0987654321&quot; or &quot;+919876543&quot; (the field value after &quot;+919876543210&quot; was typed) kept the Applicant on the step and showed &quot;Enter a valid 10-digit mobile number&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow customers to access the application using their registered mobile number.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which mobile number formats must the system accept at sign-in, and which message must it show for an invalid number?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec states access with a registered mobile number but gives no format rule or error message for invalid numbers.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-001</b>: “The system shall allow customers to access the application using their registered mobile number.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0158.png" target="_blank" title="Open the screenshot taken at this step">EV-0158</a>, <a href="../evidence/screens/EV-0160.png" target="_blank" title="Open the screenshot taken at this step">EV-0160</a>, <a href="../evidence/screens/EV-0164.png" target="_blank" title="Open the screenshot taken at this step">EV-0164</a>, <a href="../evidence/screens/EV-0166.png" target="_blank" title="Open the screenshot taken at this step">EV-0166</a>, <a href="../evidence/screens/EV-0168.png" target="_blank" title="Open the screenshot taken at this step">EV-0168</a>, <a href="../evidence/screens/EV-0170.png" target="_blank" title="Open the screenshot taken at this step">EV-0170</a></p>
+  <p class="ids">Finding DR-0001 · draft WR-0001 (OQ-NEW-01) · risk score 0.24 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Senior Credit Officer counter-offer tenure range</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Senior Credit Officer counter-offer tenures of 11 and 61 were rejected with &quot;Tenure must be 12–60 months.&quot;; 60 was accepted.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms. ... approve/reject high-value applications</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; which user roles it applies to; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What tenure range must a Senior Credit Officer counter-offer allow, and which message must show outside it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec allows counter-offers with revised terms but gives no tenure range for senior officers.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li><li><b>BL-ba5c131eb2.1</b>: “approve/reject high-value applications”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0440.png" target="_blank" title="Open the screenshot taken at this step">EV-0440</a>, <a href="../evidence/screens/EV-0444.png" target="_blank" title="Open the screenshot taken at this step">EV-0444</a>, <a href="../evidence/screens/EV-0655.png" target="_blank" title="Open the screenshot taken at this step">EV-0655</a></p>
+  <p class="ids">Finding DR-0054 · draft WR-0045 (OQ-NEW-45) · risk score 0.24 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>OTP attempt limit and failed-attempt messages</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>The first failed OTP verification showed &quot;Incorrect OTP (2 attempts left)&quot;; the second (OTP 12345) showed &quot;Incorrect OTP (1 attempt left)&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall authenticate customers using an OTP-based verification mechanism.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> How many failed OTP attempts must the system allow, and which message must it show after each failed attempt?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires OTP-based authentication but states no attempt limit or failed-OTP message (AMB-b849b326 flags the missing error behaviour).</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-002</b>: “The system shall authenticate customers using an OTP-based verification mechanism.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0202.png" target="_blank" title="Open the screenshot taken at this step">EV-0202</a>, <a href="../evidence/screens/EV-0205.png" target="_blank" title="Open the screenshot taken at this step">EV-0205</a></p>
+  <p class="ids">Finding DR-0003 · draft WR-0003 (OQ-NEW-03) · risk score 0.22 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Correct OTP during active lockout</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>While the OTP lockout was active, entering the correct demo OTP &quot;482913&quot; and clicking &quot;Verify and continue&quot; kept the Applicant on the OTP step with &quot;Too many attempts. Try again after 15 minutes.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall authenticate customers using an OTP-based verification mechanism.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; when it applies (state); the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> While an OTP lockout is active, must the system refuse a correct OTP?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires OTP-based authentication but defines no lockout state, so behaviour of a correct OTP while locked is unstated.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-002</b>: “The system shall authenticate customers using an OTP-based verification mechanism.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0210.png" target="_blank" title="Open the screenshot taken at this step">EV-0210</a>, <a href="../evidence/screens/EV-0213.png" target="_blank" title="Open the screenshot taken at this step">EV-0213</a></p>
+  <p class="ids">Finding DR-0006 · draft WR-0006 (OQ-NEW-06) · risk score 0.22 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Allowed characters in Applicant name</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Step 1 accepted the name &quot;Priya123&quot; and moved to step 2 without a message.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall capture applicant personal information, including name, date of birth, mobile number and address.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which characters are allowed in the Applicant name, and must a name containing digits be rejected?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec captures the applicant name but states no allowed characters, so accepting digits is neither covered nor contradicted.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-006.1</b>: “The system shall capture applicant personal information, including name, date of birth, mobile number and address.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0336.png" target="_blank" title="Open the screenshot taken at this step">EV-0336</a>, <a href="../evidence/screens/EV-0337.png" target="_blank" title="Open the screenshot taken at this step">EV-0337</a></p>
+  <p class="ids">Finding DR-0009 · draft WR-0009 (OQ-NEW-09) · risk score 0.22 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Status page after refresh and direct open</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>The application status page remained displayed after a page refresh and after opening /applicant.html directly.</p></div>
+  <div><h4>What the spec says</h4><blockquote>AC-10. Customers can track their application status. ... Customers shall be able to track the current status of their loan applications.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> when it applies (state); the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Must the application status page remain available after a page refresh and when /applicant.html is opened directly?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets customers track application status but does not state behaviour after a refresh or direct URL open.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>AC-10</b>: “AC-10. Customers can track their application status.”</li><li><b>BR-035</b>: “Customers shall be able to track the current status of their loan applications.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0152.png" target="_blank" title="Open the screenshot taken at this step">EV-0152</a>, <a href="../evidence/screens/EV-0155.png" target="_blank" title="Open the screenshot taken at this step">EV-0155</a></p>
+  <p class="ids">Finding DR-0024 · draft WR-0021 (OQ-NEW-21) · risk score 0.22 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Credit Officer counter-offer tenure range</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer counter-offer tenure of 11 was rejected with &quot;Tenure must be 12–60 months.&quot;; 12 was accepted.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What tenure range must a Credit Officer counter-offer allow, and which message must show outside it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets officers issue counter-offers with revised terms but gives no tenure range or message for them.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-032</b>: “Credit officers shall be able to issue counter-offers with revised loan terms.”</li><li><b>AC-09.4</b>: “AC-09. Credit officers can approve, reject, request documents and issue counter-offers.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0610.png" target="_blank" title="Open the screenshot taken at this step">EV-0610</a>, <a href="../evidence/screens/EV-0622.png" target="_blank" title="Open the screenshot taken at this step">EV-0622</a></p>
+  <p class="ids">Finding DR-0053 · draft WR-0044 (OQ-NEW-44) · risk score 0.22 · checked by replay: 1/1</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>OTP lockout after third failed attempt</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>After the third failed OTP verification (OTP abcdef) the system showed &quot;Too many attempts. Try again after 15 minutes.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall authenticate customers using an OTP-based verification mechanism.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What must happen after the third failed OTP attempt, including the lockout period and the message shown?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires OTP-based authentication but states no lockout after 3 failures and no 15-minute wait.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-002</b>: “The system shall authenticate customers using an OTP-based verification mechanism.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0207.png" target="_blank" title="Open the screenshot taken at this step">EV-0207</a></p>
+  <p class="ids">Finding DR-0004 · draft WR-0004 (OQ-NEW-04) · risk score 0.21 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Empty OTP counted as failed attempt</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking &quot;Verify and continue&quot; with an empty OTP field showed &quot;Incorrect OTP (2 attempts left)&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall authenticate customers using an OTP-based verification mechanism.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Must an OTP verification with an empty OTP field count as a failed attempt?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires OTP-based authentication but says nothing about an empty OTP or whether it counts as an attempt.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-002</b>: “The system shall authenticate customers using an OTP-based verification mechanism.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0202.png" target="_blank" title="Open the screenshot taken at this step">EV-0202</a></p>
+  <p class="ids">Finding DR-0005 · draft WR-0005 (OQ-NEW-05) · risk score 0.21 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Applicant name mandatory on step 1</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking Continue on step 1 with an empty name showed &quot;Enter your name as it appears on your PAN&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall capture applicant personal information, including name, date of birth, mobile number and address. ... AC-02. Customers can provide all mandatory personal, employment and loan information.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Is the name mandatory on step 1, and is &quot;Enter your name as it appears on your PAN&quot; the message the client wants for an empty name?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec captures the name and requires mandatory personal information but does not say the name is mandatory or give the error message.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-006.1</b>: “The system shall capture applicant personal information, including name, date of birth, mobile number and address.”</li><li><b>AC-02.1</b>: “AC-02. Customers can provide all mandatory personal, employment and loan information.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0323.png" target="_blank" title="Open the screenshot taken at this step">EV-0323</a></p>
+  <p class="ids">Finding DR-0008 · draft WR-0008 (OQ-NEW-08) · risk score 0.21 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Officer decision saved without an outcome</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking &quot;Save decision&quot; with no outcome selected showed &quot;Choose an outcome.&quot;</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses validation of a Credit Officer decision submitted without an outcome.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Which message must the system show when a Credit Officer saves a decision without choosing an outcome?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses validation of an officer decision submitted without an outcome.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0217.png" target="_blank" title="Open the screenshot taken at this step">EV-0217</a></p>
+  <p class="ids">Finding DR-0045 · draft WR-0036 (OQ-NEW-36) · risk score 0.21 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Reason required for counter-offer</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Counter-offer decision without a reason showed &quot;A reason is required for reject and counter-offer.&quot;</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. The BRD requires a reason only for rejection (BR-031.2); no requirement asks for a reason for counter-offers.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must a counter-offer decision require a reason?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires a reason only for rejection (BR-031.2); no item requires a reason for counter-offers.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0285.png" target="_blank" title="Open the screenshot taken at this step">EV-0285</a></p>
+  <p class="ids">Finding DR-0047 · draft WR-0038 (OQ-NEW-38) · risk score 0.21 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Credit Officer User ID case and spaces</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Signing in with User ID &quot; M.IYER &quot; (upper case, leading and trailing spaces) and the demo password opened the review queue.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement describes Credit Officer sign-in or how the User ID is matched.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must Credit Officer sign-in ignore letter case and leading or trailing spaces in the User ID?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item describes officer sign-in or how the User ID is normalised.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0029.png" target="_blank" title="Open the screenshot taken at this step">EV-0029</a>, <a href="../evidence/screens/EV-0030.png" target="_blank" title="Open the screenshot taken at this step">EV-0030</a></p>
+  <p class="ids">Finding DR-0032 · draft WR-0023 (OQ-NEW-23) · risk score 0.17 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Status and message after escalation</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>After a Credit Officer escalated LN-2026-000126 without notes, the system showed &quot;Escalated — sign in as r.kulkarni to decide&quot; and the status stayed &quot;Under review&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer. ... review escalations</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> when it applies (state); the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which status and message must follow when a Credit Officer escalates an application to a Senior Credit Officer?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires escalation to a senior credit officer but states no resulting status or message.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-034</b>: “Applications exceeding the officer&#39;s approval authority shall be escalated to a senior credit officer.”</li><li><b>BL-ef716bc1a4</b>: “review escalations”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0315.png" target="_blank" title="Open the screenshot taken at this step">EV-0315</a>, <a href="../evidence/screens/EV-0317.png" target="_blank" title="Open the screenshot taken at this step">EV-0317</a></p>
+  <p class="ids">Finding DR-0043 · draft WR-0034 (OQ-NEW-34) · risk score 0.17 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Mobile number field maximum length</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Typing &quot;98765432101&quot; left &quot;9876543210&quot; in the mobile number field; &quot;Send OTP&quot; then showed &quot;OTP sent to +91 9876543210&quot;.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement states a length limit or truncation behaviour for the mobile number field.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must the mobile number field be limited to 10 digits, and is it intended that extra digits are dropped without a message?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item states a length limit or truncation behaviour for the mobile number field.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0185.png" target="_blank" title="Open the screenshot taken at this step">EV-0185</a>, <a href="../evidence/screens/EV-0186.png" target="_blank" title="Open the screenshot taken at this step">EV-0186</a></p>
+  <p class="ids">Finding DR-0002 · draft WR-0002 (OQ-NEW-02) · risk score 0.16 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Double submission of an application</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Double-clicking &quot;Submit application&quot; showed the status page with one reference (LN-2026-000128).</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses double submission of an application.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> What must happen when &quot;Submit application&quot; is clicked twice?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses double submission of an application.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0148.png" target="_blank" title="Open the screenshot taken at this step">EV-0148</a></p>
+  <p class="ids">Finding DR-0023 · draft WR-0020 (OQ-NEW-20) · risk score 0.16 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Review queue filters and empty state</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Selecting the Decided filter with no matching applications showed &quot;No applications match this filter.&quot;</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses review queue filters or their empty state.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Which review queue filters must be offered, and which message must show when no application matches a filter?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses queue filters or their empty state.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0013.png" target="_blank" title="Open the screenshot taken at this step">EV-0013</a>, <a href="../evidence/screens/EV-0014.png" target="_blank" title="Open the screenshot taken at this step">EV-0014</a></p>
+  <p class="ids">Finding DR-0037 · draft WR-0028 (OQ-NEW-28) · risk score 0.16 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Input checks</span></header>
+  <h3>Reason and status for Request documents</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Request documents decision with no reason was saved and the status became &quot;Docs requested&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>AC-09. Credit officers can approve, reject, request documents and issue counter-offers. ... Credit officers shall be able to request additional information or documents from applicants. ... Further information is required.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; when it applies (state); the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Must a Request documents decision require a reason, and which status must follow it?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets officers request documents but does not say whether a reason is required, and the observed status &quot;Docs requested&quot; is not one of the spec status names.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>AC-09.3</b>: “AC-09. Credit officers can approve, reject, request documents and issue counter-offers.”</li><li><b>BR-033.2</b>: “Credit officers shall be able to request additional information or documents from applicants.”</li><li><b>BL-e3422a86f1</b>: “Further information is required.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0553.png" target="_blank" title="Open the screenshot taken at this step">EV-0553</a></p>
+  <p class="ids">Finding DR-0059 · draft WR-0050 (OQ-NEW-50) · risk score 0.16 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Status changes and navigation</span></header>
+  <h3>Awaiting-review count after a decision</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>After a decision was saved on an awaiting application, the queue count decreased from &quot;3 awaiting review&quot; to 2.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall provide credit officers with a centralized application review queue. ... The system shall update application status following important processing events.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Must the awaiting-review count update when a decision is saved?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec requires a review queue and status updates after processing events but states nothing about the awaiting count.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-028</b>: “The system shall provide credit officers with a centralized application review queue.”</li><li><b>BR-036</b>: “The system shall update application status following important processing events.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0252.png" target="_blank" title="Open the screenshot taken at this step">EV-0252</a></p>
+  <p class="ids">Finding DR-0061 · draft WR-0052 (OQ-NEW-52) · risk score 0.16 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Document upload with no file chosen</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking &quot;Upload&quot; for Identity proof on step 3 without choosing a file marked it uploaded with the message &quot;Uploaded identityproof.pdf (2.1 MB)&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow applicants to upload supporting documents.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What must happen when the Applicant clicks &quot;Upload&quot; without choosing a file?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets applicants upload supporting documents but says nothing about an upload with no file chosen.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-015</b>: “The system shall allow applicants to upload supporting documents.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0127.png" target="_blank" title="Open the screenshot taken at this step">EV-0127</a></p>
+  <p class="ids">Finding DR-0020 · draft WR-0017 (OQ-NEW-17) · risk score 0.15 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="1">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  <span class="badge rev">Needs a person to decide</span>
+  <span class="cat">Screen behaviour</span></header>
+  <h3>High-risk banner text for grade C</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>A Credit Officer opening LN-2026-000125 (₹3,50,000, within the limit) saw &quot;Flagged high risk — grade C. Review obligations and documents carefully.&quot;</p></div>
+  <div><h4>What the spec says</h4><blockquote>All mandatory rules pass; Grade C or D</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which text must the high-risk flag show to the Credit Officer for a grade C application in manual review?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Grade C leading to review with a high-risk flag matches, but the item is part of a contradiction (AMB-fb3dfa4e, AMB-2772bcbf) and the banner text is unstated.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BL-3b7c696f54</b>: “All mandatory rules pass; Grade C or D”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0269.png" target="_blank" title="Open the screenshot taken at this step">EV-0269</a></p>
+  <p class="ids">Finding DR-0044 · draft WR-0035 (OQ-NEW-35) · risk score 0.15 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Review queue sorting by amount</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking the Amount column header sorted the queue by amount ascending (₹2,00,000, ₹3,50,000, ₹6,50,000, ₹8,00,000).</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses sorting the review queue by amount.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must the review queue be sortable by amount, and in which directions?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses sorting the review queue by amount.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0194.png" target="_blank" title="Open the screenshot taken at this step">EV-0194</a>, <a href="../evidence/screens/EV-0208.png" target="_blank" title="Open the screenshot taken at this step">EV-0208</a>, <a href="../evidence/screens/EV-0201.png" target="_blank" title="Open the screenshot taken at this step">EV-0201</a></p>
+  <p class="ids">Finding DR-0039 · draft WR-0030 (OQ-NEW-30) · risk score 0.14 · checked by replay: 3/3</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Sortable review queue columns</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking the Grade column header sorted grade A before grade C; clicking the Applicant and Status headers showed no sort indicator and left the order unchanged.</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses sorting the review queue by grade or other columns.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Which review queue columns must be sortable?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses sorting the review queue by grade or other columns.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0196.png" target="_blank" title="Open the screenshot taken at this step">EV-0196</a>, <a href="../evidence/screens/EV-0192.png" target="_blank" title="Open the screenshot taken at this step">EV-0192</a>, <a href="../evidence/screens/EV-0198.png" target="_blank" title="Open the screenshot taken at this step">EV-0198</a></p>
+  <p class="ids">Finding DR-0040 · draft WR-0031 (OQ-NEW-31) · risk score 0.14 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Review queue default filter and awaiting count</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>With the seeded test data, the Credit Officer review queue opened on the &quot;Awaiting review&quot; filter with 3 rows and the count &quot;3 awaiting review&quot;.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall provide credit officers with a centralized application review queue.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> Which filter must the review queue open on, and must it show a count of applications awaiting review?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec provides officers a review queue but states no default filter or awaiting count.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-028</b>: “The system shall provide credit officers with a centralized application review queue.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0001.png" target="_blank" title="Open the screenshot taken at this step">EV-0001</a>, <a href="../evidence/screens/EV-0002.png" target="_blank" title="Open the screenshot taken at this step">EV-0002</a></p>
+  <p class="ids">Finding DR-0036 · draft WR-0027 (OQ-NEW-27) · risk score 0.12 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="partial" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge partial">Only partly in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Repayment tenure range and behaviour outside it</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Typing 11 into the step 2 Tenure slider set the tenure to 12 months without a message.</p></div>
+  <div><h4>What the spec says</h4><blockquote>The system shall allow customers to select the requested loan amount and repayment tenure.</blockquote></div></div>
+  
+  <p><b>Missing from the spec:</b> the exact limit or value; the error message; the spec wording is unclear.</p>
+  <p class="ask"><b>Question for the client:</b> What are the minimum and maximum repayment tenures, and what must the Applicant see when entering a tenure outside them?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> Spec lets customers select a repayment tenure but gives no minimum (AMB-8a1fd50c); observed silent clamp at 12 months.</p>
+  <p><b>Related spec items:</b></p><ul><li><b>BR-008.2</b>: “The system shall allow customers to select the requested loan amount and repayment tenure.”</li></ul>
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0093.png" target="_blank" title="Open the screenshot taken at this step">EV-0093</a></p>
+  <p class="ids">Finding DR-0014 · draft WR-0012 (OQ-NEW-12) · risk score 0.11 · checked by replay: 0/0</p>
+  </details></article>
+<article class="gap" data-label="missing" data-priority="Medium" data-defect="0" data-review="0">
+  <header><span class="badge missing">Not in the spec</span><span class="badge prio p-Medium">Medium priority</span>
+  
+  <span class="cat">Screen behaviour</span></header>
+  <h3>Review queue sorting by age</h3>
+  <div class="cols"><div><h4>What the app does</h4><p>Clicking the Age column header toggled the queue sort between oldest first (↑) and newest first (↓).</p></div>
+  <div><h4>What the spec says</h4><p class="none">Nothing. No BRD requirement addresses sorting the review queue by age.</p></div></div>
+  
+  
+  <p class="ask"><b>Question for the client:</b> Must the review queue be sortable by age, and in which default order?</p>
+  
+  
+  
+  <details><summary>Why this label, and the proof</summary>
+  
+  <p><b>Reason:</b> No spec item addresses sorting the review queue by age.</p>
+  
+  <p><b>Evidence</b> (click to see the screenshot): <a href="../evidence/screens/EV-0189.png" target="_blank" title="Open the screenshot taken at this step">EV-0189</a></p>
+  <p class="ids">Finding DR-0038 · draft WR-0029 (OQ-NEW-29) · risk score 0.11 · checked by replay: 0/0</p>
+  </details></article></div>
+
+<h2>Spec items not seen in the app (118)</h2>
+<p class="explain">The check also runs the other way: these client requirements were never matched by anything the tool saw. Click a group to open it.</p>
+<details class="rev"><summary><b>Not checked yet</b> (34)</summary><p class="explain">The tool never reached this part of the app (role not tested, screen not reached, or out of time). This is a gap in the testing, not in the app.</p>
+  <table><thead><tr><th>Spec item</th><th>What the spec says</th><th>Why it is listed here</th></tr></thead><tbody>
+  <tr><td>BR-004</td><td>The system shall allow authenticated customers to access their existing applications.</td><td>screens.unreached &quot;second application flow&quot; (no control on Approved/In progress status); CH-01 remaining &quot;multiple applications list&quot;</td></tr><tr><td>BR-006.4</td><td>The system shall capture applicant personal information, including name, date of birth, mobile number and address.</td><td>CH-04 partial; address listed in remaining</td></tr><tr><td>BR-012</td><td>The system shall capture PAN information for identity verification.</td><td>CH-04 partial (budget, blocked &quot;CH-04 remaining&quot;); PAN listed in remaining</td></tr><tr><td>BR-013</td><td>The system shall support identity verification using the configured identity verification service.</td><td>CH-04 partial; PAN / identity checks listed in remaining</td></tr><tr><td>BR-014</td><td>The system shall validate whether the applicant&#39;s PAN details match the submitted identity information.</td><td>CH-04 partial; PAN listed in remaining</td></tr><tr><td>BR-037</td><td>Customers shall be notified when additional documents or information are required.</td><td>CH-08 partial; remaining &quot;applicant-side status&quot;; notification of a document request not checked</td></tr><tr><td>BR-038.1</td><td>Customers shall be notified when their applications are approved or rejected.</td><td>CH-08 partial; remaining &quot;applicant-side status&quot;; approval notification not checked</td></tr><tr><td>BR-038.2</td><td>Customers shall be notified when their applications are approved or rejected.</td><td>CH-08 partial; remaining &quot;applicant-side status&quot;; rejection notification not checked</td></tr><tr><td>BR-039</td><td>Authorized administrators shall be able to configure credit eligibility rules.</td><td>Authorized administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BR-040</td><td>Authorized administrators shall be able to maintain interest rate grids.</td><td>Authorized administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BR-041</td><td>The system shall maintain version history for configured business rules.</td><td>Rule version history needs an administration screen: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BR-043.1</td><td>Authorized users shall be able to access application and operational reports.</td><td>Authorized user reports: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BR-043.2</td><td>Authorized users shall be able to access application and operational reports.</td><td>Authorized user reports: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BR-H05.1</td><td>PAN must be verified and applicant name must match.</td><td>CH-04 partial; PAN listed in remaining</td></tr><tr><td>BR-H05.2</td><td>PAN must be verified and applicant name must match.</td><td>CH-04 partial; PAN listed in remaining</td></tr><tr><td>BR-H06</td><td>Identity verification must be successful.</td><td>CH-04 partial; PAN / identity verification listed in remaining</td></tr><tr><td>BL-bf7a15098c</td><td>All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000</td><td>flow eligibility-decision-boundaries partial; CH-10 remaining &quot;more FOIR levels, loan amount between 500000 and 505000, officer view&quot; (related DR-0026 rejected)</td></tr><tr><td>BL-ca408156bb</td><td>All mandatory rules pass; loan amount exceeds s5,00,000</td><td>flow eligibility-decision-boundaries partial; CH-10 remaining &quot;loan amount between 500000 and 505000, officer view&quot;</td></tr><tr><td>BL-8a4141191f.1</td><td>Business rules and interest rates should be configurable without application code changes.</td><td>Needs an authorized role changing rules through the UI (nfr_thresholds check): role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-8a4141191f.2</td><td>Business rules and interest rates should be configurable without application code changes.</td><td>Needs an authorized role changing the interest-rate grid (nfr_thresholds check): role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-64ac9e1715</td><td>Verify applicant identity and PAN information.</td><td>CH-04 partial; PAN listed in remaining</td></tr><tr><td>BL-70b1e809d4</td><td>respond to information requests</td><td>CH-08 partial; remaining &quot;applicant-side status&quot; (document/information request not seen as Applicant)</td></tr><tr><td>BL-982474ba18.1</td><td>view offers and decisions</td><td>CH-08 partial; remaining &quot;applicant-side status&quot; (offers after an officer decision not viewed as Applicant)</td></tr><tr><td>BL-982474ba18.2</td><td>view offers and decisions</td><td>CH-08 partial; remaining &quot;applicant-side status&quot; (officer decisions not viewed as Applicant)</td></tr><tr><td>BL-c8ef7f042d.1</td><td>Manage users and roles</td><td>System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-c8ef7f042d.2</td><td>Manage users and roles</td><td>System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-528c5917a8</td><td>configure eligibility rules</td><td>System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-e988f23b89.1</td><td>maintain interest-rate grids and system settings</td><td>System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-e988f23b89.2</td><td>maintain interest-rate grids and system settings</td><td>System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-eea7dd06e1</td><td>Define eligibility thresholds</td><td>Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-c07a69e7f2</td><td>maintain scoring parameters</td><td>Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-fd2f1c69b8</td><td>review risk outcomes</td><td>Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>BL-ef4e742740</td><td>manage business-rule versions</td><td>Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items</td></tr><tr><td>AC-09.1</td><td>AC-09. Credit officers can approve, reject, request documents and issue counter-offers.</td><td>CH-08 partial; remaining &quot;Approve as CO within limit not tested&quot;</td></tr>
+  </tbody></table></details><details class="rev"><summary><b>Checked, but not seen</b> (79)</summary><p class="explain">The tool used this part of the app but never saw the behaviour the spec describes. QA should look: it may be missing from the app or just hard to trigger.</p>
+  <table><thead><tr><th>Spec item</th><th>What the spec says</th><th>Why it is listed here</th></tr></thead><tbody>
+  <tr><td>BR-005</td><td>The system shall allow customers to initiate a new personal loan application.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BR-006.2</td><td>The system shall capture applicant personal information, including name, date of birth, mobile number and address.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding (DOB/age findings DR-0010/DR-0011 are in human_review)</td></tr><tr><td>BR-006.3</td><td>The system shall capture applicant personal information, including name, date of birth, mobile number and address.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BR-007.1</td><td>The system shall capture employment details and monthly income information.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BR-007.2</td><td>The system shall capture employment details and monthly income information.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BR-010</td><td>The system shall allow customers to review their application information before submission.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BR-016</td><td>The system shall allow credit officers to review submitted documents.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-017</td><td>The system shall allow credit officers to request additional documents when required.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-018</td><td>The system shall evaluate applicant eligibility using configurable business rules.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-019</td><td>The system shall retrieve the applicant&#39;s credit bureau score through the configured integration interface.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BR-021.1</td><td>The system shall evaluate the applicant&#39;s age, income, credit score and repayment capacity.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (age findings DR-0010/DR-0011 are in human_review)</td></tr><tr><td>BR-021.2</td><td>The system shall evaluate the applicant&#39;s age, income, credit score and repayment capacity.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income findings DR-0027/DR-0028 were rejected)</td></tr><tr><td>BR-021.3</td><td>The system shall evaluate the applicant&#39;s age, income, credit score and repayment capacity.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-021.4</td><td>The system shall evaluate the applicant&#39;s age, income, credit score and repayment capacity.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-022.1</td><td>The system shall identify applicants with recent defaults or write-offs.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-022.2</td><td>The system shall identify applicants with recent defaults or write-offs.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-023</td><td>The system shall identify applicants appearing on the internal negative list.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-024.1</td><td>The system shall calculate a credit risk score and assign an appropriate risk grade.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-024.2</td><td>The system shall calculate a credit risk score and assign an appropriate risk grade.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-026</td><td>The system shall automatically approve applications that satisfy all straight-through processing criteria.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-027</td><td>Applications requiring additional assessment shall be routed to the appropriate credit officer queue.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BR-029.1</td><td>Credit officers shall be able to view applicant information, submitted documents and credit evaluation results.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-029.2</td><td>Credit officers shall be able to view applicant information, submitted documents and credit evaluation results.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-029.3</td><td>Credit officers shall be able to view applicant information, submitted documents and credit evaluation results.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-033.1</td><td>Credit officers shall be able to request additional information or documents from applicants.</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BR-042.1</td><td>The system shall record important application and credit officer activities in an audit log.</td><td>Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour</td></tr><tr><td>BR-042.2</td><td>The system shall record important application and credit officer activities in an audit log.</td><td>Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour</td></tr><tr><td>BR-H01</td><td>Applicant age must be between 21 and 60 years.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (age findings DR-0010/DR-0011 are in human_review)</td></tr><tr><td>BR-H02.1</td><td>Minimum monthly income: s20,000 for salaried applicants and s30,000 for self-employed applicants.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income findings DR-0027/DR-0028 were rejected by the Verifier)</td></tr><tr><td>BR-H02.2</td><td>Minimum monthly income: s20,000 for salaried applicants and s30,000 for self-employed applicants.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income finding DR-0028 was rejected by the Verifier)</td></tr><tr><td>BR-H03</td><td>Credit bureau score must be at least 650.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-H04.1</td><td>No active default or write-off within the previous 24 months.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-H04.2</td><td>No active default or write-off within the previous 24 months.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BR-H08</td><td>Applicant must not appear on the internal negative list.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-432851aee5</td><td>The system shall calculate a risk score using credit bureau score, FOIR, employment type and stability, and loan-to-income ratio.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-eed6d362ea</td><td>The applicant shall be assigned a risk grade as follows:</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-fcb6cd8dad</td><td>85–100</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-ddc68090bf</td><td>70–84</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-85149c3b75</td><td>55–69</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-53399279af</td><td>Below 55</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-a50d555951</td><td>All mandatory rules pass; Grade A or B; loan amount ≤s5,00,000, but automatic approval criteria are not met</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-ee58cb010b</td><td>System validates submitted information and retrieves credit bureau information through the configured interface.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BL-522bf8cabe</td><td>System determines the outcome: automatic approval, automatic rejection or manual credit review.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BL-10390f6596</td><td>Status Draft Submitted Under Verification Under Credit Review Additional Documents Required Approved Rejected Counter-Offer Issued</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-a7d9e988fd</td><td>Application initiated but not submitted.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-a57bdfab2b</td><td>KYC and supporting information are being verified.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-881e632844</td><td>Application is awaiting credit assessment.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-7d83fee985</td><td>Loan application approved.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-e67c37ee2e</td><td>Revised loan terms offered to applicant.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>BL-0b818a6089</td><td>The application should provide a responsive experience during application submission and review.</td><td>Timings were measured in nfr/results.json (ttfb, load, lcp, ...) but no threshold exists and no NFR finding reached the Auditor; coverage file has no nfr block</td></tr><tr><td>BL-3c5257f0f5</td><td>Important decisions and user activities must be traceable.</td><td>Officer detail panel reached with activity entries (decision-form submitted), but no finding states traceability of decisions</td></tr><tr><td>BL-f88d2abba9.2</td><td>The customer portal should be simple and accessible across desktop and mobile devices.</td><td>viewport_overflow and axe measured in nfr/results.json for the customer flow, but no NFR finding reached the Auditor; coverage file has no nfr block</td></tr><tr><td>BL-17e2828a08</td><td>Customer information and application records must remain consistent across the system.</td><td>Applicant status and officer panel both reached; no finding compares the same application across views</td></tr><tr><td>BL-b2810e36cb</td><td>Retrieve credit score and credit history.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-7d69eae821.1</td><td>Send OTPs and application status notifications.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-7d69eae821.2</td><td>Send OTPs and application status notifications.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-afadf82212</td><td>Transfer approved loan information.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-320c226df9.1</td><td>Store and retrieve uploaded supporting documents.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-320c226df9.2</td><td>Store and retrieve uploaded supporting documents.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr><tr><td>BL-3c318c6d7c</td><td>Register and authenticate</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BL-9e56039fe3</td><td>Access assigned applications</td><td>Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BL-ba5c131eb2.2</td><td>approve/reject high-value applications</td><td>Senior Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding</td></tr><tr><td>BO-01</td><td>Automated decisions within 24 hours</td><td>Applicant status page reached (CH-06, CH-11..13 done); decision shown on submission but no finding measures time to automated decision</td></tr><tr><td>BO-03</td><td>All applications evaluated against configured business rules</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>BO-05</td><td>Customers can track application status</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>BO-06</td><td>Application decisions and officer actions are traceable</td><td>Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour</td></tr><tr><td>AC-01.1</td><td>AC-01. Customers can successfully authenticate and submit personal loan applications.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>AC-02.2</td><td>AC-02. Customers can provide all mandatory personal, employment and loan information.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>AC-02.3</td><td>AC-02. Customers can provide all mandatory personal, employment and loan information.</td><td>Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding</td></tr><tr><td>AC-03.1</td><td>AC-03. The system correctly calculates EMI and FOIR based on the defined formulas.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-03.2</td><td>AC-03. The system correctly calculates EMI and FOIR based on the defined formulas.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-04</td><td>AC-04. The system validates applicants against all mandatory eligibility rules.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-05.1</td><td>AC-05. The system correctly calculates credit risk scores and assigns risk grades.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-05.2</td><td>AC-05. The system correctly calculates credit risk scores and assigns risk grades.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-06</td><td>AC-06. Applications meeting automatic approval criteria are routed for automatic approval.</td><td>Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding</td></tr><tr><td>AC-08</td><td>AC-08. Applications requiring manual assessment are routed to the appropriate credit officer.</td><td>Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding</td></tr><tr><td>AC-11.1</td><td>AC-11. Relevant application decisions and officer activities are recorded in the audit log.</td><td>Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour</td></tr><tr><td>AC-11.2</td><td>AC-11. Relevant application decisions and officer activities are recorded in the audit log.</td><td>Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour</td></tr><tr><td>AC-12</td><td>AC-12. Approved loan information can be transferred to the existing Loan Management System through the agreed integration.</td><td>Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen</td></tr>
+  </tbody></table></details><details class="rev"><summary><b>Needs a different kind of test</b> (5)</summary><p class="explain">Clicking through the app cannot check this (e.g. load, availability, business KPIs). It needs monitoring, a load test, analytics or a manual audit.</p>
+  <table><thead><tr><th>Spec item</th><th>What the spec says</th><th>Why it is listed here</th></tr></thead><tbody>
+  <tr><td>BL-a120ce9d6d</td><td>The application should remain accessible during defined business operating hours.</td><td>Availability over business hours (undefined); needs uptime monitoring over time</td></tr><tr><td>BL-029d1686e2</td><td>The system should support increasing application volumes.</td><td>Increasing application volumes (unquantified); needs a load test with client volume figures</td></tr><tr><td>BL-f88d2abba9.1</td><td>The customer portal should be simple and accessible across desktop and mobile devices.</td><td>Untestable as written (vague_term &quot;simple&quot;); needs a usability study or a measurable criterion from the client</td></tr><tr><td>BO-02</td><td>Manual review completed within 3 working days</td><td>In nfr_thresholds check: process KPI (manual review within 3 working days); needs workflow timestamps / reporting from production monitoring</td></tr><tr><td>BO-04</td><td>At least 70% of started applications submitted</td><td>In nfr_thresholds check: business analytics KPI (70% completion); needs production analytics</td></tr>
+  </tbody></table></details>
+
+<h2>What this report does not cover yet</h2>
+<ul class="limits"><li>The list of client requirements was accepted in bulk, without a line-by-line QA review. Check the quoted spec text before sharing this report with the client.</li><li>9 other observations are not in this report yet: 5 are waiting for a person to check them and 4 were rejected because the proof was not good enough.</li><li>Speed, accessibility and security measurements were collected but are not part of this report yet.</li><li>Everything here is a draft. Nothing has been confirmed by the client.</li></ul>
+</main>
+<script>
+(function(){var g=[].slice.call(document.querySelectorAll('.gap')),fl=document.getElementById('fl'),fp=document.getElementById('fp'),fx=document.getElementById('fx'),fq=document.getElementById('fq'),fc=document.getElementById('fc');
+function run(){var q=fq.value.toLowerCase(),n=0;g.forEach(function(a){var ok=(!fl.value||a.dataset.label===fl.value)&&(!fp.value||a.dataset.priority===fp.value)&&(!fx.value||(fx.value==='defect'?a.dataset.defect==='1':a.dataset.review==='1'))&&(!q||a.textContent.toLowerCase().indexOf(q)>=0);a.classList.toggle('hidden',!ok);if(ok)n++;});fc.textContent=n+' shown';}
+[fl,fp,fx].forEach(function(e){e.onchange=run;});fq.oninput=run;run();})();
+</script></body></html>

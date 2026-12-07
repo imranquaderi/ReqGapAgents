@@ -1,0 +1,609 @@
+{
+  "charter_id": "CH-07",
+  "sessions": [
+    {
+      "session": "B",
+      "role": "Anonymous",
+      "started_at": "2026-12-04T14:50:09.887Z",
+      "ended_at": "2026-12-04T14:50:31.427Z",
+      "actions": 7,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0053",
+        "EV-0054",
+        "EV-0059",
+        "EV-0061",
+        "EV-0063",
+        "EV-0070",
+        "EV-0072"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 7,
+      "log": [
+        {
+          "evidence_id": "EV-0053",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0054",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0059",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0061",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0063",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0070",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0072",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "B",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:50:33.802Z",
+      "ended_at": "2026-12-04T14:50:49.035Z",
+      "actions": 3,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0076",
+        "EV-0079",
+        "EV-0082"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 6,
+      "log": [
+        {
+          "evidence_id": "EV-0076",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0079",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0082",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "B",
+      "role": "Credit Officer",
+      "started_at": "2026-12-04T14:50:51.539Z",
+      "ended_at": "2026-12-04T14:51:37.600Z",
+      "actions": 8,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0092",
+        "EV-0094",
+        "EV-0097",
+        "EV-0099",
+        "EV-0101",
+        "EV-0104",
+        "EV-0106",
+        "EV-0107"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 13,
+      "log": [
+        {
+          "evidence_id": "EV-0092",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0094",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0097",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0099",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0101",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0104",
+          "command": "act",
+          "target": "button \"Sign out\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0106",
+          "command": "back",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0107",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "B2",
+      "role": "Senior Credit Officer",
+      "started_at": "2026-12-04T14:58:28.447Z",
+      "ended_at": "2026-12-04T15:01:11.123Z",
+      "actions": 40,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0344",
+        "EV-0347",
+        "EV-0350",
+        "EV-0352",
+        "EV-0354",
+        "EV-0355",
+        "EV-0356",
+        "EV-0362",
+        "EV-0365",
+        "EV-0378",
+        "EV-0381",
+        "EV-0385",
+        "EV-0389",
+        "EV-0392",
+        "EV-0395",
+        "EV-0396",
+        "EV-0397",
+        "EV-0403",
+        "EV-0421",
+        "EV-0424",
+        "EV-0428",
+        "EV-0431",
+        "EV-0434",
+        "EV-0440",
+        "EV-0443",
+        "EV-0444",
+        "EV-0445",
+        "EV-0449",
+        "EV-0452",
+        "EV-0462",
+        "EV-0464",
+        "EV-0471",
+        "EV-0474",
+        "EV-0478",
+        "EV-0479",
+        "EV-0480",
+        "EV-0481",
+        "EV-0482",
+        "EV-0488",
+        "EV-0497",
+        "EV-0499",
+        "EV-0506",
+        "EV-0507"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0497",
+          "command": "act",
+          "target": "row \"19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review\"",
+          "action": "click",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0499",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0506",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0507",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0344",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0347",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0350",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0352",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0354",
+          "command": "act",
+          "target": "row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0355",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0356",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0362",
+          "command": "act",
+          "target": "element #dOutcome",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0365",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0378",
+          "command": "act",
+          "target": "element #dReason",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0381",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0385",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0389",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0392",
+          "command": "act",
+          "target": "element #cTenure",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0395",
+          "command": "act",
+          "target": "element #cTenure",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0396",
+          "command": "act",
+          "target": "element #cTenure",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0397",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0403",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0421",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0424",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0428",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0431",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0434",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0440",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0443",
+          "command": "act",
+          "target": "element #cTenure",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0444",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0445",
+          "command": "act",
+          "target": "element #cTenure",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0449",
+          "command": "act",
+          "target": "element #cAmount",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0452",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0462",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0464",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0471",
+          "command": "act",
+          "target": "row \"7h Vikram Nair LN-2026-000126 · Senior ₹6,50,000 60 mo A Under review\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0474",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0478",
+          "command": "act",
+          "target": "element #dOutcome",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0479",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0480",
+          "command": "act",
+          "target": "textbox \"Visible to auditors; not shown to the applicant.\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0481",
+          "command": "act",
+          "target": "button \"Save decision\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0482",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0488",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0497",
+          "command": "act",
+          "target": "row \"19h Anjali Desai LN-2026-000125 · High risk ₹3,50,000 48 mo C Under review\"",
+          "action": "click",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0499",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0506",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0507",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

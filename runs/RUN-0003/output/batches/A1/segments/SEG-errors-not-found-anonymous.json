@@ -1,0 +1,19 @@
+{
+  "segment": "SEG-errors-not-found-anonymous",
+  "role": "Anonymous",
+  "edges": [
+    {
+      "from": "any page",
+      "to": "/qa-auto-does-not-exist/ (404)",
+      "action": "open unknown address",
+      "outcome": "HTTP 404, \"Oops! That page can’t be found.\", 1 console error",
+      "evidence_id": "EV-0086",
+      "charter_id": "CH-02"
+    }
+  ],
+  "evidence": [
+    "EV-0086",
+    "EV-0087",
+    "EV-0088"
+  ]
+}

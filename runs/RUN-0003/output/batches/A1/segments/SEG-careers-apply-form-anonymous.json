@@ -1,0 +1,46 @@
+{
+  "segment": "SEG-careers-apply-form-anonymous",
+  "role": "Anonymous",
+  "form": "form#1 on /join-us/",
+  "fields": [
+    {
+      "name": "Select the role you’re Applying for.",
+      "type": "combobox",
+      "required": "not stated in attributes"
+    },
+    {
+      "name": "Your Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "Upload your resume here.",
+      "type": "file",
+      "required": true,
+      "accept": ".jpg, .jpeg, .png, .gif, .pdf"
+    },
+    {
+      "name": "Your Email",
+      "type": "email",
+      "required": true,
+      "maxlength": 255
+    },
+    {
+      "name": "Your Phone Number",
+      "type": "tel",
+      "required": true,
+      "pattern": "[0-9()#&+*-=.]+"
+    },
+    {
+      "name": "Anything else you want us to know about yourself.",
+      "type": "textarea",
+      "required": true
+    }
+  ],
+  "recaptcha": "invisible, refused off-domain",
+  "not_submitted": "read-only run",
+  "evidence": [
+    "EV-0043",
+    "EV-0044"
+  ]
+}

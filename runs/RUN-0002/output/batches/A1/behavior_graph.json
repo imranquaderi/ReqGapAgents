@@ -1,0 +1,256 @@
+{
+ "run_id": "RUN-0002",
+ "batch": "A1",
+ "nodes": [
+  {
+   "screen": "/index.html",
+   "name": "landing",
+   "roles": [
+    "Anonymous",
+    "Applicant"
+   ],
+   "structure_fingerprint": "f3187f1d39",
+   "evidence": [
+    "EV-0010"
+   ]
+  },
+  {
+   "screen": "/applicant.html#signin-mobile",
+   "name": "sign-in step 1",
+   "roles": [
+    "Anonymous"
+   ],
+   "structure_fingerprint": "f138d0aaee",
+   "evidence": [
+    "EV-0020",
+    "EV-0158",
+    "EV-0185"
+   ]
+  },
+  {
+   "screen": "/applicant.html#signin-otp",
+   "name": "sign-in step 2 OTP",
+   "roles": [
+    "Anonymous"
+   ],
+   "structure_fingerprint": "2e9c1823d2",
+   "evidence": [
+    "EV-0032",
+    "EV-0202",
+    "EV-0207",
+    "EV-0215"
+   ]
+  },
+  {
+   "screen": "/applicant.html#step1",
+   "name": "wizard step 1 Personal & KYC",
+   "roles": [
+    "Applicant"
+   ],
+   "structure_fingerprint": "0c8f821922",
+   "evidence": [
+    "EV-0040",
+    "EV-0323",
+    "EV-0380",
+    "EV-0450"
+   ]
+  },
+  {
+   "screen": "/applicant.html#step2",
+   "name": "wizard step 2 Loan details",
+   "roles": [
+    "Applicant"
+   ],
+   "structure_fingerprint": "a8581b5841",
+   "evidence": [
+    "EV-0044",
+    "EV-0051"
+   ]
+  },
+  {
+   "screen": "/applicant.html#step3",
+   "name": "wizard step 3 Documents",
+   "roles": [
+    "Applicant"
+   ],
+   "structure_fingerprint": "a0fc8d161f",
+   "evidence": [
+    "EV-0057",
+    "EV-0067"
+   ]
+  },
+  {
+   "screen": "/applicant.html#step4",
+   "name": "wizard step 4 Review & submit",
+   "roles": [
+    "Applicant"
+   ],
+   "structure_fingerprint": "c4d9fbbe5f",
+   "evidence": [
+    "EV-0110",
+    "EV-0111",
+    "EV-0113"
+   ]
+  },
+  {
+   "screen": "/applicant.html#status",
+   "name": "application status/tracker",
+   "roles": [
+    "Applicant"
+   ],
+   "structure_fingerprint": "1a39007f41",
+   "evidence": [
+    "EV-0114"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "signin-mobile",
+   "action": "fill mobile empty/short/letters/space/leading0 then Send OTP",
+   "outcome": {
+    "messages": [
+     "Enter a valid 10-digit mobile number"
+    ],
+    "next": "signin-mobile"
+   },
+   "evidence_id": "EV-0158",
+   "charter_id": "CH-03"
+  },
+  {
+   "from": "signin-mobile",
+   "action": "fill 11 digits (truncated by maxlength to 9876543210) then Send OTP",
+   "outcome": {
+    "messages": [
+     "OTP sent to +91 9876543210"
+    ],
+    "next": "signin-otp"
+   },
+   "evidence_id": "EV-0186",
+   "charter_id": "CH-03"
+  },
+  {
+   "from": "signin-otp",
+   "action": "wrong/empty OTP x3",
+   "outcome": {
+    "messages": [
+     "Incorrect OTP (2 attempts left)",
+     "Incorrect OTP (1 attempt left)",
+     "Too many attempts. Try again after 15 minutes."
+    ]
+   },
+   "evidence_id": "EV-0207",
+   "charter_id": "CH-03"
+  },
+  {
+   "from": "signin-otp",
+   "action": "Resend OTP while locked, then correct OTP",
+   "outcome": {
+    "messages": [
+     "OTP sent to +91 9876543210"
+    ],
+    "next": "step1"
+   },
+   "evidence_id": "EV-0223",
+   "charter_id": "CH-03",
+   "note": "replay not_reproducible (toast diff only), unverified"
+  },
+  {
+   "from": "step1",
+   "action": "name empty + Continue",
+   "outcome": {
+    "messages": [
+     "Enter your name as it appears on your PAN"
+    ]
+   },
+   "evidence_id": "EV-0323",
+   "charter_id": "CH-04"
+  },
+  {
+   "from": "step1",
+   "action": "name Priya123 + Continue",
+   "outcome": {
+    "messages": [],
+    "next": "step2"
+   },
+   "evidence_id": "EV-0337",
+   "charter_id": "CH-04"
+  },
+  {
+   "from": "step1",
+   "action": "dob 2005-12-05 + Continue",
+   "outcome": {
+    "messages": [
+     "Applicants must be between 21 and 60 years old"
+    ]
+   },
+   "evidence_id": "EV-0380",
+   "charter_id": "CH-04"
+  },
+  {
+   "from": "step1",
+   "action": "dob 2005-12-04 / 1966-12-04 / 1966-12-03 + Continue",
+   "outcome": {
+    "next": "step2"
+   },
+   "evidence_id": "EV-0359,EV-0412,EV-0427",
+   "charter_id": "CH-04"
+  },
+  {
+   "from": "step1",
+   "action": "dob 1965-12-04 + Continue",
+   "outcome": {
+    "messages": [
+     "Applicants must be between 21 and 60 years old"
+    ]
+   },
+   "evidence_id": "EV-0450",
+   "charter_id": "CH-04"
+  },
+  {
+   "from": "step2",
+   "action": "amount 1500000",
+   "outcome": {
+    "messages": [
+     "Unlikely to be approved at this amount",
+     "EMIs would exceed 60% of your income. You can still submit."
+    ]
+   },
+   "evidence_id": "EV-0051",
+   "charter_id": "CH-01"
+  },
+  {
+   "from": "step3",
+   "action": "Continue with missing docs",
+   "outcome": {
+    "messages": [
+     "Upload all required documents to continue."
+    ]
+   },
+   "evidence_id": "EV-0067",
+   "charter_id": "CH-01"
+  },
+  {
+   "from": "step4",
+   "action": "Submit consent unchecked",
+   "outcome": {
+    "messages": [],
+    "next": "step4"
+   },
+   "evidence_id": "EV-0111",
+   "charter_id": "CH-01"
+  },
+  {
+   "from": "step4",
+   "action": "Submit consent checked",
+   "outcome": {
+    "messages": [
+     "Application submitted — reference LN-2026-000128 sent by SMS and email"
+    ],
+    "next": "status"
+   },
+   "evidence_id": "EV-0113",
+   "charter_id": "CH-01"
+  }
+ ]
+}

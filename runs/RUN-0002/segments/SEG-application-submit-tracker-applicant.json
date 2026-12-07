@@ -1,0 +1,196 @@
+{
+  "segment_id": "SEG-application-submit-tracker-applicant",
+  "segment": "SEG-application-submit-tracker-applicant",
+  "role": "Applicant",
+  "edges": [
+    {
+      "action": "step3 Continue with missing docs",
+      "outcome": "'Upload all required documents to continue.'",
+      "evidence": "EV-0125,EV-0130",
+      "charter_id": "CH-06"
+    },
+    {
+      "action": "step3 Upload click",
+      "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+      "evidence": "EV-0127",
+      "charter_id": "CH-06"
+    },
+    {
+      "action": "step4 submit without consent",
+      "outcome": "no message, stays on step4",
+      "evidence": "EV-0146",
+      "charter_id": "CH-06"
+    },
+    {
+      "action": "step4 consent + click_twice Submit",
+      "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+      "evidence": "EV-0148",
+      "charter_id": "CH-06"
+    },
+    {
+      "action": "status refresh/back/nav",
+      "outcome": "status page persists",
+      "evidence": "EV-0152,EV-0155",
+      "charter_id": "CH-06"
+    }
+  ],
+  "batch": "A2",
+  "evidence": [
+    "EV-0125",
+    "EV-0130",
+    "EV-0127",
+    "EV-0146",
+    "EV-0148",
+    "EV-0152",
+    "EV-0155"
+  ],
+  "batches": [
+    "A2"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-application-submit-tracker-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step3 Continue with missing docs",
+          "outcome": "'Upload all required documents to continue.'",
+          "evidence": "EV-0125,EV-0130",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step3 Upload click",
+          "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+          "evidence": "EV-0127",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 submit without consent",
+          "outcome": "no message, stays on step4",
+          "evidence": "EV-0146",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 consent + click_twice Submit",
+          "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+          "evidence": "EV-0148",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "status refresh/back/nav",
+          "outcome": "status page persists",
+          "evidence": "EV-0152,EV-0155",
+          "charter_id": "CH-06"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-application-submit-tracker-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step3 Continue with missing docs",
+          "outcome": "'Upload all required documents to continue.'",
+          "evidence": "EV-0125,EV-0130",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step3 Upload click",
+          "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+          "evidence": "EV-0127",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 submit without consent",
+          "outcome": "no message, stays on step4",
+          "evidence": "EV-0146",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 consent + click_twice Submit",
+          "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+          "evidence": "EV-0148",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "status refresh/back/nav",
+          "outcome": "status page persists",
+          "evidence": "EV-0152,EV-0155",
+          "charter_id": "CH-06"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-application-submit-tracker-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step3 Continue with missing docs",
+          "outcome": "'Upload all required documents to continue.'",
+          "evidence": "EV-0125,EV-0130",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step3 Upload click",
+          "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+          "evidence": "EV-0127",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 submit without consent",
+          "outcome": "no message, stays on step4",
+          "evidence": "EV-0146",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 consent + click_twice Submit",
+          "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+          "evidence": "EV-0148",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "status refresh/back/nav",
+          "outcome": "status page persists",
+          "evidence": "EV-0152,EV-0155",
+          "charter_id": "CH-06"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-application-submit-tracker-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step3 Continue with missing docs",
+          "outcome": "'Upload all required documents to continue.'",
+          "evidence": "EV-0125,EV-0130",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step3 Upload click",
+          "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+          "evidence": "EV-0127",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 submit without consent",
+          "outcome": "no message, stays on step4",
+          "evidence": "EV-0146",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "step4 consent + click_twice Submit",
+          "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+          "evidence": "EV-0148",
+          "charter_id": "CH-06"
+        },
+        {
+          "action": "status refresh/back/nav",
+          "outcome": "status page persists",
+          "evidence": "EV-0152,EV-0155",
+          "charter_id": "CH-06"
+        }
+      ]
+    }
+  ]
+}

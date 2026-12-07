@@ -1,0 +1,1438 @@
+[
+  {
+    "nfr_id": "NFR-0001",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "ttfb",
+    "category": "performance",
+    "values": {
+      "runs": [
+        160
+      ],
+      "median": 160,
+      "p95": 160,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0002",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "dom_content_loaded",
+    "category": "performance",
+    "values": {
+      "runs": [
+        1006
+      ],
+      "median": 1006,
+      "p95": 1006,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0003",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "load",
+    "category": "performance",
+    "values": {
+      "runs": [
+        2116
+      ],
+      "median": 2116,
+      "p95": 2116,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0004",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "lcp",
+    "category": "performance",
+    "values": {
+      "runs": [
+        1028
+      ],
+      "median": 1028,
+      "p95": 1028,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0005",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "cls",
+    "category": "performance",
+    "values": {
+      "runs": [
+        0
+      ],
+      "median": 0,
+      "p95": 0,
+      "unit": "score"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0006",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "page_weight",
+    "category": "performance",
+    "values": {
+      "runs": [
+        15293
+      ],
+      "median": 15293,
+      "p95": 15293,
+      "unit": "bytes"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0007",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "request_count",
+    "category": "performance",
+    "values": {
+      "runs": [
+        5
+      ],
+      "median": 5,
+      "p95": 5,
+      "unit": "requests"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0008",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "https",
+    "category": "security",
+    "values": {
+      "document_protocol": "https",
+      "http_app_requests": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0009",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "mixed_content",
+    "category": "security",
+    "values": {
+      "page_is_https": true,
+      "http_subresources": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0010",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "strict-transport-security",
+      "present": true,
+      "value": "max-age=31556952"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0011",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "content-security-policy",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0012",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "x-content-type-options",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0013",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "x-frame-options",
+      "present": false,
+      "value": null,
+      "frame_ancestors_in_csp": false
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0014",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "referrer-policy",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0015",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "sensitive_data_in_url",
+    "category": "security",
+    "values": {
+      "found": false,
+      "query_keys": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0016",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "console_error",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "errors": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0017",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "failed_requests",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "requests": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0018",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "axe",
+    "category": "accessibility",
+    "values": {
+      "violations": [
+        {
+          "rule": "label",
+          "impact": "critical",
+          "wcag": "wcag2a,wcag412",
+          "help": "Form elements must have labels",
+          "selector": "#mobileRO",
+          "nodes": 1,
+          "selectors": [
+            "#mobileRO"
+          ]
+        }
+      ],
+      "rules_run": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa"
+      ],
+      "axe_version": "4.14.1"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0019",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 375,
+      "client_width": 375,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0893_375.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "375x812",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0020",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 768,
+      "client_width": 768,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0893_768.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "768x1024",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0021",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0893_1440.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1440x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0022",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "broken_images",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "images": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0023",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-11",
+    "screen": "/applicant.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/applicant.html",
+    "state": "initial",
+    "role": "Applicant",
+    "scope": "page",
+    "auto": true,
+    "check": "verbose_error",
+    "category": "security",
+    "values": {
+      "found": false,
+      "excerpt": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:15:20.992Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0893"
+  },
+  {
+    "nfr_id": "NFR-0024",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "ttfb",
+    "category": "performance",
+    "values": {
+      "runs": [
+        511
+      ],
+      "median": 511,
+      "p95": 511,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0025",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "dom_content_loaded",
+    "category": "performance",
+    "values": {
+      "runs": [
+        1309
+      ],
+      "median": 1309,
+      "p95": 1309,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0026",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "load",
+    "category": "performance",
+    "values": {
+      "runs": [
+        2170
+      ],
+      "median": 2170,
+      "p95": 2170,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0027",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "lcp",
+    "category": "performance",
+    "values": {
+      "runs": [
+        1332
+      ],
+      "median": 1332,
+      "p95": 1332,
+      "unit": "ms"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0028",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "cls",
+    "category": "performance",
+    "values": {
+      "runs": [
+        0
+      ],
+      "median": 0,
+      "p95": 0,
+      "unit": "score"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0029",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "page_weight",
+    "category": "performance",
+    "values": {
+      "runs": [
+        13062
+      ],
+      "median": 13062,
+      "p95": 13062,
+      "unit": "bytes"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0030",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "request_count",
+    "category": "performance",
+    "values": {
+      "runs": [
+        5
+      ],
+      "median": 5,
+      "p95": 5,
+      "unit": "requests"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0031",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "https",
+    "category": "security",
+    "values": {
+      "document_protocol": "https",
+      "http_app_requests": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0032",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "mixed_content",
+    "category": "security",
+    "values": {
+      "page_is_https": true,
+      "http_subresources": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0033",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "strict-transport-security",
+      "present": true,
+      "value": "max-age=31556952"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0034",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "content-security-policy",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0035",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "x-content-type-options",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0036",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "x-frame-options",
+      "present": false,
+      "value": null,
+      "frame_ancestors_in_csp": false
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0037",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "security_header",
+    "category": "security",
+    "values": {
+      "header": "referrer-policy",
+      "present": false,
+      "value": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935",
+    "document_status": 200
+  },
+  {
+    "nfr_id": "NFR-0038",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "sensitive_data_in_url",
+    "category": "security",
+    "values": {
+      "found": false,
+      "query_keys": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0039",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "console_error",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "errors": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0040",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "failed_requests",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "requests": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "cold",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0041",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "axe",
+    "category": "accessibility",
+    "values": {
+      "violations": [],
+      "rules_run": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa"
+      ],
+      "axe_version": "4.14.1"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0042",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 375,
+      "client_width": 375,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0935_375.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "375x812",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0043",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 768,
+      "client_width": 768,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0935_768.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "768x1024",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0044",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "viewport_overflow",
+    "category": "responsiveness",
+    "values": {
+      "overflow": false,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "overflowing_elements": [],
+      "screenshot": "evidence/nfr/EV-0935_1440.png"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1440x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0045",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "password_autocomplete",
+    "category": "security",
+    "values": {
+      "field": "pwd",
+      "autocomplete": "current-password"
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0046",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "broken_images",
+    "category": "reliability",
+    "values": {
+      "count": 0,
+      "images": []
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  },
+  {
+    "nfr_id": "NFR-0047",
+    "run_id": "RUN-0002",
+    "charter_id": "CH-14",
+    "screen": "/officer.html",
+    "url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/officer.html",
+    "state": "initial",
+    "role": "Anonymous",
+    "scope": "page",
+    "auto": true,
+    "check": "verbose_error",
+    "category": "security",
+    "values": {
+      "found": false,
+      "excerpt": null
+    },
+    "related_threshold": null,
+    "cold_or_warm": "n/a",
+    "environment": {
+      "env": "test",
+      "browser": "chrome 158.0.8127.108",
+      "viewport": "1280x900",
+      "network": "unthrottled (no network emulation)",
+      "timestamp": "2026-12-07T07:18:48.328Z"
+    },
+    "contaminated": false,
+    "evidence_id": "EV-0935"
+  }
+]

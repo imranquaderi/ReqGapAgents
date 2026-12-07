@@ -1,0 +1,482 @@
+=== page 1 ===
+BUSINESS REQUIREMENTS
+DOCUMENT
+
+Loan Application & Approval System (LAAS)
+
+Digital Personal Loan Origination
+A centralized platform for customer applications, eligibility assessment, credit review and loan decisions.
+
+Document Information                                    Details
+Document Version                                        1.0
+Document Status                                         Draft – For Review
+Business Domain                                         Banking & Financial Services
+Business Type                                           Non-Banking Financial Company (NBFC)
+Product                                                 Unsecured Personal Loans
+Prepared By                                             Business Analysis Team
+Date                                                    03 December 2026
+
+Confidentiality: This document is a project-level business requirements draft prepared from publicly available case-study material. It
+is not a verified client-approved specification.
+
+Draft for review – Not a client-approved specification                                                       Page 1
+
+=== page 2 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                              Version 1.0 – Draft
+
+Document Control
+
+Version  Date         Author                            Description                                    Status
+1.0      03-Dec-2026  Business Analysis Team                                                           For Review
+                                                        Initial BRD draft based on the published LAAS
+                                                        case study.
+
+Table of Contents
+
+1. Executive Summary
+2. Business Background
+3. Business Objectives
+4. Project Scope
+5. Stakeholders
+6. User Roles
+7. Business Requirements
+8. Business Rules
+9. Business Process Flow
+10. Application Statuses
+11. Non-Functional Business Expectations
+12. External System Integrations
+13. Business Acceptance Criteria
+14. Assumptions and Dependencies
+15. Open Business Questions
+16. Document Approval
+Appendix A – Reference Material
+
+Draft for review – Not a client-approved specification                                                             Page 2
+
+=== page 3 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                        Version 1.0 – Draft
+
+1. Executive Summary
+
+The organization intends to develop a Digital Loan Application & Approval System (LAAS) to streamline and automate its
+personal loan origination process.
+
+The current process relies on branch visits, basic online forms, manual document verification, spreadsheets and email
+communication. This can result in longer processing times, inconsistent eligibility decisions, application drop-offs and limited
+auditability.
+
+The proposed system will provide a centralized digital platform through which customers can apply for personal loans, upload
+supporting documents and track application status. Internal users will review applications, evaluate eligibility, make lending
+decisions and manage exceptions.
+
+Configurable business rules will support automated eligibility checks and route applications to the appropriate approval
+authority.
+
+2. Business Background
+
+The NBFC currently processes personal loan applications through a partially manual workflow. The business has identified
+the following challenges:
+
+• Loan application processing takes approximately 5–7 working days.
+• Eligibility decisions may vary between credit officers.
+• Customers may abandon applications during paper-based document submission.
+• There is no centralized mechanism to track application progress.
+• Manual processing increases operational effort and the possibility of human error.
+• Audit records may be insufficient to establish a complete history of decisions and actions.
+
+3. Business Objectives
+
+ID     Business Objective                                    Success Criteria
+BO-01  Reduce loan processing time                           Automated decisions within 24 hours
+BO-02  Improve manual review efficiency                      Manual review completed within 3 working days
+BO-03  Standardize eligibility decisions                     All applications evaluated against configured business rules
+BO-04  Improve application completion                        At least 70% of started applications submitted
+BO-05  Improve transparency                                  Customers can track application status
+BO-06  Improve auditability                                  Application decisions and officer actions are traceable
+
+4. Project Scope
+
+4.1 In Scope
+
+• Customer registration and authentication
+• Digital personal loan application
+• Applicant personal and employment information capture
+• KYC information capture and verification
+• Loan amount and tenure selection
+• EMI calculation and eligibility pre-check
+• Supporting document upload
+• Automated credit evaluation
+• Manual credit officer review
+• Loan approval and rejection
+• Counter-offer management and additional document requests
+• Application status tracking and customer notifications
+• Business-rule and interest-rate configuration
+• Audit logging and reporting
+
+Draft for review – Not a client-approved specification                                                                     Page 3
+
+=== page 4 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                   Version 1.0 – Draft
+
+4.2 Out of Scope
+
+• Actual loan disbursement
+• Loan repayment collection
+• Home, vehicle and gold loan processing
+• Co-applicant and guarantor management
+• Development of an independent credit bureau
+• Replacement of the existing Loan Management System
+
+5. Stakeholders          Responsibility
+                         Submit loan applications and track progress.
+  Stakeholder            Review applications and make lending decisions.
+  Applicant / Customer   Review high-value or escalated applications.
+  Credit Officer         Define and maintain credit eligibility rules.
+  Senior Credit Officer  Manage system configuration and user access.
+  Credit Risk Manager    Ensure regulatory, privacy and audit requirements are addressed.
+  System Administrator   Monitor business performance and operational efficiency.
+  Compliance Team        Develop, maintain and integrate the application.
+  Business Management
+  Technology Team
+
+6. User Roles            Key Responsibilities
+
+  Role                   Register and authenticate; submit applications; upload documents; track status; respond to
+  Applicant              information requests; view offers and decisions.
+  Credit Officer
+  Senior Credit Officer  Access assigned applications; review information and documents; view credit evaluation;
+  System Administrator   approve/reject within authority; request documents; issue counter-offers.
+  Credit Risk Manager
+                         Review applications exceeding standard approval limits; approve/reject high-value applications;
+                         review escalations.
+
+                         Manage users and roles; configure eligibility rules; maintain interest-rate grids and system settings.
+
+                         Define eligibility thresholds; maintain scoring parameters; review risk outcomes; manage
+                         business-rule versions.
+
+7. Business Requirements
+
+The following requirements describe the business capabilities expected from the proposed application. Priority is indicated as
+High or Medium.
+
+7.1 Customer Registration and Authentication
+
+Requirement ID Business Requirement                                                               Priority
+
+BR-001  The system shall allow customers to access the application using their registered mobile  High
+        number.
+
+BR-002  The system shall authenticate customers using an OTP-based verification mechanism.        High
+
+BR-003  The system shall prevent unauthorized access to customer information.                     High
+
+BR-004  The system shall allow authenticated customers to access their existing applications.     High
+
+Draft for review – Not a client-approved specification                                                                           Page 4
+
+=== page 5 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                       Version 1.0 – Draft
+
+7.2 Loan Application Management
+
+Requirement ID Business Requirement                                                                         Priority
+                                                                                                            High
+BR-005  The system shall allow customers to initiate a new personal loan application.                       High
+
+BR-006  The system shall capture applicant personal information, including name, date of birth, mobile      High
+        number and address.                                                                                 High
+                                                                                                            High
+BR-007  The system shall capture employment details and monthly income information.
+                                                                                                            High
+BR-008  The system shall allow customers to select the requested loan amount and repayment tenure.          High
+
+BR-009  The system shall calculate the proposed monthly EMI based on loan amount, interest rate and
+        tenure.
+
+BR-010  The system shall allow customers to review their application information before submission.
+
+BR-011  The system shall provide an eligibility pre-check before final submission.
+
+7.3 KYC and Document Management
+
+Requirement ID Business Requirement                                                                         Priority
+                                                                                                            High
+BR-012  The system shall capture PAN information for identity verification.                                 High
+                                                                                                            High
+BR-013  The system shall support identity verification using the configured identity verification service.
+                                                                                                            High
+BR-014  The system shall validate whether the applicant's PAN details match the submitted identity          High
+        information.                                                                                        High
+
+BR-015  The system shall allow applicants to upload supporting documents.
+
+BR-016  The system shall allow credit officers to review submitted documents.
+
+BR-017  The system shall allow credit officers to request additional documents when required.
+
+7.4 Credit Evaluation and Eligibility
+
+Requirement ID Business Requirement                                                                         Priority
+                                                                                                            High
+BR-018  The system shall evaluate applicant eligibility using configurable business rules.                  High
+
+BR-019  The system shall retrieve the applicant's credit bureau score through the configured integration    High
+        interface.                                                                                          High
+                                                                                                            High
+BR-020  The system shall calculate the applicant's Fixed Obligation to Income Ratio (FOIR).                 High
+                                                                                                            High
+BR-021  The system shall evaluate the applicant's age, income, credit score and repayment capacity.         High
+                                                                                                            High
+BR-022  The system shall identify applicants with recent defaults or write-offs.
+                                                                                                            High
+BR-023  The system shall identify applicants appearing on the internal negative list.
+
+BR-024  The system shall calculate a credit risk score and assign an appropriate risk grade.
+
+BR-025  The system shall automatically reject applications that fail mandatory eligibility rules.
+
+BR-026  The system shall automatically approve applications that satisfy all straight-through processing
+        criteria.
+
+BR-027  Applications requiring additional assessment shall be routed to the appropriate credit officer
+        queue.
+
+Draft for review – Not a client-approved specification                                                                Page 5
+
+=== page 6 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                    Version 1.0 – Draft
+
+7.5 Credit Officer Management
+
+Requirement ID Business Requirement                                                                      Priority
+                                                                                                         High
+BR-028  The system shall provide credit officers with a centralized application review queue.            High
+
+BR-029  Credit officers shall be able to view applicant information, submitted documents and credit      High
+        evaluation results.                                                                              High
+                                                                                                         Medium
+BR-030  Credit officers shall be able to approve eligible applications within their approval authority.  High
+                                                                                                         High
+BR-031  Credit officers shall be able to reject applications with an appropriate rejection reason.
+                                                                                                         Priority
+BR-032  Credit officers shall be able to issue counter-offers with revised loan terms.                   High
+                                                                                                         High
+BR-033  Credit officers shall be able to request additional information or documents from applicants.    High
+                                                                                                         High
+BR-034  Applications exceeding the officer's approval authority shall be escalated to a senior credit
+        officer.                                                                                         Priority
+                                                                                                         High
+7.6 Application Tracking and Notifications                                                               High
+                                                                                                         High
+Requirement ID Business Requirement                                                                      High
+                                                                                                         Medium
+BR-035  Customers shall be able to track the current status of their loan applications.
+
+BR-036  The system shall update application status following important processing events.
+
+BR-037  Customers shall be notified when additional documents or information are required.
+
+BR-038  Customers shall be notified when their applications are approved or rejected.
+
+7.7 Administration and Audit
+
+Requirement ID Business Requirement
+
+BR-039  Authorized administrators shall be able to configure credit eligibility rules.
+
+BR-040  Authorized administrators shall be able to maintain interest rate grids.
+
+BR-041  The system shall maintain version history for configured business rules.
+
+BR-042  The system shall record important application and credit officer activities in an audit log.
+
+BR-043  Authorized users shall be able to access application and operational reports.
+
+8. Business Rules
+
+The thresholds below are illustrative values stated in the source project's version 1.0 business rules. They must be confirmed by the
+business before production use.
+
+Draft for review – Not a client-approved specification                                                             Page 6
+
+=== page 7 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                              Version 1.0 – Draft
+
+8.1 Mandatory Eligibility Rules
+
+Rule ID      Business Rule                                                                Expected Outcome
+                                                                                          Reject if not satisfied
+BR-H01       Applicant age must be between 21 and 60 years.                               Reject if not satisfied
+
+BR-H02       Minimum monthly income: s20,000 for salaried applicants and s30,000 for      Reject if not satisfied
+             self-employed applicants.                                                    Reject if not satisfied
+                                                                                          Reject if not satisfied
+BR-H03       Credit bureau score must be at least 650.                                    Reject if not satisfied
+                                                                                          Reject if not satisfied
+BR-H04       No active default or write-off within the previous 24 months.                Reject if not satisfied
+
+BR-H05       PAN must be verified and applicant name must match.
+
+BR-H06       Identity verification must be successful.
+
+BR-H07       Post-loan FOIR must not exceed 60%.
+
+BR-H08       Applicant must not appear on the internal negative list.
+
+8.2 Credit Risk Assessment
+
+The system shall calculate a risk score using credit bureau score, FOIR, employment type and stability, and loan-to-income
+ratio. The applicant shall be assigned a risk grade as follows:
+
+Total Score                                                  Risk Grade
+
+85–100                                                       A
+
+70–84                                                        B
+
+55–69                                                        C
+
+Below 55                                                     D
+
+8.3 Loan Decision Rules                                                                   Expected Decision
+                                                                                          Automatic rejection
+  Condition                                                                               Automatic approval
+  Any mandatory eligibility rule fails                                                    Manual credit review
+  All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000
+  All mandatory rules pass; Grade A or B; loan amount ≤s5,00,000, but automatic approval  Senior credit review
+  criteria are not met                                                                    Manual review with high-risk flag
+  All mandatory rules pass; loan amount exceeds s5,00,000
+  All mandatory rules pass; Grade C or D
+
+9. Business Process Flow
+
+1. Customer accesses the loan application portal.
+2. Customer authenticates using mobile number and OTP.
+3. Customer enters personal and employment information.
+4. Customer selects loan amount and tenure; system calculates proposed EMI.
+5. Customer completes KYC information and uploads supporting documents.
+6. Customer reviews and submits the application.
+7. System validates submitted information and retrieves credit bureau information through the configured interface.
+8. System evaluates mandatory eligibility rules, calculates credit score and assigns a risk grade.
+9. System determines the outcome: automatic approval, automatic rejection or manual credit review.
+
+Draft for review – Not a client-approved specification                                                                       Page 7
+
+=== page 8 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                              Version 1.0 – Draft
+
+10. Credit officer reviews routed applications and may approve, reject, request documents or issue a counter-offer.
+11. Customer receives the decision and can track application status.
+12. Approved loan information is handed over to the existing Loan Management System.
+13. Relevant activities are recorded in the audit log.
+
+10. Application Statuses
+
+Status                               Description
+Draft                                Application initiated but not submitted.
+Submitted                            Application successfully submitted.
+Under Verification                   KYC and supporting information are being verified.
+Under Credit Review                  Application is awaiting credit assessment.
+Additional Documents Required        Further information is required.
+Approved                             Loan application approved.
+Rejected                             Loan application rejected.
+Counter-Offer Issued                 Revised loan terms offered to applicant.
+
+11. Non-Functional Business Expectations
+
+Category         Business Expectation
+Security         Customer financial and personal information must be protected against unauthorized access.
+Performance      The application should provide a responsive experience during application submission and review.
+Availability     The application should remain accessible during defined business operating hours.
+Auditability     Important decisions and user activities must be traceable.
+Scalability      The system should support increasing application volumes.
+Usability        The customer portal should be simple and accessible across desktop and mobile devices.
+Maintainability  Business rules and interest rates should be configurable without application code changes.
+Data Integrity   Customer information and application records must remain consistent across the system.
+
+12. External System Integrations
+
+Integration                                             Business Purpose
+KYC / Identity Verification Service                     Verify applicant identity and PAN information.
+Credit Bureau                                           Retrieve credit score and credit history.
+Notification Service                                    Send OTPs and application status notifications.
+Existing Loan Management System                         Transfer approved loan information.
+Document Storage Service                                Store and retrieve uploaded supporting documents.
+
+The exact providers, technical interfaces and integration mechanisms will be finalized during solution design.
+
+13. Business Acceptance Criteria
+
+AC-01. Customers can successfully authenticate and submit personal loan applications.
+
+Draft for review – Not a client-approved specification                                                               Page 8
+
+=== page 9 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                                                           Version 1.0 – Draft
+
+AC-02. Customers can provide all mandatory personal, employment and loan information.
+AC-03. The system correctly calculates EMI and FOIR based on the defined formulas.
+AC-04. The system validates applicants against all mandatory eligibility rules.
+AC-05. The system correctly calculates credit risk scores and assigns risk grades.
+AC-06. Applications meeting automatic approval criteria are routed for automatic approval.
+AC-07. Applications failing mandatory eligibility rules are automatically rejected.
+AC-08. Applications requiring manual assessment are routed to the appropriate credit officer.
+AC-09. Credit officers can approve, reject, request documents and issue counter-offers.
+AC-10. Customers can track their application status.
+AC-11. Relevant application decisions and officer activities are recorded in the audit log.
+AC-12. Approved loan information can be transferred to the existing Loan Management System through the agreed
+integration.
+
+14. Assumptions and Dependencies
+
+• The NBFC will provide access to the required external KYC and credit bureau services.
+• The existing Loan Management System will expose an interface for approved loan handoff.
+• The organization will provide the final credit eligibility rules and approval hierarchy.
+• The Credit Risk Manager will own the business rules and their configuration.
+• Customers will have access to a registered mobile number for OTP authentication.
+• Required document types and verification procedures will be defined by the business.
+• The organization will define applicable data retention, privacy and regulatory requirements.
+
+15. Open Business Questions
+
+ID     Business Question                                                               Responsible Stakeholder
+OQ-01  What is the maximum and minimum permissible loan amount?                        Business Management
+OQ-02  What are the final interest rates for each loan tenure and risk category?       Credit Risk Manager
+OQ-03  What should happen when credit bureau information cannot be retrieved?          Credit Risk Manager
+OQ-04  Can customers edit submitted applications?                                      Product Owner
+OQ-05  What is the expiry period for an application awaiting additional documents?     Business Management
+OQ-06  What are the exact approval limits for each credit officer role?                Credit Management
+OQ-07  What notification channels should be supported?                                 Product Owner
+OQ-08  What are the document retention and deletion policies?                          Compliance Team
+OQ-09  What should happen when an applicant declines a counter-offer?                  Business Management
+OQ-10  What are the retry and exception-handling rules for external service failures?  Technology Team
+
+Draft for review – Not a client-approved specification                                                          Page 9
+
+=== page 10 ===
+LAAS | BUSINESS REQUIREMENTS DOCUMENT                                          Version 1.0 – Draft
+
+16. Document Approval
+
+Role                                                    Name  Approval Status
+Business Sponsor                                        TBD   Pending
+Product Owner                                           TBD   Pending
+Credit Risk Manager                                     TBD   Pending
+Compliance Representative                               TBD   Pending
+Technology Lead                                         TBD   Pending
+
+Appendix A – Reference Material
+
+This BRD has been prepared using the publicly available Loan Application & Approval System case study and its supporting
+project documentation.
+• Live application: Loan Application & Approval System
+• Functional Requirements Document: FRD
+• Business Rules: Business Rules
+• User Stories: User Stories
+
+Document note: This is a client-style BRD draft derived from public case-study material. It should be reviewed and approved by the
+relevant business stakeholders before being treated as an authoritative baseline. Illustrative thresholds and assumptions must be
+validated.
+
+Draft for review – Not a client-approved specification                         Page 10

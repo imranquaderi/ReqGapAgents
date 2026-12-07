@@ -1,0 +1,287 @@
+{
+  "segment_id": "SEG-eligibility-decision-applicant",
+  "segment": "SEG-eligibility-decision-applicant",
+  "role": "Applicant",
+  "edges": [
+    {
+      "action": "step1 DOB 2005-12-05 Continue",
+      "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+      "evidence": "EV-0216",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "step1 DOB 1965-12-04 Continue",
+      "outcome": "same message",
+      "evidence": "EV-0257",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+      "outcome": "Approved",
+      "evidence": "EV-0225..0248; EV-0261..0280; EV-0872..0890",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "amount 505000",
+      "outcome": "In progress, officer review",
+      "evidence": "EV-0366..0388",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "amount 500000",
+      "outcome": "Approved",
+      "evidence": "EV-0852..0870",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "amount 1500000 FOIR 70%",
+      "outcome": "rejected: Existing obligations too high for this loan",
+      "evidence": "EV-0307..0334",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+      "outcome": "19999 rejected Income below minimum; 20000 In progress",
+      "evidence": "EV-0686..0711; EV-0400..0441",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "SelfEmployed income 29999 vs 30000",
+      "outcome": "29999 rejected Income below minimum; 30000 In progress",
+      "evidence": "EV-0829..0850; EV-0783..0804",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "SelfEmployed 80000 amt300000",
+      "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+      "evidence": "EV-0483..0504",
+      "charter_id": "CH-10"
+    },
+    {
+      "action": "Salaried 50000 emi0 amt300000",
+      "outcome": "In progress",
+      "evidence": "EV-0589..0621",
+      "charter_id": "CH-10"
+    }
+  ],
+  "batch": "A2",
+  "evidence": [
+    "EV-0216",
+    "EV-0257",
+    "EV-0225",
+    "EV-0261",
+    "EV-0872",
+    "EV-0366",
+    "EV-0852",
+    "EV-0307",
+    "EV-0686",
+    "EV-0400",
+    "EV-0829",
+    "EV-0783",
+    "EV-0483",
+    "EV-0589"
+  ],
+  "batches": [
+    "A2"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-eligibility-decision-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step1 DOB 2005-12-05 Continue",
+          "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+          "evidence": "EV-0216",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "step1 DOB 1965-12-04 Continue",
+          "outcome": "same message",
+          "evidence": "EV-0257",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+          "outcome": "Approved",
+          "evidence": "EV-0225..0248; EV-0261..0280; EV-0872..0890",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 505000",
+          "outcome": "In progress, officer review",
+          "evidence": "EV-0366..0388",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 500000",
+          "outcome": "Approved",
+          "evidence": "EV-0852..0870",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 1500000 FOIR 70%",
+          "outcome": "rejected: Existing obligations too high for this loan",
+          "evidence": "EV-0307..0334",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+          "outcome": "19999 rejected Income below minimum; 20000 In progress",
+          "evidence": "EV-0686..0711; EV-0400..0441",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed income 29999 vs 30000",
+          "outcome": "29999 rejected Income below minimum; 30000 In progress",
+          "evidence": "EV-0829..0850; EV-0783..0804",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed 80000 amt300000",
+          "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+          "evidence": "EV-0483..0504",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried 50000 emi0 amt300000",
+          "outcome": "In progress",
+          "evidence": "EV-0589..0621",
+          "charter_id": "CH-10"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-eligibility-decision-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step1 DOB 2005-12-05 Continue",
+          "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+          "evidence": "EV-0216",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "step1 DOB 1965-12-04 Continue",
+          "outcome": "same message",
+          "evidence": "EV-0257",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+          "outcome": "Approved",
+          "evidence": "EV-0225..0248; EV-0261..0280; EV-0872..0890",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 505000",
+          "outcome": "In progress, officer review",
+          "evidence": "EV-0366..0388",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 500000",
+          "outcome": "Approved",
+          "evidence": "EV-0852..0870",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 1500000 FOIR 70%",
+          "outcome": "rejected: Existing obligations too high for this loan",
+          "evidence": "EV-0307..0334",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+          "outcome": "19999 rejected Income below minimum; 20000 In progress",
+          "evidence": "EV-0686..0711; EV-0400..0441",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed income 29999 vs 30000",
+          "outcome": "29999 rejected Income below minimum; 30000 In progress",
+          "evidence": "EV-0829..0850; EV-0783..0804",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed 80000 amt300000",
+          "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+          "evidence": "EV-0483..0504",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried 50000 emi0 amt300000",
+          "outcome": "In progress",
+          "evidence": "EV-0589..0621",
+          "charter_id": "CH-10"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-eligibility-decision-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step1 DOB 2005-12-05 Continue",
+          "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+          "evidence": "EV-0216",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "step1 DOB 1965-12-04 Continue",
+          "outcome": "same message",
+          "evidence": "EV-0257",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+          "outcome": "Approved",
+          "evidence": "EV-0225..0248; EV-0261..0280; EV-0872..0890",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 505000",
+          "outcome": "In progress, officer review",
+          "evidence": "EV-0366..0388",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 500000",
+          "outcome": "Approved",
+          "evidence": "EV-0852..0870",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "amount 1500000 FOIR 70%",
+          "outcome": "rejected: Existing obligations too high for this loan",
+          "evidence": "EV-0307..0334",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+          "outcome": "19999 rejected Income below minimum; 20000 In progress",
+          "evidence": "EV-0686..0711; EV-0400..0441",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed income 29999 vs 30000",
+          "outcome": "29999 rejected Income below minimum; 30000 In progress",
+          "evidence": "EV-0829..0850; EV-0783..0804",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "SelfEmployed 80000 amt300000",
+          "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+          "evidence": "EV-0483..0504",
+          "charter_id": "CH-10"
+        },
+        {
+          "action": "Salaried 50000 emi0 amt300000",
+          "outcome": "In progress",
+          "evidence": "EV-0589..0621",
+          "charter_id": "CH-10"
+        }
+      ]
+    }
+  ]
+}

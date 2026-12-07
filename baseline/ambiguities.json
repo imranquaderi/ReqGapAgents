@@ -1,0 +1,666 @@
+[
+  {
+    "amb_id": "AMB-60e9e328",
+    "type": "placeholder",
+    "quote": "The thresholds below are illustrative values stated in the source project's version 1.0 business rules. They must be confirmed by the business before production use.",
+    "req_ids": [
+      "BR-H01",
+      "BR-H02.1",
+      "BR-H02.2",
+      "BR-H03",
+      "BR-H04.1",
+      "BR-H04.2",
+      "BR-H05.1",
+      "BR-H05.2",
+      "BR-H06",
+      "BR-H07",
+      "BR-H08",
+      "BL-432851aee5",
+      "BL-eed6d362ea",
+      "BL-fcb6cd8dad",
+      "BL-ddc68090bf",
+      "BL-85149c3b75",
+      "BL-53399279af",
+      "BR-025",
+      "BL-bf7a15098c",
+      "BL-a50d555951",
+      "BL-ca408156bb",
+      "BL-3b7c696f54"
+    ],
+    "impact": "Every numeric threshold in section 8 (age, income, bureau score, FOIR, score bands, decision limits) is declared provisional; a mismatch with the app may reflect an unconfirmed value rather than a defect. Appendix A repeats: \"Illustrative thresholds and assumptions must be validated.\"",
+    "client_question": "Are the section 8 thresholds (BR-H01..BR-H08, risk bands, 8.3 decision limits) confirmed for this release, or should they be treated as provisional when comparing against the application?"
+  },
+  {
+    "amb_id": "AMB-d1fad8ea",
+    "type": "placeholder",
+    "quote": "Name TBD TBD TBD TBD TBD",
+    "req_ids": [],
+    "impact": "The whole BRD is \"Draft – For Review\" with all approvers TBD/Pending, so the baseline is not client-approved.",
+    "client_question": "Who will approve this BRD (Business Sponsor, Product Owner, Credit Risk Manager, Compliance, Technology Lead are TBD), and is v1.0 the version to test against?"
+  },
+  {
+    "amb_id": "AMB-e2dfd7b7",
+    "type": "missing_value",
+    "quote": "Minimum monthly income: s20,000 for salaried applicants and s30,000 for self-employed applicants.",
+    "req_ids": [
+      "BR-H02.1",
+      "BR-H02.2",
+      "BL-bf7a15098c",
+      "BL-a50d555951",
+      "BL-ca408156bb"
+    ],
+    "impact": "The amounts appear as \"s20,000\", \"s30,000\", \"s5,00,000\" in the extracted text: the currency symbol is not mapped to text in the PDF, so the currency/unit of every amount threshold is unconfirmed (recorded with unit null).",
+    "client_question": "Please confirm the currency of the amounts shown as \"s20,000\", \"s30,000\" and \"s5,00,000\" (sections 8.1 and 8.3) - is the symbol the Indian rupee (₹) and are the values 20,000 / 30,000 / 5,00,000 (= 500,000)?"
+  },
+  {
+    "amb_id": "AMB-c75ac310",
+    "type": "missing_value",
+    "quote": "Priority High High High High Medium",
+    "req_ids": [
+      "BR-028",
+      "BR-029.1",
+      "BR-029.2",
+      "BR-029.3",
+      "BR-030",
+      "BR-031.1",
+      "BR-031.2",
+      "BR-032",
+      "BR-033.1",
+      "BR-033.2",
+      "BR-034",
+      "BR-035",
+      "BR-036",
+      "BR-037",
+      "BR-038.1",
+      "BR-038.2",
+      "BR-039",
+      "BR-040",
+      "BR-041",
+      "BR-042.1",
+      "BR-042.2",
+      "BR-043.1",
+      "BR-043.2"
+    ],
+    "impact": "Extraction issue: on page 6 the Priority column is detached from the rows; two of the 16 requirements BR-028..BR-043 are Medium but which ones cannot be determined reliably, so priority was left null for all 16 (risk weighting and triage order depend on it).",
+    "client_question": "Which requirements in sections 7.5-7.7 (BR-028 to BR-043) have priority Medium? (Reading order suggests BR-032 and BR-043; visual position suggests BR-029 or BR-030.)"
+  },
+  {
+    "amb_id": "AMB-69d8ac0b",
+    "type": "boundary_unclear",
+    "quote": "Applicant age must be between 21 and 60 years.",
+    "req_ids": [
+      "BR-H01"
+    ],
+    "impact": "Boundary tests at exactly 21 and 60 cannot be judged: \"between\" does not say whether 21 and 60 are allowed, nor whether age is computed at application date or at loan maturity.",
+    "client_question": "Are applicants aged exactly 21 and exactly 60 eligible (inclusive range), and at which date is age calculated (application date, decision date, end of tenure)?"
+  },
+  {
+    "amb_id": "AMB-7a75251d",
+    "type": "boundary_unclear",
+    "quote": "85–100",
+    "req_ids": [
+      "BL-eed6d362ea",
+      "BL-fcb6cd8dad",
+      "BL-ddc68090bf",
+      "BL-85149c3b75",
+      "BL-53399279af"
+    ],
+    "impact": "Bands 85–100 / 70–84 / 55–69 / Below 55 leave gaps for non-integer scores (e.g. 84.5) and do not state the minimum score or whether band ends are inclusive.",
+    "client_question": "Is the total risk score always an integer from 0 to 100, and are the band end points inclusive (e.g. 84 = B, 85 = A)? How are fractional scores rounded?"
+  },
+  {
+    "amb_id": "AMB-b4a12f86",
+    "type": "boundary_unclear",
+    "quote": "No active default or write-off within the previous 24 months.",
+    "req_ids": [
+      "BR-H04.1",
+      "BR-H04.2",
+      "BR-022.1",
+      "BR-022.2"
+    ],
+    "impact": "\"Active\" and the 24-month window are not defined (measured from which date, inclusive or not), and BR-022 uses a different, vague word (\"recent\").",
+    "client_question": "What counts as an \"active\" default or write-off, from which date are the previous 24 months counted, and is \"recent\" in BR-022 the same 24-month window?"
+  },
+  {
+    "amb_id": "AMB-73743cfe",
+    "type": "boundary_unclear",
+    "quote": "Automated decisions within 24 hours Manual review completed within 3 working days",
+    "req_ids": [
+      "BO-01",
+      "BO-02"
+    ],
+    "impact": "Start/end events and the definition of \"working days\" are not given, so the 24-hour and 3-working-day targets cannot be measured.",
+    "client_question": "For BO-01/BO-02, from which event is the time measured (submission? routing to queue?) to which event (decision recorded?), and what calendar defines a working day?"
+  },
+  {
+    "amb_id": "AMB-fb3dfa4e",
+    "type": "contradiction",
+    "quote": "All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000 | All mandatory rules pass; Grade C or D",
+    "req_ids": [
+      "BL-bf7a15098c",
+      "BL-3b7c696f54"
+    ],
+    "impact": "The 8.3 conditions overlap: an applicant with credit score ≥750, FOIR ≤40%, amount ≤5,00,000 but risk grade C or D matches both \"Automatic approval\" and \"Manual review with high-risk flag\". No precedence is stated; the extractor does not pick one.",
+    "client_question": "In 8.3, if an application meets the automatic-approval condition (score ≥750, FOIR ≤40%, amount ≤5,00,000) but has risk grade C or D, is it automatically approved or sent to manual review with a high-risk flag?",
+    "sources": [
+      "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 2)",
+      "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 5)"
+    ]
+  },
+  {
+    "amb_id": "AMB-2772bcbf",
+    "type": "contradiction",
+    "quote": "All mandatory rules pass; loan amount exceeds s5,00,000 | All mandatory rules pass; Grade C or D",
+    "req_ids": [
+      "BL-ca408156bb",
+      "BL-3b7c696f54"
+    ],
+    "impact": "An application with loan amount above 5,00,000 and grade C or D matches both \"Senior credit review\" and \"Manual review with high-risk flag\"; no precedence stated.",
+    "client_question": "In 8.3, if the loan amount exceeds 5,00,000 and the risk grade is C or D, does the application go to senior credit review, manual review with a high-risk flag, or both?",
+    "sources": [
+      "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 4)",
+      "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 5)"
+    ]
+  },
+  {
+    "amb_id": "AMB-23e9568d",
+    "type": "undefined_term",
+    "quote": "All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000",
+    "req_ids": [
+      "BL-bf7a15098c",
+      "BR-021.3",
+      "BR-024.1"
+    ],
+    "impact": "\"Credit score\" is used for both the bureau score (BR-019, BR-H03 \"credit bureau score\") and the calculated score (process step 8 \"calculates credit score\", BR-024 \"credit risk score\", 0-100 bands). The ≥750 threshold is only meaningful for one of them.",
+    "client_question": "Does \"credit score ≥750\" in 8.3 (and \"credit score\" in BR-021 and process step 8) mean the credit bureau score or the internal credit risk score?"
+  },
+  {
+    "amb_id": "AMB-91dd8209",
+    "type": "undefined_term",
+    "quote": "Post-loan FOIR must not exceed 60%.",
+    "req_ids": [
+      "BR-020",
+      "BR-H07",
+      "BL-bf7a15098c",
+      "AC-03.2",
+      "BR-021.4"
+    ],
+    "impact": "FOIR is expanded (Fixed Obligation to Income Ratio) but its formula, which obligations count, and what \"post-loan\" adds (proposed EMI?) are not defined; \"repayment capacity\" (BR-021) is also undefined. Expected values cannot be computed for test cases.",
+    "client_question": "What is the exact FOIR formula (which fixed obligations, gross or net monthly income, is the proposed EMI included for \"post-loan\" FOIR), and is \"repayment capacity\" measured by FOIR?"
+  },
+  {
+    "amb_id": "AMB-bd0e94ea",
+    "type": "undefined_term",
+    "quote": "AC-03. The system correctly calculates EMI and FOIR based on the defined formulas.",
+    "req_ids": [
+      "BR-009",
+      "AC-03.1",
+      "AC-03.2"
+    ],
+    "impact": "AC-03 refers to \"the defined formulas\", but no EMI or FOIR formula is defined anywhere in the BRD, so \"correctly calculates\" has no oracle.",
+    "client_question": "Please provide the EMI formula (e.g. reducing-balance, rounding rules) and the FOIR formula referred to in AC-03 as \"the defined formulas\"."
+  },
+  {
+    "amb_id": "AMB-394294bc",
+    "type": "undefined_term",
+    "quote": "The system shall automatically approve applications that satisfy all straight-through processing criteria.",
+    "req_ids": [
+      "BR-026",
+      "BL-bf7a15098c",
+      "AC-06"
+    ],
+    "impact": "\"Straight-through processing criteria\" (BR-026) and \"automatic approval criteria\" (AC-06, 8.3) are not explicitly linked; it is not stated whether the STP criteria are exactly 8.3 row 2.",
+    "client_question": "Are the \"straight-through processing criteria\" in BR-026 exactly the 8.3 automatic-approval condition (all mandatory rules pass, credit score ≥750, FOIR ≤40%, amount ≤5,00,000), or are there more?"
+  },
+  {
+    "amb_id": "AMB-2d8b79bc",
+    "type": "missing_value",
+    "quote": "The system shall calculate a risk score using credit bureau score, FOIR, employment type and stability, and loan-to-income ratio.",
+    "req_ids": [
+      "BL-432851aee5",
+      "BR-024.1",
+      "AC-05.1",
+      "BL-c07a69e7f2"
+    ],
+    "impact": "Inputs are listed but no weights, scoring scale per factor or definitions of \"employment stability\" and \"loan-to-income ratio\" are given, so a correct risk score cannot be computed independently.",
+    "client_question": "What are the scoring weights/points for each risk factor, and how are \"employment stability\" and \"loan-to-income ratio\" defined?"
+  },
+  {
+    "amb_id": "AMB-39da3bb7",
+    "type": "missing_value",
+    "quote": "Business Question What is the maximum and minimum permissible loan amount?",
+    "req_ids": [
+      "BR-008.1",
+      "AC-02.3"
+    ],
+    "impact": "Open question OQ-01: no minimum/maximum loan amount, so amount validation and its error behavior cannot be checked.",
+    "client_question": "What are the minimum and maximum permissible loan amounts, and what should the customer see when outside them? (OQ-01)"
+  },
+  {
+    "amb_id": "AMB-8a1fd50c",
+    "type": "missing_value",
+    "quote": "The system shall allow customers to select the requested loan amount and repayment tenure.",
+    "req_ids": [
+      "BR-008.2"
+    ],
+    "impact": "No allowed tenure values or range are stated anywhere in the BRD.",
+    "client_question": "What repayment tenures are allowed (range or fixed options, in months)?"
+  },
+  {
+    "amb_id": "AMB-f832d356",
+    "type": "missing_value",
+    "quote": "What are the final interest rates for each loan tenure and risk category?",
+    "req_ids": [
+      "BR-009",
+      "BR-040",
+      "BL-e988f23b89.1",
+      "BL-8a4141191f.2"
+    ],
+    "impact": "Open question OQ-02: interest rates per tenure and risk category are not defined, so EMI values cannot be verified.",
+    "client_question": "What are the interest rates per tenure and risk category (the interest-rate grid), and which rate is used for the proposed EMI before the risk grade is known? (OQ-02)"
+  },
+  {
+    "amb_id": "AMB-9181239f",
+    "type": "missing_value",
+    "quote": "What are the exact approval limits for each credit officer role?",
+    "req_ids": [
+      "BR-030",
+      "BR-030.I1",
+      "BR-034",
+      "BL-4468860963",
+      "BL-ba5c131eb2.1",
+      "BL-ba5c131eb2.2",
+      "BL-ca408156bb"
+    ],
+    "impact": "Open question OQ-06: approval authority limits per role are not defined; \"standard approval limits\" and \"high-value applications\" (section 6) are undefined, and the relation to the 5,00,000 senior-review threshold in 8.3 is not stated.",
+    "client_question": "What are the approval limits for Credit Officer and Senior Credit Officer, and is \"high-value\"/\"exceeding standard approval limits\" the same as the 8.3 loan amount > 5,00,000? (OQ-06)"
+  },
+  {
+    "amb_id": "AMB-15cffd8e",
+    "type": "missing_error_behavior",
+    "quote": "What should happen when credit bureau information cannot be retrieved?",
+    "req_ids": [
+      "BR-019",
+      "BL-ee58cb010b"
+    ],
+    "impact": "Open question OQ-03: no behavior defined when the bureau call fails, so this error path has no expected result.",
+    "client_question": "What should happen when credit bureau information cannot be retrieved (manual review, retry, reject, keep pending)? (OQ-03)"
+  },
+  {
+    "amb_id": "AMB-d354c0fd",
+    "type": "missing_error_behavior",
+    "quote": "What are the retry and exception-handling rules for external service failures?",
+    "req_ids": [
+      "BR-013",
+      "BR-019",
+      "BL-64ac9e1715",
+      "BL-b2810e36cb",
+      "BL-7d69eae821.1",
+      "BL-7d69eae821.2",
+      "BL-afadf82212",
+      "BL-320c226df9.1"
+    ],
+    "impact": "Open question OQ-10: no retry/exception rules for KYC, bureau, notification, LMS or document storage failures.",
+    "client_question": "What are the retry and exception-handling rules (and user-facing messages) when an external service (KYC, bureau, notification, LMS, document storage) fails? (OQ-10)"
+  },
+  {
+    "amb_id": "AMB-f5ccc006",
+    "type": "missing_value",
+    "quote": "What is the expiry period for an application awaiting additional documents?",
+    "req_ids": [
+      "BR-017",
+      "BR-037",
+      "BL-e3422a86f1"
+    ],
+    "impact": "Open question OQ-05: no expiry period or expiry outcome/status for applications awaiting documents.",
+    "client_question": "How long can an application stay in \"Additional Documents Required\", and what happens (and which status applies) when it expires? (OQ-05)"
+  },
+  {
+    "amb_id": "AMB-ce87f08b",
+    "type": "missing_value",
+    "quote": "What notification channels should be supported?",
+    "req_ids": [
+      "BR-037",
+      "BR-038.1",
+      "BR-038.2",
+      "BL-7d69eae821.2",
+      "BL-7d69eae821.1"
+    ],
+    "impact": "Open question OQ-07: notification channels (SMS, email, in-app) are not defined, so notifications cannot be observed/verified.",
+    "client_question": "Which notification channels (SMS, email, in-app, other) are required for OTPs and status notifications? (OQ-07)"
+  },
+  {
+    "amb_id": "AMB-9327e3ea",
+    "type": "missing_error_behavior",
+    "quote": "What should happen when an applicant declines a counter-offer?",
+    "req_ids": [
+      "BR-032",
+      "BL-982474ba18.1",
+      "BL-e67c37ee2e"
+    ],
+    "impact": "Open question OQ-09: no outcome for a declined counter-offer, and the BRD defines no way to accept/decline and no status after \"Counter-Offer Issued\"; \"revised loan terms\" are not specified (amount, tenure, rate?).",
+    "client_question": "How does an applicant accept or decline a counter-offer, which loan terms can be revised, and what status/outcome follows acceptance or decline? (OQ-09)"
+  },
+  {
+    "amb_id": "AMB-baf0f2e7",
+    "type": "placeholder",
+    "quote": "Can customers edit submitted applications?",
+    "req_ids": [
+      "BR-010",
+      "BL-7f30e5afb5",
+      "AC-01.2"
+    ],
+    "impact": "Open question OQ-04: whether submitted applications are editable is undecided, so edit-after-submit behavior has no expected result.",
+    "client_question": "Can customers edit an application after submission (and in which statuses)? (OQ-04)"
+  },
+  {
+    "amb_id": "AMB-94cd6741",
+    "type": "placeholder",
+    "quote": "What are the document retention and deletion policies?",
+    "req_ids": [
+      "BR-015",
+      "BL-320c226df9.1"
+    ],
+    "impact": "Open question OQ-08 (and assumption \"The organization will define applicable data retention, privacy and regulatory requirements\"): no retention/deletion rules.",
+    "client_question": "What are the document retention and deletion rules? (OQ-08)"
+  },
+  {
+    "amb_id": "AMB-649b212c",
+    "type": "missing_value",
+    "quote": "Required document types and verification procedures will be defined by the business.",
+    "req_ids": [
+      "BR-015",
+      "BR-016",
+      "BR-017",
+      "BL-a57bdfab2b"
+    ],
+    "impact": "Which supporting documents are required, allowed file types/sizes, and how they are verified are deferred to the business; upload validation cannot be checked.",
+    "client_question": "Which supporting document types are required/allowed (with file formats and size limits), and what is the verification procedure?"
+  },
+  {
+    "amb_id": "AMB-b849b326",
+    "type": "missing_error_behavior",
+    "quote": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "req_ids": [
+      "BR-002",
+      "AC-01.1",
+      "BL-7d69eae821.1"
+    ],
+    "impact": "No OTP length, validity period, resend rules, attempt limit or behavior on wrong/expired OTP are stated.",
+    "client_question": "What are the OTP rules (length, validity, resend limit, maximum wrong attempts) and what happens on a wrong or expired OTP (message, lockout)?"
+  },
+  {
+    "amb_id": "AMB-82a9684a",
+    "type": "undefined_term",
+    "quote": "The system shall allow customers to access the application using their registered mobile number.",
+    "req_ids": [
+      "BR-001",
+      "BL-3c318c6d7c"
+    ],
+    "impact": "Section 4.1 lists \"Customer registration\" in scope and the role table says applicants \"Register\", but no requirement defines registration (what data, how a mobile number becomes \"registered\", behavior for an unregistered number).",
+    "client_question": "How does a customer register, and what happens when an unregistered mobile number is used to access the application?"
+  },
+  {
+    "amb_id": "AMB-68976a1c",
+    "type": "missing_value",
+    "quote": "AC-02. Customers can provide all mandatory personal, employment and loan information.",
+    "req_ids": [
+      "AC-02.1",
+      "AC-02.2",
+      "AC-02.3",
+      "BR-006.1",
+      "BR-006.2",
+      "BR-006.3",
+      "BR-006.4",
+      "BR-007.1",
+      "BR-007.2",
+      "BR-012"
+    ],
+    "impact": "Which fields are mandatory is never stated, and no formats or validation rules (PAN, mobile number, date of birth, income) are given, so field validation behavior cannot be classified as covered.",
+    "client_question": "Which personal, employment and loan fields are mandatory, and what format/validation rules and error messages apply (e.g. PAN format, 10-digit mobile, DOB)?"
+  },
+  {
+    "amb_id": "AMB-db67d908",
+    "type": "open_list",
+    "quote": "The system shall capture applicant personal information, including name, date of birth, mobile number and address.",
+    "req_ids": [
+      "BR-006.1",
+      "BR-006.2",
+      "BR-006.3",
+      "BR-006.4"
+    ],
+    "impact": "\"including\" leaves the list of personal information fields open; extra fields in the app cannot be classified as documented or not.",
+    "client_question": "Is the personal information limited to name, date of birth, mobile number and address, or are other fields required (e.g. email, gender, PAN)?"
+  },
+  {
+    "amb_id": "AMB-b9bf5d93",
+    "type": "undefined_term",
+    "quote": "The system shall capture employment details and monthly income information.",
+    "req_ids": [
+      "BR-007.1",
+      "BR-H02.1",
+      "BR-H02.2"
+    ],
+    "impact": "\"Employment details\" are undefined; only \"salaried\" and \"self-employed\" employment types appear (BR-H02) and no minimum income is defined for any other type.",
+    "client_question": "Which employment details are captured, which employment types are allowed, and what is the minimum income rule for types other than salaried and self-employed?"
+  },
+  {
+    "amb_id": "AMB-ada3b34b",
+    "type": "vague_term",
+    "quote": "Applications requiring additional assessment shall be routed to the appropriate credit officer queue.",
+    "req_ids": [
+      "BR-027",
+      "AC-08",
+      "BL-9e56039fe3"
+    ],
+    "impact": "\"Appropriate\" queue and \"requiring additional assessment\" are undefined, and BR-027 is passive (no stated actor); routing/assignment rules cannot be verified.",
+    "client_question": "How is the \"appropriate\" credit officer queue chosen (by amount, grade, region, round-robin?), and how are applications assigned to individual officers?"
+  },
+  {
+    "amb_id": "AMB-fdabf727",
+    "type": "vague_term",
+    "quote": "Credit officers shall be able to reject applications with an appropriate rejection reason.",
+    "req_ids": [
+      "BR-031.2"
+    ],
+    "impact": "\"Appropriate rejection reason\" - no list of reasons and no statement whether a reason is mandatory or free text.",
+    "client_question": "Is a rejection reason mandatory, and is it chosen from a predefined list (which values) or free text?"
+  },
+  {
+    "amb_id": "AMB-44c388fc",
+    "type": "vague_term",
+    "quote": "The system shall update application status following important processing events.",
+    "req_ids": [
+      "BR-036",
+      "BL-10390f6596"
+    ],
+    "impact": "\"Important processing events\" are not listed and no status transition rules are given (which event moves which status), so state transitions have no oracle; 8.3 outcomes such as senior credit review or high-risk flag have no matching status.",
+    "client_question": "Which events change the application status, and what are the allowed status transitions (including statuses for senior review, high-risk review, counter-offer accepted/declined, expired)?"
+  },
+  {
+    "amb_id": "AMB-bd1b577b",
+    "type": "vague_term",
+    "quote": "The system shall record important application and credit officer activities in an audit log.",
+    "req_ids": [
+      "BR-042.1",
+      "BR-042.2",
+      "BL-3c5257f0f5",
+      "AC-11.1",
+      "AC-11.2",
+      "BO-06"
+    ],
+    "impact": "\"Important\"/\"relevant\" activities and decisions are not listed, and the audit record content is not defined.",
+    "client_question": "Which application and user activities must be audited, and what must each audit entry contain (who, what, when, before/after values)?"
+  },
+  {
+    "amb_id": "AMB-65b7d136",
+    "type": "undefined_term",
+    "quote": "Applicant must not appear on the internal negative list.",
+    "req_ids": [
+      "BR-H08",
+      "BR-023"
+    ],
+    "impact": "The internal negative list (source, matching keys, maintenance) is not defined.",
+    "client_question": "What is the internal negative list, who maintains it, and on which applicant attributes is the match made (PAN, name, mobile)?"
+  },
+  {
+    "amb_id": "AMB-9ac479bd",
+    "type": "undefined_term",
+    "quote": "PAN must be verified and applicant name must match.",
+    "req_ids": [
+      "BR-H05.1",
+      "BR-H05.2",
+      "BR-014"
+    ],
+    "impact": "Name \"must match\" does not say against what (PAN record?) or how strictly (exact, case-insensitive, fuzzy).",
+    "client_question": "Against which record must the applicant name match, and what matching rule applies (exact, ignoring case/spaces, fuzzy)?"
+  },
+  {
+    "amb_id": "AMB-ce26cede",
+    "type": "undefined_term",
+    "quote": "The system shall provide an eligibility pre-check before final submission.",
+    "req_ids": [
+      "BR-011"
+    ],
+    "impact": "Which rules the pre-check evaluates, what the customer sees, and whether a failed pre-check blocks submission are not stated.",
+    "client_question": "What does the eligibility pre-check evaluate, what result is shown to the customer, and can a customer submit after a failed pre-check?"
+  },
+  {
+    "amb_id": "AMB-a56f0a01",
+    "type": "undefined_term",
+    "quote": "Manual review with high-risk flag",
+    "req_ids": [
+      "BL-3b7c696f54"
+    ],
+    "impact": "What a \"high-risk flag\" is and where it is visible is not defined.",
+    "client_question": "What is the high-risk flag (where is it shown, does it change routing or approval authority)?"
+  },
+  {
+    "amb_id": "AMB-26638d98",
+    "type": "missing_actor",
+    "quote": "Applications exceeding the officer's approval authority shall be escalated to a senior credit officer.",
+    "req_ids": [
+      "BR-034",
+      "BR-030.I1"
+    ],
+    "impact": "Passive voice: it is not stated whether escalation is automatic or performed by the credit officer.",
+    "client_question": "Is escalation to a senior credit officer automatic or initiated by the credit officer?"
+  },
+  {
+    "amb_id": "AMB-18ccc31c",
+    "type": "undefined_term",
+    "quote": "Authorized administrators shall be able to configure credit eligibility rules.",
+    "req_ids": [
+      "BR-039",
+      "BR-040",
+      "BR-043.1",
+      "BR-043.2",
+      "BL-528c5917a8",
+      "BL-e988f23b89.1",
+      "BL-eea7dd06e1",
+      "BL-ef4e742740"
+    ],
+    "impact": "\"Authorized administrators\" and \"Authorized users\" are not mapped to roles. Section 6 gives eligibility-rule configuration to System Administrator, while section 6 (Credit Risk Manager: define eligibility thresholds) and section 14 (\"The Credit Risk Manager will own the business rules and their configuration\") point to the Credit Risk Manager. Role-based access tests need a definite role matrix.",
+    "client_question": "Which roles may configure eligibility rules, interest-rate grids and system settings (System Administrator, Credit Risk Manager, both?), and which roles may access application and operational reports?"
+  },
+  {
+    "amb_id": "AMB-0e12676c",
+    "type": "undefined_term",
+    "quote": "Access assigned applications",
+    "req_ids": [
+      "BL-9e56039fe3",
+      "BR-028"
+    ],
+    "impact": "\"Assigned applications\" implies an assignment mechanism that is not described; it is not stated whether officers can open unassigned applications from the centralized queue.",
+    "client_question": "How are applications assigned to credit officers, and may a credit officer view or act on applications not assigned to them?"
+  },
+  {
+    "amb_id": "AMB-ef7ee23d",
+    "type": "vague_term",
+    "quote": "The application should provide a responsive experience during application submission and review.",
+    "req_ids": [
+      "BL-0b818a6089"
+    ],
+    "impact": "No response-time threshold, percentile or load condition; only an observed baseline can be recorded.",
+    "client_question": "What response-time targets apply (e.g. page load or submission response under X seconds at p95, under what load)?"
+  },
+  {
+    "amb_id": "AMB-0475d7ec",
+    "type": "vague_term",
+    "quote": "The application should remain accessible during defined business operating hours.",
+    "req_ids": [
+      "BL-a120ce9d6d"
+    ],
+    "impact": "Business operating hours and an availability percentage are not defined.",
+    "client_question": "What are the business operating hours and the required availability (e.g. 99.5%) in those hours?"
+  },
+  {
+    "amb_id": "AMB-9b509d02",
+    "type": "vague_term",
+    "quote": "The system should support increasing application volumes.",
+    "req_ids": [
+      "BL-029d1686e2"
+    ],
+    "impact": "No volume figures or growth target.",
+    "client_question": "What application volumes (per day/peak hour, concurrent users) must be supported now and at target growth?"
+  },
+  {
+    "amb_id": "AMB-46b8881d",
+    "type": "vague_term",
+    "quote": "The customer portal should be simple and accessible across desktop and mobile devices.",
+    "req_ids": [
+      "BL-f88d2abba9.1",
+      "BL-f88d2abba9.2"
+    ],
+    "impact": "\"Simple\" is untestable; \"accessible\" is not tied to a WCAG level, and supported devices/browsers/screen sizes are not listed.",
+    "client_question": "Which devices, browsers and screen sizes must be supported, and is a WCAG conformance level (e.g. 2.1 AA) required?"
+  },
+  {
+    "amb_id": "AMB-bfa0970d",
+    "type": "vague_term",
+    "quote": "Customer information and application records must remain consistent across the system.",
+    "req_ids": [
+      "BL-17e2828a08"
+    ],
+    "impact": "\"Consistent\" has no measurable check.",
+    "client_question": "Which data must stay consistent between which components (e.g. app vs LMS vs document storage), and how is inconsistency detected/handled?"
+  },
+  {
+    "amb_id": "AMB-4b3f410b",
+    "type": "untestable",
+    "quote": "At least 70% of started applications submitted",
+    "req_ids": [
+      "BO-04"
+    ],
+    "impact": "A production business KPI; not observable in a test environment exploration.",
+    "client_question": "Is BO-04 (70% completion) a business KPI only, or is the system expected to measure/report the completion rate?"
+  },
+  {
+    "amb_id": "AMB-17b10858",
+    "type": "missing_error_behavior",
+    "quote": "The system shall prevent unauthorized access to customer information.",
+    "req_ids": [
+      "BR-003"
+    ],
+    "impact": "No stated behavior when unauthorized access is attempted (redirect to login, error message, logging) and no definition of which roles may see which customer data.",
+    "client_question": "What should happen when a user tries to access customer information they are not authorized for (message, redirect, audit), and which roles may see which customer data?"
+  },
+  {
+    "amb_id": "AMB-bccc8898",
+    "type": "placeholder",
+    "quote": "The exact providers, technical interfaces and integration mechanisms will be finalized during solution design.",
+    "req_ids": [
+      "BL-64ac9e1715",
+      "BL-b2810e36cb",
+      "BL-7d69eae821.1",
+      "BL-7d69eae821.2",
+      "BL-afadf82212",
+      "BL-320c226df9.1",
+      "BR-013",
+      "BR-019",
+      "AC-12"
+    ],
+    "impact": "Integration providers and mechanisms are deferred; \"the agreed integration\" in AC-12 is not yet defined.",
+    "client_question": "Which providers/interfaces will be used for KYC, credit bureau, notifications, LMS handoff and document storage, and what are the test-environment stubs?"
+  }
+]

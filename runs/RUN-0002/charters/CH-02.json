@@ -1,0 +1,23 @@
+{
+  "charter_id": "CH-02",
+  "batch": "B",
+  "role": "Credit Officer",
+  "mission": "Map (breadth first) the officer console as Credit Officer and as Senior Credit Officer: sign-in, queue, filters, application detail panels, decision controls, any reports/audit/admin screens. Record every screen, form, field constraint and way in/out.",
+  "area": "officer console",
+  "spec_targets": [
+    "BR-028",
+    "BR-029.1",
+    "BR-029.2",
+    "BR-029.3",
+    "BL-9e56039fe3"
+  ],
+  "techniques": [
+    "mapping"
+  ],
+  "start_url": "officer.html",
+  "budget": {
+    "actions": 60,
+    "minutes": 30
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

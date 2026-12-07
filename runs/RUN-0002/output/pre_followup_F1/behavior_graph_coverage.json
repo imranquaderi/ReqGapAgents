@@ -1,0 +1,527 @@
+{
+  "run_id": "RUN-0002",
+  "screens": {
+    "found": 16,
+    "visited": 13,
+    "items": [
+      {
+        "screen": "/index.html",
+        "roles_reached": [
+          "Anonymous",
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0010",
+          "EV-0161",
+          "EV-0163",
+          "EV-0061"
+        ]
+      },
+      {
+        "screen": "/applicant.html#signin-mobile",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0020",
+          "EV-0158",
+          "EV-0185"
+        ]
+      },
+      {
+        "screen": "/applicant.html#signin-otp",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0032",
+          "EV-0202",
+          "EV-0207",
+          "EV-0215"
+        ]
+      },
+      {
+        "screen": "/applicant.html#step1",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "step1-personal"
+        ],
+        "evidence": [
+          "EV-0040",
+          "EV-0323",
+          "EV-0380",
+          "EV-0450",
+          "EV-0006",
+          "EV-0009",
+          "EV-0216"
+        ]
+      },
+      {
+        "screen": "/applicant.html#step2",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "step2-loan"
+        ],
+        "evidence": [
+          "EV-0044",
+          "EV-0051",
+          "EV-0015",
+          "EV-0017",
+          "EV-0039",
+          "EV-0043"
+        ]
+      },
+      {
+        "screen": "/applicant.html#step3",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "step3-documents"
+        ],
+        "evidence": [
+          "EV-0057",
+          "EV-0067",
+          "EV-0122",
+          "EV-0125",
+          "EV-0127",
+          "EV-0144"
+        ]
+      },
+      {
+        "screen": "/applicant.html#step4",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "step4-review"
+        ],
+        "evidence": [
+          "EV-0110",
+          "EV-0111",
+          "EV-0113",
+          "EV-0145",
+          "EV-0146",
+          "EV-0148"
+        ]
+      },
+      {
+        "screen": "/applicant.html#status",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0114",
+          "EV-0149",
+          "EV-0152",
+          "EV-0156"
+        ]
+      },
+      {
+        "screen": "/officer.html (login)",
+        "roles_reached": [
+          "Anonymous",
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "login"
+        ],
+        "evidence": [
+          "EV-0053",
+          "EV-0024"
+        ]
+      },
+      {
+        "screen": "/officer.html (queue)",
+        "roles_reached": [
+          "Credit Officer",
+          "Senior Credit Officer"
+        ],
+        "roles_blocked": [
+          "Anonymous",
+          "Applicant"
+        ],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0001",
+          "EV-0036"
+        ]
+      },
+      {
+        "screen": "/applicant.html",
+        "roles_reached": [
+          "Anonymous",
+          "Applicant",
+          "Credit Officer"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0070",
+          "EV-0079",
+          "EV-0094"
+        ]
+      },
+      {
+        "screen": "/console.html",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0059"
+        ]
+      },
+      {
+        "screen": "/officer.html (application detail panel)",
+        "roles_reached": [
+          "Credit Officer",
+          "Senior Credit Officer"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "decision-form"
+        ],
+        "evidence": [
+          "EV-0208",
+          "EV-0338",
+          "EV-0354"
+        ]
+      }
+    ],
+    "unreached": [
+      {
+        "screen": "officer.html (out of batch scope)",
+        "reason": "not in A1 charters",
+        "batch": "A1"
+      },
+      {
+        "screen": "officer.html",
+        "reason": "outside batch A2 scope",
+        "batch": "A2"
+      },
+      {
+        "screen": "second application flow",
+        "reason": "no control on Approved/In progress status; Start a new application button seen only on rejected status, not clicked",
+        "batch": "A2"
+      }
+    ]
+  },
+  "flows": [
+    {
+      "flow": "landing-map",
+      "roles_completed": [
+        "Anonymous",
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-01"
+      ],
+      "batch": "A1"
+    },
+    {
+      "flow": "applicant-wizard-happy-path",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-01"
+      ],
+      "batch": "A1"
+    },
+    {
+      "flow": "applicant-signin",
+      "roles_completed": [
+        "Anonymous"
+      ],
+      "status": "partial",
+      "charters": [
+        "CH-03"
+      ],
+      "batch": "A1"
+    },
+    {
+      "flow": "wizard-step1-validation",
+      "roles_completed": [],
+      "status": "partial",
+      "charters": [
+        "CH-04"
+      ],
+      "batch": "A1"
+    },
+    {
+      "flow": "application-step2-loan-details",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "partial",
+      "charters": [
+        "CH-05"
+      ],
+      "batch": "A2"
+    },
+    {
+      "flow": "application-steps3-4-submit-tracker",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-06"
+      ],
+      "batch": "A2"
+    },
+    {
+      "flow": "eligibility-decision-boundaries",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "partial",
+      "charters": [
+        "CH-10"
+      ],
+      "batch": "A2"
+    },
+    {
+      "flow": "officer-sign-in",
+      "roles_completed": [
+        "Credit Officer",
+        "Senior Credit Officer"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-02"
+      ],
+      "batch": "B"
+    },
+    {
+      "flow": "officer-decisions",
+      "roles_completed": [
+        "Credit Officer",
+        "Senior Credit Officer"
+      ],
+      "status": "partial",
+      "charters": [
+        "CH-02",
+        "CH-07",
+        "CH-08"
+      ],
+      "batch": "B"
+    }
+  ],
+  "forms": {
+    "found": 12,
+    "fields": 47,
+    "fields_tested": 30,
+    "per_batch": {
+      "A1": {
+        "found": 6,
+        "fields": 22,
+        "fields_tested": 11
+      },
+      "A2": {
+        "found": 4,
+        "fields": 17,
+        "fields_tested": 11
+      },
+      "B": {
+        "found": 2,
+        "fields": 8,
+        "fields_tested": 8
+      }
+    },
+    "note": "Sums of per-batch counts; a form explored by two batches is counted twice."
+  },
+  "role_matrix": [
+    {
+      "screen_or_endpoint": "/applicant.html wizard",
+      "role": "Anonymous",
+      "tested": true,
+      "result": "sign-in shown; wizard only after OTP",
+      "evidence": [
+        "EV-0016"
+      ],
+      "batch": "A1"
+    },
+    {
+      "screen_or_endpoint": "/officer.html",
+      "role": "Anonymous",
+      "tested": true,
+      "result": "login form",
+      "evidence": [
+        "EV-0053"
+      ],
+      "batch": "B"
+    },
+    {
+      "screen_or_endpoint": "/officer.html",
+      "role": "Applicant",
+      "tested": true,
+      "result": "login form",
+      "evidence": [
+        "EV-0076"
+      ],
+      "batch": "B"
+    },
+    {
+      "screen_or_endpoint": "/applicant.html",
+      "role": "Credit Officer",
+      "tested": true,
+      "result": "sign-in page",
+      "evidence": [
+        "EV-0094"
+      ],
+      "batch": "B"
+    },
+    {
+      "screen_or_endpoint": "decision: Approve/Counter-offer on amount > CO limit (124 8L, 126 6.5L)",
+      "role": "Credit Officer",
+      "tested": true,
+      "result": "options disabled in UI; Escalate offered; Reject and Request documents enabled; Reject saved for 8L app",
+      "evidence": [
+        "EV-0208",
+        "EV-0240",
+        "EV-0315"
+      ],
+      "batch": "B"
+    },
+    {
+      "screen_or_endpoint": "decision: Approve/Counter-offer on amount > CO limit",
+      "role": "Senior Credit Officer",
+      "tested": true,
+      "result": "all enabled; Approve 126 saved; counter-offer max 15,00,000",
+      "evidence": [
+        "EV-0354",
+        "EV-0481"
+      ],
+      "batch": "B"
+    }
+  ],
+  "api_endpoints": {
+    "found": 0,
+    "probed": 0,
+    "per_batch": {
+      "A1": {
+        "found": 0,
+        "probed": 0
+      },
+      "A2": {
+        "found": 0,
+        "probed": 0
+      },
+      "B": {
+        "found": 0,
+        "probed": 0
+      }
+    }
+  },
+  "blocked": [
+    {
+      "area": "CH-03 remaining",
+      "reason": "budget",
+      "batch": "A1"
+    },
+    {
+      "area": "CH-04 remaining",
+      "reason": "budget",
+      "batch": "A1"
+    },
+    {
+      "area": "CH-05 tenure 60/61, purpose, Back retention",
+      "reason": "budget",
+      "batch": "A2"
+    },
+    {
+      "area": "role switch inside one session / senior view of CO-escalated item (needs password sign-in; fresh start resets data)",
+      "reason": "missing_data",
+      "batch": "B"
+    },
+    {
+      "area": "counter-offer amount limits above requested only partly tested; CH-07 budget (40) reached",
+      "reason": "budget",
+      "batch": "B"
+    }
+  ],
+  "charters": [
+    {
+      "id": "CH-01",
+      "status": "done",
+      "remaining": "wizard Back retention, multiple applications list, Reset demo data not clicked",
+      "batch": "A1"
+    },
+    {
+      "id": "CH-02",
+      "status": "done",
+      "remaining": "none significant; Decided-row panel and Refresh not examined",
+      "batch": "B"
+    },
+    {
+      "id": "CH-03",
+      "status": "partial",
+      "remaining": "Change number, resend unlocked, OTP expiry, lock persistence, other mobiles, 9-digit/1xxxxxxxxx",
+      "batch": "A1"
+    },
+    {
+      "id": "CH-04",
+      "status": "partial",
+      "remaining": "PAN, address, employer, years, income thresholds, EMIs, self-employed dependents, DOB cut between 60y1d and 61y0d",
+      "batch": "A1"
+    },
+    {
+      "id": "CH-05",
+      "status": "partial",
+      "remaining": "tenure 60/61 typed, purpose effect, Back/Continue retention",
+      "batch": "A2"
+    },
+    {
+      "id": "CH-06",
+      "status": "done",
+      "remaining": "no edit links found; second application only via rejected status button",
+      "batch": "A2"
+    },
+    {
+      "id": "CH-07",
+      "status": "partial",
+      "remaining": "escalated item as Senior not checkable; Credit Officer approve above limit only via UI (no API); budget reached",
+      "batch": "B"
+    },
+    {
+      "id": "CH-08",
+      "status": "partial",
+      "remaining": "Approve as CO within limit not tested; Approve empty-notes as Senior not separate; notes length limit; double-submit; applicant-side status",
+      "batch": "B"
+    },
+    {
+      "id": "CH-10",
+      "status": "partial",
+      "remaining": "more FOIR levels, loan amount between 500000 and 505000, officer view",
+      "batch": "A2"
+    }
+  ],
+  "roles_explored": [
+    "Anonymous",
+    "Applicant",
+    "Credit Officer",
+    "Senior Credit Officer"
+  ]
+}

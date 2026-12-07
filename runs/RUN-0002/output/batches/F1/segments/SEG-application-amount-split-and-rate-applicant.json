@@ -1,0 +1,44 @@
+{
+  "segment_id": "SEG-application-amount-split-and-rate-applicant",
+  "segment": "SEG-application-amount-split-and-rate-applicant",
+  "run_id": "RUN-0002",
+  "role": "Applicant",
+  "batch": "F1",
+  "evidence": [
+    "EV-1081",
+    "EV-1099",
+    "EV-1107",
+    "EV-1125",
+    "EV-1135",
+    "EV-1153"
+  ],
+  "facts": [
+    {
+      "text": "Salaried defaults (income 80000, EMIs 5000), amount 5,00,000, tenure 36 -> step 2 EMI Rs16,968 at 13.5%; status Approved, Rs5,00,000 over 36 months at 12% p.a., EMI Rs16,607, Under review: Not needed - decided automatically",
+      "evidence": [
+        "EV-1081",
+        "EV-1099"
+      ]
+    },
+    {
+      "text": "Same profile, amount 5,05,000 -> step 2 EMI Rs17,137 at 13.5%; status \"In progress\", Under review: A credit officer is reviewing your application; no rate/EMI shown",
+      "evidence": [
+        "EV-1107",
+        "EV-1125"
+      ]
+    },
+    {
+      "text": "Self-employed, income 80000, EMIs 5000, amount 3,00,000, tenure 36 -> step 2 EMI Rs10,181 at 13.5%; status Approved, Rs3,00,000 over 36 months at 13.5% p.a., EMI Rs10,181",
+      "evidence": [
+        "EV-1135",
+        "EV-1153"
+      ]
+    },
+    {
+      "text": "For Salaried amount 3,00,000 (CH-11) the status rate was 12% p.a., EMI Rs9,964",
+      "evidence": [
+        "EV-0933"
+      ]
+    }
+  ]
+}

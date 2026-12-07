@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-0002",
+  "findings_read": 52,
+  "labels_read": {"partial": 36, "missing": 16, "covered": 0, "conflicting": 0},
+  "drafts_total": 52,
+  "drafts_by_type": {"clarification": 52, "defect": 0, "amendment": 0, "new_requirement": 0},
+  "drafts_by_priority": {"High": 19, "Medium": 33},
+  "high_priority_drafts": {
+    "by_score": ["WR-0014 (DR-0017, 0.60)", "WR-0015 (DR-0018, 0.60)", "WR-0025 (DR-0034, 0.67)"],
+    "by_access_floor": ["WR-0007", "WR-0026", "WR-0032", "WR-0033", "WR-0048"],
+    "by_money_floor": ["WR-0010", "WR-0011", "WR-0013", "WR-0022", "WR-0041", "WR-0042", "WR-0043", "WR-0046", "WR-0047"],
+    "by_security_floor": ["WR-0024 (DR-0033, credentials shown)", "WR-0049 (DR-0058, HTML in notes)"]
+  },
+  "type_decision_note": "Every label has defect_status needs_clarification, so the first matching rule is 'needs_clarification + flag'. Every finding's effective flag is uncertain: the Synthesizer flagged all but DR-0039 uncertain, and DR-0007, DR-0039, DR-0056, DR-0058 and DR-0060 have defect_flag_review 'disagree', which makes the finding uncertain (design section 7 step 6, same rule in validate_outputs.cjs). As a result all 52 drafts are clarifications. No amendments or new requirements were written, because the partial/missing rows in the table are never reached.",
+  "verifier_likely_defect_but_drafted_as_clarification": [
+    {"draft_id": "WR-0007", "dr_id": "DR-0007", "note": "OTP lockout no longer applied after Resend OTP; reproduced 3/3"},
+    {"draft_id": "WR-0047", "dr_id": "DR-0056", "note": "Counter-offer amount 480000.5 accepted, shown as ₹4,80,001"},
+    {"draft_id": "WR-0049", "dr_id": "DR-0058", "note": "HTML markup in notes interpreted in the activity (DOM shows a <b> element)"},
+    {"draft_id": "WR-0051", "dr_id": "DR-0060", "note": "Activity shows the value \"IdentityProof\"; document marked Unreadable with no reason chosen"}
+  ],
+  "acceptance_criteria_and_tests": "Clarification drafts have no Given/When/Then criteria or test scenarios. Each one asks whether an uncertain observed behaviour is intended, and writing criteria now would present that behaviour as a requirement. Criteria and tests are to be written once the client answers.",
+  "findings_with_no_draft": [],
+  "findings_with_no_draft_reason": "No finding is labelled covered.",
+  "pending_human_review": {"count": 2, "drafts": [
+    {"draft_id": "WR-0015", "dr_id": "DR-0018", "reason": "The rule engine could not compare an unconfirmed FOIR boundary; BR-H07's 60% is marked illustrative (AMB-60e9e328)."},
+    {"draft_id": "WR-0035", "dr_id": "DR-0044", "reason": "The matched spec item is part of a contradiction (AMB-fb3dfa4e, AMB-2772bcbf)."}
+  ]},
+  "format_source": "templates/client_format.md (LAAS BRD-derived client template; section 2.5 'Open Business Questions' row for clarifications, ID scheme OQ-NEW-## [proposed], priority scale High/Medium)",
+  "format_notes": [
+    "client_id uses the template's proposed OQ-NEW-## scheme (OQ-NEW-01..52, in dr_id order); the matched req_ids are in trace.req_ids.",
+    "Each clarification block adds 'responsible_stakeholder' and 'related_oq'. The stakeholder is filled only when the finding relates to an existing BRD question (OQ-01 Business Management, OQ-02 Credit Risk Manager, OQ-06 Credit Management, OQ-07 Product Owner). Otherwise it reads 'To be confirmed by client'.",
+    "Four drafts carry an extra 'qa_note' field for QA only. It is not meant for the client.",
+    "Priority uses the template's High/Medium mapping (>= 0.60 High, else Medium) with the High floor for access, security and money. This never ranks below the default four-level mapping.",
+    "run_config.json has no spec_conventions block, so 'should' is not used; drafts use 'must' and 'may' as the template directs.",
+    "Currency in app text is copied as displayed (₹)."
+  ],
+  "baseline_note": "QA bulk-accepted the baseline without a line-by-line review. The spec quotes and matched req_ids in these drafts rest on that baseline, so QA should check the quoted BRD text in each draft before it goes to the client.",
+  "open_questions": {
+    "count_in_drafts": 19,
+    "drafts_with_open_questions": 18,
+    "for_qa": [
+      "Confirm the proposed client template items: OQ-NEW-## IDs, the High/Medium priority mapping and the High floor (templates/client_format.md section 5).",
+      "Decide whether WR-0007, WR-0047, WR-0049 and WR-0051 should be raised as defects instead of clarifications. The Verifier assessed them as likely_defect, but the disagreement rule made them uncertain.",
+      "Confirm the bulk-accepted baseline items quoted in the drafts."
+    ],
+    "total": 22
+  },
+  "status": "Draft – pending QA review"
+}

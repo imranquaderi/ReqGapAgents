@@ -1,0 +1,991 @@
+[
+  {
+    "obr_id": "OBR-CH03-01",
+    "charter_id": "CH-03",
+    "area": "Sign-in (mobile number)",
+    "rule": "The app accepts a 10-digit mobile number and shows 'Enter a valid 10-digit mobile number' for empty, short, non-numeric, space-containing or leading-zero entries.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Mobile number is empty, '12345', 'abcdefghij', '98765 4321' or '0987654321'",
+    "outcome": "Message 'Enter a valid 10-digit mobile number'; stays on sign-in",
+    "values": [
+      {
+        "name": "mobile number length",
+        "value": 10,
+        "unit": "digits"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0158",
+      "EV-0160",
+      "EV-0164",
+      "EV-0166",
+      "EV-0168",
+      "EV-0185"
+    ],
+    "spec_hint": "BR-001",
+    "notes": "Accepted example: 9876543210 (prefilled). Other valid numbers and unknown-number behaviour not tried."
+  },
+  {
+    "obr_id": "OBR-CH03-02",
+    "charter_id": "CH-03",
+    "area": "Sign-in (mobile number)",
+    "rule": "The mobile field holds at most 10 characters, so an 11-digit entry is cut to the first 10 digits and accepted.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Enter '98765432101'",
+    "outcome": "Field holds '9876543210'; OTP step opens with toast 'OTP sent to +91 9876543210'",
+    "values": [
+      {
+        "name": "mobile field maximum length",
+        "value": 10,
+        "unit": "characters"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0185",
+      "EV-0186",
+      "EV-0170"
+    ],
+    "spec_hint": "BR-001",
+    "notes": "Entering '+919876543210' keeps '+919876543' and shows the invalid-number message."
+  },
+  {
+    "obr_id": "OBR-CH03-03",
+    "charter_id": "CH-03",
+    "area": "Sign-in (OTP)",
+    "rule": "The OTP screen displays the demo OTP (482913) on the page and states it is valid for 5 minutes.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "OTP step is shown",
+    "outcome": "Page text 'Demo OTP: 482913' and 'Valid for 5 minutes'",
+    "values": [
+      {
+        "name": "OTP validity",
+        "value": 5,
+        "unit": "minutes"
+      },
+      {
+        "name": "OTP length",
+        "value": 6,
+        "unit": "digits"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0032"
+    ],
+    "spec_hint": "BR-002",
+    "notes": "OTP expiry itself was not tested."
+  },
+  {
+    "obr_id": "OBR-CH03-04",
+    "charter_id": "CH-03",
+    "area": "Sign-in (OTP)",
+    "rule": "A non-matching or empty OTP counts as an attempt and the app shows how many attempts are left.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Verify with empty OTP, then '12345', then 'abcdef'",
+    "outcome": "'Incorrect OTP (2 attempts left)', then 'Incorrect OTP (1 attempt left)'",
+    "values": [
+      {
+        "name": "incorrect attempts allowed before lock",
+        "value": 3,
+        "unit": "attempts"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0202",
+      "EV-0204",
+      "EV-0205",
+      "EV-0206"
+    ],
+    "spec_hint": "BR-002",
+    "notes": "Message after the second attempt was unchanged on first read."
+  },
+  {
+    "obr_id": "OBR-CH03-05",
+    "charter_id": "CH-03",
+    "area": "Sign-in (OTP lock)",
+    "rule": "After the third non-matching OTP the app locks sign-in and shows 'Too many attempts. Try again after 15 minutes.'; the correct OTP 482913 is also refused while locked.",
+    "kind": "status",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Three incorrect OTP attempts, then correct OTP",
+    "outcome": "'Too many attempts. Try again after 15 minutes.'",
+    "values": [
+      {
+        "name": "lock duration",
+        "value": 15,
+        "unit": "minutes"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0207",
+      "EV-0210",
+      "EV-0213"
+    ],
+    "spec_hint": "BR-002",
+    "notes": "EV-0207 replay was flaky (1/2)."
+  },
+  {
+    "obr_id": "OBR-CH03-06",
+    "charter_id": "CH-03",
+    "area": "Sign-in (OTP lock)",
+    "rule": "While the number is locked, 'Resend OTP' shows 'OTP sent to +91 9876543210' and the correct OTP then signs the user in at step 1 'Tell us about yourself'.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Locked after 3 wrong attempts; press Resend OTP; enter 482913",
+    "outcome": "Signed in to the application wizard step 1",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0215",
+      "EV-0221",
+      "EV-0223"
+    ],
+    "spec_hint": "BR-002",
+    "notes": "Replay of EV-0223 was not reproducible (only a toast difference). Lock persistence after reload not tested."
+  },
+  {
+    "obr_id": "OBR-CH04-01",
+    "charter_id": "CH-04",
+    "area": "Eligibility (age)",
+    "rule": "The app accepts applicants aged exactly 21 on the application date and refuses those a day younger with 'Applicants must be between 21 and 60 years old' at step 1.",
+    "kind": "eligibility",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Date of birth exactly 21 years before today vs one day later",
+    "outcome": "Exactly 21: step 2 opens, no message. 21 years minus 1 day: stays on step 1 with the message",
+    "values": [
+      {
+        "name": "minimum age",
+        "value": 21,
+        "unit": "years"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0896",
+      "EV-0900"
+    ],
+    "spec_hint": "BR-H01",
+    "notes": "From CH-11 relative-date run (today 2026-12-07); supersedes fixed-date evidence EV-0359/EV-0380."
+  },
+  {
+    "obr_id": "OBR-CH11-01",
+    "charter_id": "CH-11",
+    "area": "Eligibility (age)",
+    "rule": "The app accepts applicants up to the day before they turn 61 (60 years and 364 days) and refuses applicants who are exactly 61 with 'Applicants must be between 21 and 60 years old'.",
+    "kind": "eligibility",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Date of birth 60 years back vs 61 years back plus 1 day vs 61 years back",
+    "outcome": "DOB -60y and -61y+1d: step 2 opens. DOB -61y: stays on step 1 with the message",
+    "values": [
+      {
+        "name": "maximum age (last accepted)",
+        "value": "60 years 364 days",
+        "unit": ""
+      },
+      {
+        "name": "first refused age",
+        "value": "61 years 0 days",
+        "unit": ""
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0904",
+      "EV-0908",
+      "EV-0912"
+    ],
+    "spec_hint": "BR-H01",
+    "notes": "Age is checked at day level. Pass/fail pair is on both sides."
+  },
+  {
+    "obr_id": "OBR-CH04-02",
+    "charter_id": "CH-04",
+    "area": "Application form (name)",
+    "rule": "The app refuses an empty name at step 1 with 'Enter your name as it appears on your PAN'.",
+    "kind": "validation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Name field emptied",
+    "outcome": "Message shown; stays on step 1",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0323"
+    ],
+    "spec_hint": null,
+    "notes": "Other required fields (PAN, address, employer) not tested."
+  },
+  {
+    "obr_id": "OBR-CH04-03",
+    "charter_id": "CH-04",
+    "area": "Application form (name)",
+    "rule": "The app accepts a name containing digits ('Priya123') at step 1 without a message and moves to step 2.",
+    "kind": "validation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Name set to 'Priya123'",
+    "outcome": "Step 2 'How much do you need?' opens; value kept when going back",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0337",
+      "EV-0349"
+    ],
+    "spec_hint": "BR-014",
+    "notes": "Name checks are client-side only (no requests sent)."
+  },
+  {
+    "obr_id": "OBR-CH05-01",
+    "charter_id": "CH-05",
+    "area": "Loan amount",
+    "rule": "The loan amount control runs from 50,000 to 15,00,000 in steps of 5,000; typed values above or below are pulled back to the nearest end.",
+    "kind": "limit",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Type 1500001 or 40000",
+    "outcome": "1500001 becomes 1,500,000; 40000 becomes 50,000",
+    "values": [
+      {
+        "name": "minimum loan amount",
+        "value": 50000,
+        "unit": "INR"
+      },
+      {
+        "name": "maximum loan amount",
+        "value": 1500000,
+        "unit": "INR"
+      },
+      {
+        "name": "step",
+        "value": 5000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0039",
+      "EV-0089"
+    ],
+    "spec_hint": null,
+    "notes": "Control clamps instead of showing an error."
+  },
+  {
+    "obr_id": "OBR-CH05-02",
+    "charter_id": "CH-05",
+    "area": "Loan tenure",
+    "rule": "The tenure control runs from 12 to 60 months; typing 11 becomes 12.",
+    "kind": "limit",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Type 11",
+    "outcome": "Becomes 12",
+    "values": [
+      {
+        "name": "minimum tenure",
+        "value": 12,
+        "unit": "months"
+      },
+      {
+        "name": "maximum tenure",
+        "value": 60,
+        "unit": "months"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0093"
+    ],
+    "spec_hint": null,
+    "notes": "Follow-up: tenure 60 and 61 not tried."
+  },
+  {
+    "obr_id": "OBR-CH05-03",
+    "charter_id": "CH-05",
+    "area": "Indicative rate and EMI",
+    "rule": "At step 2 the indicative rate is 13.5% a year for 36 months and 13% for 12 months; for 3,00,000 over 36 months the EMI shown is Rs 10,181.",
+    "kind": "calculation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Amount 300000 with tenure 36 (or 12)",
+    "outcome": "13.5% p.a. and EMI 10,181 at 36 months; 13% at 12 months",
+    "values": [
+      {
+        "name": "indicative rate (36 months)",
+        "value": 13.5,
+        "unit": "% p.a."
+      },
+      {
+        "name": "indicative rate (12 months)",
+        "value": 13,
+        "unit": "% p.a."
+      },
+      {
+        "name": "EMI (300000, 36 months)",
+        "value": 10181,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0917",
+      "EV-0930"
+    ],
+    "spec_hint": "BR-009",
+    "notes": "Rate depends on tenure at step 2; rate bands in between not mapped."
+  },
+  {
+    "obr_id": "OBR-CH05-04",
+    "charter_id": "CH-05",
+    "area": "Pre-check (FOIR)",
+    "rule": "The live pre-check shows FOIR as a percentage of income and labels 790000 'Likely eligible', 800000 and 1250000 'Borderline', and 1270000 'Unlikely' (60%).",
+    "kind": "calculation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Move amount with income 80000 and obligations 5000",
+    "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely",
+    "values": [
+      {
+        "name": "FOIR at Unlikely threshold",
+        "value": 60,
+        "unit": "%"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0050",
+      "EV-0051"
+    ],
+    "spec_hint": "BR-011",
+    "notes": "Exact category cut-offs seen only at the quoted amounts."
+  },
+  {
+    "obr_id": "OBR-CH01-01",
+    "charter_id": "CH-01",
+    "area": "Pre-check (FOIR)",
+    "rule": "At 15,00,000 the pre-check shows 'Unlikely to be approved at this amount - EMIs would exceed 60% of your income. You can still submit.' and Continue stays enabled.",
+    "kind": "message",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Amount 1500000, income 80000, EMIs 5000",
+    "outcome": "EMI 50,903, FOIR 70%, message shown, not blocked",
+    "values": [
+      {
+        "name": "FOIR",
+        "value": 70,
+        "unit": "%"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0050",
+      "EV-0051"
+    ],
+    "spec_hint": "BR-H07",
+    "notes": "Pre-check wording from CH-01 report."
+  },
+  {
+    "obr_id": "OBR-CH06-01",
+    "charter_id": "CH-06",
+    "area": "Documents",
+    "rule": "The app asks for four documents (identity, address, bank statements, salary slip; for self-employed the fourth is itr.pdf) and shows 'Upload all required documents to continue.' if any is missing.",
+    "kind": "validation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Continue with 0, 1 or 2 of 4 uploaded",
+    "outcome": "Message shown; stays on step 3",
+    "values": [
+      {
+        "name": "required documents",
+        "value": 4,
+        "unit": "documents"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0067",
+      "EV-0086",
+      "EV-0125",
+      "EV-0130",
+      "EV-0922"
+    ],
+    "spec_hint": "BR-016",
+    "notes": "All four uploaded was accepted in full runs. Uploads are simulated at a fixed 2.1 MB; type/size limits (PDF, JPG or PNG up to 5 MB) are page text only."
+  },
+  {
+    "obr_id": "OBR-CH06-02",
+    "charter_id": "CH-06",
+    "area": "Consent",
+    "rule": "The app does nothing when Submit is pressed with the credit-report consent box unchecked: no message, no navigation.",
+    "kind": "validation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Submit with consent unchecked",
+    "outcome": "No message, stays on review step",
+    "values": [],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0111",
+      "EV-0146",
+      "EV-0931"
+    ],
+    "spec_hint": null,
+    "notes": "With consent checked, submit works."
+  },
+  {
+    "obr_id": "OBR-CH06-03",
+    "charter_id": "CH-06",
+    "area": "Submission",
+    "rule": "A double click on Submit creates one application (ref LN-2026-000128) with one status page; refresh and back keep the status.",
+    "kind": "workflow",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Click Submit twice",
+    "outcome": "One reference shown, status Approved",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0148",
+      "EV-0152",
+      "EV-0155"
+    ],
+    "spec_hint": null,
+    "notes": "The same reference LN-2026-000128 appears on every application submitted."
+  },
+  {
+    "obr_id": "OBR-CH10-01",
+    "charter_id": "CH-10",
+    "area": "Decision (age)",
+    "rule": "Applications with a refused age are blocked at step 1 and never reach a decision.",
+    "kind": "decision",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "DOB 2005-12-05 or 1965-12-04 (fixed dates)",
+    "outcome": "'Applicants must be between 21 and 60 years old'",
+    "values": [],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0216",
+      "EV-0257"
+    ],
+    "spec_hint": "BR-H01",
+    "notes": "Superseded in details by CH-11 relative dates."
+  },
+  {
+    "obr_id": "OBR-CH12-01",
+    "charter_id": "CH-12",
+    "area": "Decision (income, salaried)",
+    "rule": "The app declines salaried applicants with income 19,999 (reason 'Income below minimum') and sends 20,000 to credit officer review (In progress).",
+    "kind": "eligibility",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Salaried income 19999 vs 20000, EMIs 0, amount 50,000",
+    "outcome": "19999: 'We couldn't approve this application' Reason: Income below minimum. 20000: In progress, officer reviewing",
+    "values": [
+      {
+        "name": "minimum monthly income (salaried)",
+        "value": 20000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0979",
+      "EV-1009"
+    ],
+    "spec_hint": "BR-H02.1",
+    "notes": "Evidence messages in the index show the submit toast; the status text is from the session report."
+  },
+  {
+    "obr_id": "OBR-CH12-02",
+    "charter_id": "CH-12",
+    "area": "Decision (income, self-employed)",
+    "rule": "The app declines self-employed applicants with income 29,999 (reason 'Income below minimum') and sends 30,000 to credit officer review.",
+    "kind": "eligibility",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Self-employed income 29999 vs 30000",
+    "outcome": "29999: declined 'Income below minimum'. 30000: In progress, credit officer review",
+    "values": [
+      {
+        "name": "minimum monthly income (self-employed)",
+        "value": 30000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-1041",
+      "EV-1073"
+    ],
+    "spec_hint": "BR-H02.2",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH12-03",
+    "charter_id": "CH-12",
+    "area": "Decision (income)",
+    "rule": "Income below the minimum is not blocked at step 1: Continue proceeds and the decline appears only after submission.",
+    "kind": "message",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Income below minimum at step 1",
+    "outcome": "Continue proceeded; HTML validity message on income present but not blocking",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0954"
+    ],
+    "spec_hint": "BR-H02.1",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH13-01",
+    "charter_id": "CH-13",
+    "area": "Decision (auto-approval)",
+    "rule": "The app approves salaried applications of 5,00,000 automatically ('Under review: Not needed - decided automatically') and sends 5,05,000 to credit officer review.",
+    "kind": "decision",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Salaried, income 80000, EMIs 5000, tenure 36, amount 500000 vs 505000",
+    "outcome": "500000: Approved. 505000: In progress, credit officer reviewing",
+    "values": [
+      {
+        "name": "largest amount approved automatically",
+        "value": 500000,
+        "unit": "INR"
+      },
+      {
+        "name": "smallest amount sent to review",
+        "value": 505000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-1099",
+      "EV-1125"
+    ],
+    "spec_hint": "BL-bf7a15098c",
+    "notes": "505000 is the first tested value above; amounts between not tried."
+  },
+  {
+    "obr_id": "OBR-CH10-02",
+    "charter_id": "CH-10",
+    "area": "Decision (auto-reject, obligations)",
+    "rule": "The app declines a 15,00,000 application (income 80,000, EMIs 5,000, 36 months) with 'Existing obligations too high for this loan.'",
+    "kind": "decision",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Amount 1500000, income 80000, EMIs 5000",
+    "outcome": "Status 'We couldn't approve this application'",
+    "values": [
+      {
+        "name": "amount",
+        "value": 1500000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0114",
+      "EV-0118"
+    ],
+    "spec_hint": "BR-H07",
+    "notes": "Cut-off between 505000 and 1500000 for this rejection not narrowed."
+  },
+  {
+    "obr_id": "OBR-CH13-02",
+    "charter_id": "CH-13",
+    "area": "Final terms (rate)",
+    "rule": "On the status page an approved salaried application of 5,00,000 over 36 months shows 12% p.a. and EMI Rs 16,607, while the self-employed 3,00,000 case shows 13.5% p.a. and EMI Rs 10,181.",
+    "kind": "calculation",
+    "roles": [
+      "Applicant"
+    ],
+    "condition": "Approved salaried 500000 vs approved self-employed 300000",
+    "outcome": "Salaried: 12% p.a., EMI 16,607. Self-employed: 13.5% p.a., EMI 10,181",
+    "values": [
+      {
+        "name": "final rate (salaried)",
+        "value": 12,
+        "unit": "% p.a."
+      },
+      {
+        "name": "final rate (self-employed)",
+        "value": 13.5,
+        "unit": "% p.a."
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-1099",
+      "EV-1153"
+    ],
+    "spec_hint": "BR-009",
+    "notes": "Step 2 showed 13.5% (EMI 16,968) for the same salaried case; salaried 3,00,000 final: 12%, EMI 9,964 (EV-0933)."
+  },
+  {
+    "obr_id": "OBR-CH02-01",
+    "charter_id": "CH-02",
+    "area": "Officer queue",
+    "rule": "The officer console lists applications in a review queue; Age and Amount and Grade columns sort and Applicant and Status do not.",
+    "kind": "workflow",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Click each column heading",
+    "outcome": "Age toggles ascending/descending; Amount and Grade ascending; Applicant and Status no change",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0189",
+      "EV-0192",
+      "EV-0194",
+      "EV-0196",
+      "EV-0198"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-02",
+    "charter_id": "CH-02",
+    "area": "Officer detail",
+    "rule": "The application detail panel shows applicant, loan request, a rule evaluation table (BR-H01 to BR-H07), documents, activity and a decision form.",
+    "kind": "data",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Open an application row",
+    "outcome": "Panel with those sections",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0208"
+    ],
+    "spec_hint": "BR-029.3",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-03",
+    "charter_id": "CH-02",
+    "area": "Officer decision",
+    "rule": "Saving the decision form with no outcome shows 'Choose an outcome.'",
+    "kind": "validation",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Save without outcome",
+    "outcome": "Message shown",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0217"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH07-01",
+    "charter_id": "CH-07",
+    "area": "Officer authority limit",
+    "rule": "A credit officer cannot approve or counter-offer an application above Rs 5,00,000: the banner says 'Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer.'",
+    "kind": "limit",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Open applications of 8,00,000 and 6,50,000 as credit officer",
+    "outcome": "Approve and Counter-offer disabled; Escalate offered",
+    "values": [
+      {
+        "name": "credit officer approval limit",
+        "value": 500000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0208",
+      "EV-0301"
+    ],
+    "spec_hint": "BR-030.I1",
+    "notes": "Approving within limit as credit officer not tried (left open in CH-08)."
+  },
+  {
+    "obr_id": "OBR-CH07-02",
+    "charter_id": "CH-07",
+    "area": "Escalation",
+    "rule": "Escalate saves with toast 'Escalated — sign in as r.kulkarni to decide' and leaves the application status unchanged.",
+    "kind": "workflow",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Escalate application 126 as credit officer",
+    "outcome": "Toast shown; status stays Under review",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0315"
+    ],
+    "spec_hint": "BR-034",
+    "notes": "Senior view of escalated item not verifiable (data resets per start)."
+  },
+  {
+    "obr_id": "OBR-CH07-03",
+    "charter_id": "CH-07",
+    "area": "Officer authority limit",
+    "rule": "A senior credit officer has all outcomes enabled and no Escalate button; counter-offer amounts go up to Rs 15,00,000.",
+    "kind": "access",
+    "roles": [
+      "Senior Credit Officer"
+    ],
+    "condition": "Open the same applications as senior officer",
+    "outcome": "All outcomes enabled; amount error 'Revised amount must be between ₹50,000 and ₹15,00,000.'",
+    "values": [
+      {
+        "name": "senior counter-offer maximum",
+        "value": 1500000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0354",
+      "EV-0362",
+      "EV-0424",
+      "EV-0481"
+    ],
+    "spec_hint": "BL-4468860963",
+    "notes": "Approval of 126 saved by senior officer (EV-0481)."
+  },
+  {
+    "obr_id": "OBR-CH08-01",
+    "charter_id": "CH-08",
+    "area": "Reject decision",
+    "rule": "Reject needs a reason; notes are optional.",
+    "kind": "validation",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Reject with and without reason / notes",
+    "outcome": "Without reason: 'A reason is required for reject and counter-offer.'. Notes empty accepted",
+    "values": [],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0224",
+      "EV-0240",
+      "EV-0684",
+      "EV-0689"
+    ],
+    "spec_hint": "BR-031.2",
+    "notes": "Reject saved on application 124 (EV-0240)."
+  },
+  {
+    "obr_id": "OBR-CH08-02",
+    "charter_id": "CH-08",
+    "area": "Counter-offer amount",
+    "rule": "A credit officer counter-offer amount is accepted from Rs 50,000 to Rs 5,00,000: 0, 49,999 and 5,00,001 and empty are refused with a range message, while 5,00,000 and 3,50,000 are accepted.",
+    "kind": "limit",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Counter-offer amounts 0, 49999, 500001, empty, 500000, 350000",
+    "outcome": "Rejected: 0, 49999, 500001, empty. Accepted: 500000, 350000 ('Decision saved and applicant notified')",
+    "values": [
+      {
+        "name": "counter-offer minimum (credit officer)",
+        "value": 50000,
+        "unit": "INR"
+      },
+      {
+        "name": "counter-offer maximum (credit officer)",
+        "value": 500000,
+        "unit": "INR"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0288",
+      "EV-0603",
+      "EV-0598",
+      "EV-0622",
+      "EV-0290",
+      "EV-0648"
+    ],
+    "spec_hint": "BR-030",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH08-03",
+    "charter_id": "CH-08",
+    "area": "Counter-offer tenure",
+    "rule": "A counter-offer tenure is accepted from 12 to 60 months: 11 and 61 are refused, 12 and 60 accepted.",
+    "kind": "limit",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Tenure 11, 61, 12, 60",
+    "outcome": "11 and 61 rejected; 12 and 60 accepted",
+    "values": [
+      {
+        "name": "counter-offer minimum tenure",
+        "value": 12,
+        "unit": "months"
+      },
+      {
+        "name": "counter-offer maximum tenure",
+        "value": 60,
+        "unit": "months"
+      }
+    ],
+    "sides_seen": "both",
+    "evidence": [
+      "EV-0610",
+      "EV-0440",
+      "EV-0444",
+      "EV-0622",
+      "EV-0655"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH08-04",
+    "charter_id": "CH-08",
+    "area": "Counter-offer reason",
+    "rule": "A counter-offer needs a reason: 'A reason is required for reject and counter-offer.'",
+    "kind": "validation",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Counter-offer with empty reason",
+    "outcome": "Message shown",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0285"
+    ],
+    "spec_hint": "BR-031.2",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH08-05",
+    "charter_id": "CH-08",
+    "area": "Request documents",
+    "rule": "Requesting documents works without a reason, saves with 'Decision saved and applicant notified', sets status Docs requested and flags Identity proof as Unreadable; no decision actions remain in that status.",
+    "kind": "status",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Request documents",
+    "outcome": "Status Docs requested; banner 'No decision actions available in status Docs requested.'",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0553",
+      "EV-0560",
+      "EV-0338"
+    ],
+    "spec_hint": "BR-017",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH08-06",
+    "charter_id": "CH-08",
+    "area": "Counter-offer status",
+    "rule": "After a counter-offer is saved the status is Counter-offered and the banner reads 'No decision actions available in status Counter-offered.'",
+    "kind": "status",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Save counter-offer",
+    "outcome": "Status Counter-offered",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0622"
+    ],
+    "spec_hint": "BL-e67c37ee2e",
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH07-04",
+    "charter_id": "CH-07",
+    "area": "High-risk flag",
+    "rule": "Grade C applications show the banner 'Flagged high risk — grade C. Review obligations and documents carefully.'",
+    "kind": "workflow",
+    "roles": [
+      "Credit Officer"
+    ],
+    "condition": "Open grade C application",
+    "outcome": "Banner shown",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0598",
+      "EV-0362"
+    ],
+    "spec_hint": "BL-3b7c696f54",
+    "notes": "Grade A example (Vikram Nair) shows no such banner (EV-0301)."
+  },
+  {
+    "obr_id": "OBR-CH14-01",
+    "charter_id": "CH-14",
+    "area": "Officer sign-in",
+    "rule": "The officer sign-in shows 'User ID or password is incorrect.' for a non-matching password, empty user ID and unknown user alike, and sends no request.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "m.iyer, empty ID and QA_AUTO_nouser each with password QA_AUTO_wrong1",
+    "outcome": "Same message in all three cases",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0939",
+      "EV-0943",
+      "EV-0948"
+    ],
+    "spec_hint": "BR-003",
+    "notes": "Successful sign-in not part of this charter."
+  }
+]

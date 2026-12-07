@@ -1,0 +1,458 @@
+URL: https://pursuitsoftware.com/terms-conditions/
+
+=== VISIBLE TEXT ===
+Home
+About Us
+Services
+Blogs & Insights
+Careers
+Contact Us
+CONTACT US
+Home
+About Us
+Services
+Blogs & Insights
+Careers
+Contact Us
+Terms & Conditions
+Scroll Down
+
+Please read these Terms and Conditions ("Terms", "Terms and Conditions") carefully before using the https://www.pursuitsoftware.com website and related software platforms (the "Service") operated by Pursuit Software ("us", "we", or "our"). 
+
+ 
+
+Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. These Terms apply to all visitors, users, and others who access or use the Service. 
+
+
+
+
+By accessing or using the Service, you agree to be bound by these Terms. If you disagree with any part of the terms, then you may not access the Service. 
+
+  
+
+1. Use of the Service 
+
+  
+
+1.1. You must be at least 18 years old to use this Service. 
+
+  
+
+1.2. You are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer. You agree to accept responsibility for all activities that occur under your account or password.
+
+  
+
+1.3. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright and data protection laws). 
+
+  
+
+2. Intellectual Property
+
+  
+
+2.1. The Service and its original content, features, and functionality are and will remain the exclusive property of Pursuit Software and its licensors. The Service is protected by copyright, trademark, and other laws of both the United States and foreign countries. 
+
+  
+
+2.2. Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of Pursuit Software. 
+
+ 
+
+3. Data Protection and Privacy 
+ 
+
+3.1. Our collection and use of your account data are governed by our Privacy Policy. 
+
+ 
+
+3.2. Where you utilize our Service to process the personal data of your clients, employees, or other third parties, you act as the "Data Controller" and Pursuit Software acts as the "Data Processor" under the General Data Protection Regulation (GDPR) and applicable data protection laws. 
+
+ 
+
+3.3. Such processing is exclusively governed by our Data Processing Addendum (DPA), which forms an integral part of these Terms and is incorporated herein by reference. 
+
+ 
+
+3.4. You warrant that you have established a valid lawful basis to collect and transfer any third-party personal data to our platforms, and you agree not to upload highly sensitive personal data (e.g., health information, special categories of data under GDPR Art. 9) unless explicitly supported by a separate written agreement with us. 
+
+  
+
+4. Links To Other Web Sites
+
+  
+
+4.1. Our Service may contain links to third-party web sites or services that are not owned or controlled by Pursuit Software. 
+
+  
+
+4.2. Pursuit Software has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party web sites or services. You further acknowledge and agree that Pursuit Software shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such web sites or services. 
+
+  
+
+5. Termination
+
+  
+
+5.1. We may terminate or suspend access to our Service immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms. 
+
+  
+
+5.2. All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability. 
+
+  
+
+6. Disclaimer
+
+  
+
+6.1. Your use of the Service is at your sole risk. The Service is provided on an "AS IS" and "AS AVAILABLE" basis. The Service is provided without warranties of any kind, whether express or implied, including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, non-infringement or course of performance. 
+
+ 
+
+7. Limitation of Liability
+ 
+
+7.1. To the maximum extent permitted by applicable law, in no event shall Pursuit Software, its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service. 
+
+ 
+
+7.2. Furthermore, Pursuit Software shall not be held liable for any regulatory fines or penalties incurred by you due to your failure to comply with GDPR or other data protection regulations regarding your end-users. 
+
+  
+
+8. Governing Law
+
+  
+
+8.1. These Terms shall be governed and construed in accordance with the laws of your State/Country, without regard to its conflict of law provisions. 
+
+
+
+
+8.2. Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect. 
+
+  
+
+9. Changes
+
+  
+
+9.1. We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice via email or a prominent notice on our platform prior to any new terms taking effect. 
+
+
+
+
+9.2. By continuing to access or use our Service after those revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, please stop using the Service. 
+
+  
+
+10. Contact Us
+
+  
+
+If you have any questions about these Terms, please contact us at: contact@pursuitsoftware.com
+
+ 
+
+DPO: Rajiv Ranjan Pandey 
+
+DPO Email: compliance@pursuitsoftware.com 
+
+DPO Contact No: +91-9147415520
+
+OUR LOCATIONS
+
+GREATER NYC
+
+100 Overlook Center, 
+
+2nd. Floor Princeton, 
+
+New Jersey 08540, USA
+
+BAY AREA
+
+2880 Zanker Road, 
+
+Suite 203, San Jose, California 95134, USA
+
+SOUTH EAST & LATAM
+
+848 Brickell Avenue, Penthouse 5,
+
+Miami, Florida 33131 (P),
+
+USA
+
+KOLKATA, INDIA
+
+SDF Building, Unit # 128, Salt Lake Electronics Complex, Sector V, Kolkata, West Bengal, 700091, India
+
+INDORE, INDIA
+
+DNR 90, Yeshwant Niwas Rd, 569/3, Unit# 301, 3rd floor, Indore, Madhya Pradesh, 452003, India
+
+© 2026 Pursuit Software. All rights reserved.
+
+Cookie Policy
+Terms & Conditions
+Privacy Policy
+
+=== ARIA SNAPSHOT ===
+- img "PURSUIT SOFTWARE"
+- navigation:
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: https://pursuitsoftware.com/
+    - listitem:
+      - link "About Us":
+        - /url: https://pursuitsoftware.com/about-us/
+    - listitem:
+      - link "Services":
+        - /url: https://pursuitsoftware.com/services/
+    - listitem:
+      - link "Blogs & Insights":
+        - /url: https://pursuitsoftware.com/blogs-insights/
+    - listitem:
+      - link "Careers":
+        - /url: https://pursuitsoftware.com/careers/
+    - listitem:
+      - link "Contact Us":
+        - /url: https://pursuitsoftware.com/contact-us/
+- link "CONTACT US":
+  - /url: ./contact-us
+  - img
+  - text: CONTACT US
+- navigation:
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: https://pursuitsoftware.com/
+        - img
+        - text: Home
+    - listitem:
+      - link "About Us":
+        - /url: https://pursuitsoftware.com/about-us/
+        - img
+        - text: About Us
+    - listitem:
+      - link "Services":
+        - /url: https://pursuitsoftware.com/services/
+        - img
+        - text: Services
+    - listitem:
+      - link "Blogs & Insights":
+        - /url: https://pursuitsoftware.com/blogs-insights/
+        - img
+        - text: Blogs & Insights
+    - listitem:
+      - link "Careers":
+        - /url: https://pursuitsoftware.com/careers/
+        - img
+        - text: Careers
+    - listitem:
+      - link "Contact Us":
+        - /url: https://pursuitsoftware.com/contact-us/
+        - img
+        - text: Contact Us
+- img
+- textbox "Search"
+- heading "Terms & Conditions" [level=1]:
+  - strong: Terms & Conditions
+- heading "Scroll Down" [level=2]
+- paragraph: Please read these Terms and Conditions ("Terms", "Terms and Conditions") carefully before using the https://www.pursuitsoftware.com website and related software platforms (the "Service") operated by Pursuit Software ("us", "we", or "our").
+- paragraph
+- paragraph: Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. These Terms apply to all visitors, users, and others who access or use the Service.
+- paragraph
+- paragraph: By accessing or using the Service, you agree to be bound by these Terms. If you disagree with any part of the terms, then you may not access the Service.
+- paragraph
+- heading "1. Use of the Service" [level=5]:
+  - strong: 1. Use of the Service
+- paragraph
+- paragraph: 1.1. You must be at least 18 years old to use this Service.
+- paragraph
+- paragraph: 1.2. You are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer. You agree to accept responsibility for all activities that occur under your account or password.
+- paragraph
+- paragraph: 1.3. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright and data protection laws).
+- paragraph
+- heading "2. Intellectual Property" [level=5]:
+  - strong: 2. Intellectual Property
+- paragraph
+- paragraph: 2.1. The Service and its original content, features, and functionality are and will remain the exclusive property of Pursuit Software and its licensors. The Service is protected by copyright, trademark, and other laws of both the United States and foreign countries.
+- paragraph
+- paragraph: 2.2. Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of Pursuit Software.
+- paragraph
+- heading "3. Data Protection and Privacy" [level=5]:
+  - strong: 3. Data Protection and Privacy
+- heading [level=5]:
+  - strong
+- paragraph: 3.1. Our collection and use of your account data are governed by our Privacy Policy.
+- paragraph
+- paragraph: 3.2. Where you utilize our Service to process the personal data of your clients, employees, or other third parties, you act as the "Data Controller" and Pursuit Software acts as the "Data Processor" under the General Data Protection Regulation (GDPR) and applicable data protection laws.
+- paragraph
+- paragraph: 3.3. Such processing is exclusively governed by our Data Processing Addendum (DPA), which forms an integral part of these Terms and is incorporated herein by reference.
+- paragraph
+- paragraph: 3.4. You warrant that you have established a valid lawful basis to collect and transfer any third-party personal data to our platforms, and you agree not to upload highly sensitive personal data (e.g., health information, special categories of data under GDPR Art. 9) unless explicitly supported by a separate written agreement with us.
+- paragraph
+- heading "4. Links To Other Web Sites" [level=5]:
+  - strong: 4. Links To Other Web Sites
+- paragraph
+- paragraph: 4.1. Our Service may contain links to third-party web sites or services that are not owned or controlled by Pursuit Software.
+- paragraph
+- paragraph: 4.2. Pursuit Software has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party web sites or services. You further acknowledge and agree that Pursuit Software shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such web sites or services.
+- paragraph
+- heading "5. Termination" [level=5]:
+  - strong: 5. Termination
+- paragraph
+- paragraph: 5.1. We may terminate or suspend access to our Service immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.
+- paragraph
+- paragraph: 5.2. All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.
+- paragraph
+- heading "6. Disclaimer" [level=5]:
+  - strong: 6. Disclaimer
+- paragraph
+- paragraph: 6.1. Your use of the Service is at your sole risk. The Service is provided on an "AS IS" and "AS AVAILABLE" basis. The Service is provided without warranties of any kind, whether express or implied, including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, non-infringement or course of performance.
+- paragraph
+- heading "7. Limitation of Liability" [level=5]:
+  - strong: 7. Limitation of Liability
+- heading [level=5]:
+  - strong
+- paragraph: 7.1. To the maximum extent permitted by applicable law, in no event shall Pursuit Software, its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service.
+- paragraph
+- paragraph: 7.2. Furthermore, Pursuit Software shall not be held liable for any regulatory fines or penalties incurred by you due to your failure to comply with GDPR or other data protection regulations regarding your end-users.
+- paragraph
+- heading "8. Governing Law" [level=5]:
+  - strong: 8. Governing Law
+- paragraph
+- paragraph: 8.1. These Terms shall be governed and construed in accordance with the laws of your State/Country, without regard to its conflict of law provisions.
+- paragraph
+- paragraph: 8.2. Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect.
+- paragraph
+- heading "9. Changes" [level=5]:
+  - strong: 9. Changes
+- paragraph
+- paragraph: 9.1. We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice via email or a prominent notice on our platform prior to any new terms taking effect.
+- paragraph
+- paragraph: 9.2. By continuing to access or use our Service after those revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, please stop using the Service.
+- paragraph
+- heading "10. Contact Us" [level=5]:
+  - strong: 10. Contact Us
+- paragraph
+- paragraph:
+  - text: "If you have any questions about these Terms, please contact us at:"
+  - link "contact@pursuitsoftware.com":
+    - /url: mailto:contact@pursuitsoftware.com
+- paragraph:
+  - link:
+    - /url: mailto:contact@pursuitsoftware.com
+- paragraph: "DPO: Rajiv Ranjan Pandey"
+- paragraph:
+  - 'link "DPO Email: compliance@pursuitsoftware.com"':
+    - /url: mailto:compliance@pursuitsoftware.com
+- paragraph: "DPO Contact No: +91-9147415520"
+- img
+- paragraph:
+  - strong: OUR LOCATIONS
+- paragraph:
+  - strong: GREATER NYC
+- paragraph:
+  - strong: 100 Overlook Center,
+- paragraph:
+  - strong: 2nd. Floor Princeton,
+- paragraph:
+  - strong: New Jersey 08540, USA
+- paragraph:
+  - strong: BAY AREA
+- paragraph:
+  - strong: 2880 Zanker Road,
+- paragraph:
+  - strong: Suite 203, San Jose, California 95134, USA
+- paragraph:
+  - strong: SOUTH EAST & LATAM
+- paragraph:
+  - strong: 848 Brickell Avenue, Penthouse 5,
+- paragraph:
+  - strong: Miami, Florida 33131 (P),
+- paragraph:
+  - strong: USA
+- paragraph:
+  - strong: KOLKATA, INDIA
+- paragraph:
+  - strong: "SDF Building, Unit # 128, Salt Lake Electronics Complex, Sector V, Kolkata, West Bengal, 700091, India"
+- paragraph:
+  - strong: INDORE, INDIA
+- paragraph:
+  - strong: DNR 90, Yeshwant Niwas Rd, 569/3, Unit# 301, 3rd floor, Indore, Madhya Pradesh, 452003, India
+- contentinfo:
+  - separator
+  - paragraph: © 2026 Pursuit Software. All rights reserved.
+  - navigation:
+    - list:
+      - listitem:
+        - link "Cookie Policy":
+          - /url: https://pursuitsoftware.com/cookie-policy/
+      - listitem:
+        - link "Terms & Conditions":
+          - /url: https://pursuitsoftware.com/terms-conditions/
+      - listitem:
+        - link "Privacy Policy":
+          - /url: https://pursuitsoftware.com/privacy-policy-2/
+  - link:
+    - /url: https://www.linkedin.com/company/pursuit-software/
+    - img
+  - link:
+    - /url: ./contact-us
+    - img
+
+=== MAIN HTML ===
+<body class="page-template page-template-brizy-blank-template page-template-brizy-blank-template-php page page-id-5343 wp-custom-logo wp-embed-responsive brz brz-mm-wrapper">
+    <div class="brz-root__container brz-reset-all brz brz-mm-page brz-mm-slideout" id="mm-0"><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" id="i2EJY7RKm3gh_e4e7a729afc4d8b8aae5" class="brz-menu brz-menu__preview brz-menu__mmenu brz-css-meub2 brz-mm-menu brz-mm-menu_offcanvas brz-mm-menu_theme-dark brz-mm-menu_pagedim-black brz-mm-menu_border-full brz-mm-menu_position-front brz-mm-menu_position-left" aria-hidden="true"><div class="brz-mm-panels"><div id="mm-7" class="brz-mm-panel brz-mm-panel_opened"><div class="brz-mm-navbar"><a class="brz-mm-navbar__title" href="#mm-7"><span>Menu</span></a></div><ul class="brz-menu__ul brz-mm-listview" data-menu-items-active="cb488423e206bd7b3b1acafe24c7477c"><li data-menu-item-id="b04775390d25bc273d58cd20d313021a" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/cookie-policy/" title="Cookie Policy"><span class="brz-span">Cookie Policy</span></a></li><li data-menu-item-id="cb488423e206bd7b3b1acafe24c7477c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5343 current_page_item brz-menu__item--current brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/terms-conditions/" title="Terms &amp; Conditions"><span class="brz-span">Terms &amp; Conditions</span></a></li><li data-menu-item-id="2b3d336bbacb6050654a202b7d93927d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/privacy-policy-2/" title="Privacy Policy"><span class="brz-span">Privacy Policy</span></a></li></ul></div></div></nav><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" id="jCFbDrbAthF0_e4e7a729afc4d8b8aae5" class="brz-menu brz-menu__preview brz-menu__mmenu brz-menu--has-dropdown brz-css-kbHy9 brz-css-hGxOp brz-mm-menu brz-mm-menu_offcanvas brz-mm-menu_theme-dark brz-mm-menu_pagedim-black brz-mm-menu_border-full brz-mm-menu_position-front brz-mm-menu_position-left" aria-hidden="true"><div class="brz-mm-panels"><div id="mm-4" class="brz-mm-panel brz-mm-panel_opened"><div class="brz-mm-navbar brz-mm-navbar_sticky"><a class="brz-mm-navbar__title" href="#mm-4"><span>Menu</span></a></div><ul class="brz-menu__ul brz-mm-listview" data-menu-items-active=""><li data-menu-item-id="41ecccc1acabbf8e7732aa31b2df59af" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page menu-item-home brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/" title="Home"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/home-minimal.svg#nc_icon"></use></svg><span class="brz-span">Home</span></a></li><li data-menu-item-id="fc1827d161ff5c4cefaf32df10871fdb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/about-us/" title="About Us"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/family.svg#nc_icon"></use></svg><span class="brz-span">About Us</span></a></li><li data-menu-item-id="f553251291048131e73a0d70386d6f85" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem brz-mm-listitem_vertical"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/services/" title="Services"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/settings-gear-65.svg#nc_icon"></use></svg><span class="brz-span">Services</span></a><a class="brz-mm-btn brz-mm-btn_next brz-mm-listitem__btn" href="#mm-5"><span class="brz-mm-sronly">Toggle submenu</span></a><div id="mm-5" class="brz-mm-panel brz-mm-hidden" aria-hidden="true"><ul class="brz-menu__sub-menu brz-mm-listview"><li data-menu-item-id="d568ef37047a389d956a571ea84fb948" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/product-engineering/" title="Product Engineering"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/settings.svg#nc_icon"></use></svg><span class="brz-span">Product Engineering</span></a></li><li data-menu-item-id="eb98883e5465987a7a110a1ffa1b645d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/cloud/" title="Cloud"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/cloud-25.svg#nc_icon"></use></svg><span class="brz-span">Cloud</span></a></li><li data-menu-item-id="c2550318160c54984569057295ac03da" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/strategic-consulting/" title="Strategic Consulting"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/b-check.svg#nc_icon"></use></svg><span class="brz-span">Strategic Consulting</span></a></li><li data-menu-item-id="665800b383d08bb9876ef0ed37f039cb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/security-consulting/" title="Security Consulting"><span class="brz-span">Security Consulting</span></a></li></ul></div></li><li data-menu-item-id="dfb98c9e7a9e936fd686d6fd1ea1d11f" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/blogs-insights/" title="Blogs &amp; Insights"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/signature.svg#nc_icon"></use></svg><span class="brz-span">Blogs &amp; Insights</span></a></li><li data-menu-item-id="b75b1436086c633dcba350ae9013c970" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem brz-mm-listitem_vertical"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/careers/" title="Careers"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/bulb-63.svg#nc_icon"></use></svg><span class="brz-span">Careers</span></a><a class="brz-mm-btn brz-mm-btn_next brz-mm-listitem__btn" href="#mm-6"><span class="brz-mm-sronly">Toggle submenu</span></a><div id="mm-6" class="brz-mm-panel brz-mm-hidden" aria-hidden="true"><ul class="brz-menu__sub-menu brz-mm-listview"><li data-menu-item-id="3e6e124bb6a2ff41f24d37fa6ea0e1a7" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/current-openings/" title="Current Openings"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/briefcase-24.svg#nc_icon"></use></svg><span class="brz-span">Current Openings</span></a></li><li data-menu-item-id="965c7b4cdcafe4d5358d3c1e4a645550" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/join-us/" title="Join Us"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/handshake.svg#nc_icon"></use></svg><span class="brz-span">Join Us</span></a></li></ul></div></li><li data-menu-item-id="51003264eeb26d933cb9be8daa2a944c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/contact-us/" title="Contact Us"><svg class="brz-icon-svg align-[initial] brz-mm-menu__item__icon"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/send-2.svg#nc_icon"></use></svg><span class="brz-span">Contact Us</span></a></li></ul></div></div></nav><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" id="russoOUZAk6A_e4e7a729afc4d8b8aae5" class="brz-menu brz-menu__preview brz-menu__mmenu brz-menu--has-dropdown brz-css-kbHy9 brz-css-a67tV brz-mm-menu brz-mm-menu_offcanvas brz-mm-menu_theme-dark brz-mm-menu_pagedim-black brz-mm-menu_border-full brz-mm-menu_position-front brz-mm-menu_position-left" aria-hidden="true"><div class="brz-mm-panels"><div id="mm-1" class="brz-mm-panel brz-mm-panel_opened"><div class="brz-mm-navbar brz-mm-navbar_sticky"><a class="brz-mm-navbar__title" href="#mm-1"><span>Menu</span></a></div><ul class="brz-menu__ul brz-mm-listview" data-menu-items-active=""><li data-menu-item-id="41ecccc1acabbf8e7732aa31b2df59af" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page menu-item-home brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/" title="Home"><span class="brz-span">Home</span></a></li><li data-menu-item-id="fc1827d161ff5c4cefaf32df10871fdb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/about-us/" title="About Us"><span class="brz-span">About Us</span></a></li><li data-menu-item-id="f553251291048131e73a0d70386d6f85" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem brz-mm-listitem_vertical"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/services/" title="Services"><span class="brz-span">Services</span></a><a class="brz-mm-btn brz-mm-btn_next brz-mm-listitem__btn" href="#mm-2"><span class="brz-mm-sronly">Toggle submenu</span></a><div id="mm-2" class="brz-mm-panel brz-mm-hidden" aria-hidden="true"><ul class="brz-menu__sub-menu brz-mm-listview"><li data-menu-item-id="d568ef37047a389d956a571ea84fb948" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/product-engineering/" title="Product Engineering"><span class="brz-span">Product Engineering</span></a></li><li data-menu-item-id="eb98883e5465987a7a110a1ffa1b645d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/cloud/" title="Cloud"><span class="brz-span">Cloud</span></a></li><li data-menu-item-id="c2550318160c54984569057295ac03da" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/strategic-consulting/" title="Strategic Consulting"><span class="brz-span">Strategic Consulting</span></a></li><li data-menu-item-id="665800b383d08bb9876ef0ed37f039cb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/security-consulting/" title="Security Consulting"><span class="brz-span">Security Consulting</span></a></li></ul></div></li><li data-menu-item-id="dfb98c9e7a9e936fd686d6fd1ea1d11f" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/blogs-insights/" title="Blogs &amp; Insights"><span class="brz-span">Blogs &amp; Insights</span></a></li><li data-menu-item-id="b75b1436086c633dcba350ae9013c970" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem brz-mm-listitem_vertical"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/careers/" title="Careers"><span class="brz-span">Careers</span></a><a class="brz-mm-btn brz-mm-btn_next brz-mm-listitem__btn" href="#mm-3"><span class="brz-mm-sronly">Toggle submenu</span></a><div id="mm-3" class="brz-mm-panel brz-mm-hidden" aria-hidden="true"><ul class="brz-menu__sub-menu brz-mm-listview"><li data-menu-item-id="3e6e124bb6a2ff41f24d37fa6ea0e1a7" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/current-openings/" title="Current Openings"><span class="brz-span">Current Openings</span></a></li><li data-menu-item-id="965c7b4cdcafe4d5358d3c1e4a645550" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/join-us/" title="Join Us"><span class="brz-span">Join Us</span></a></li></ul></div></li><li data-menu-item-id="51003264eeb26d933cb9be8daa2a944c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-mm-listitem"><a class="brz-a brz-mm-listitem__text" target="" href="https://pursuitsoftware.com/contact-us/" title="Contact Us"><span class="brz-span">Contact Us</span></a></li></ul></div></div></nav><section id="1f76388be45299acbfd0_kTHuJWLnxo1K" class="brz-section brz-section__header brz-css-jk7P4"><div class="brz-section__header--animated brz-css-jk7P4"><div class="brz-section__header-sticky-item brz-css-crQH2 brz-css-fbwqf" data-brz-custom-id="doZ4WnBgRaOT"><div class="brz-bg"><div class="brz-bg-color"></div></div><div class="brz-container brz-css-cmvAW brz-css-hXoNo"><div class="brz-row__container brz-css-u6pBk brz-css-tQljX" data-brz-custom-id="ieKE6_FlzjQR"><div class="brz-bg"></div><div class="brz-row brz-css-gLDTI brz-css-atGIT"><div class="brz-columns brz-css-eMMsk brz-css-aAWIn" data-brz-custom-id="n_eIfEV7lY85"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT brz-css-jRVrO"><div id="" class="brz-css-tvv04 brz-css-fuM9A brz-wrapper"><div class="brz-image brz-css-lTKtW" data-brz-custom-id="zZaKyp7v4gm4"><picture class="brz-picture brz-d-block brz-p-relative brz-css-gO9HV"><source srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-58x55x0x0x58x55x1761233766.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-116x110x0x0x116x110x1761233766.png 2x" media="(min-width: 992px)"><source srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-197x185x0x0x197x185x1761233766.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-394x370x0x0x394x370x1761233766.png 2x" media="(min-width: 768px)"><img decoding="async" class="brz-img" srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-56x53x0x0x56x53x1761233766.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-112x106x0x0x112x106x1761233766.png 2x" src="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-58x55x0x0x58x55x1761233766.png" alt="PURSUIT SOFTWARE" draggable="false" loading="lazy"></picture></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-mmB5j" data-brz-custom-id="ktToW42OqrFQ"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT brz-css-sNrH5"><div id="" class="brz-css-tvv04 brz-css-lPZIk brz-wrapper"><div class="brz-menu__container brz-css-qwBJy" data-mmenu-id="#russoOUZAk6A_e4e7a729afc4d8b8aae5" data-mmenu-position="position-left" data-mmenu-title="Menu" data-mmenu-stickytitle="on" data-mmenu-closingicon="%7B%22desktop%22%3A%22off%22%2C%22tablet%22%3A%22off%22%2C%22mobile%22%3A%22off%22%7D" data-brz-custom-id="russoOUZAk6A"><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" class="brz-menu brz-menu__preview brz-css-bfLzj brz-css-j11ye"><ul class="brz-menu__ul" data-menu-items-active=""><li data-menu-item-id="41ecccc1acabbf8e7732aa31b2df59af" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page menu-item-home"><a class="brz-a" target="" href="https://pursuitsoftware.com/" title="Home"><span class="brz-span">Home</span></a></li><li data-menu-item-id="fc1827d161ff5c4cefaf32df10871fdb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/about-us/" title="About Us"><span class="brz-span">About Us</span></a></li><li data-menu-item-id="f553251291048131e73a0d70386d6f85" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-menu__item-dropdown"><a class="brz-a" target="" href="https://pursuitsoftware.com/services/" title="Services"><span class="brz-span">Services</span></a><ul class="brz-menu__sub-menu" style="--offset: 5px; position: absolute; inset: 0px auto auto 0px; margin: 0px; transform: translate(0px, 31px);" data-popper-reference-hidden="" data-popper-placement="bottom-start"><li data-menu-item-id="d568ef37047a389d956a571ea84fb948" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/product-engineering/" title="Product Engineering"><span class="brz-span">Product Engineering</span></a></li><li data-menu-item-id="eb98883e5465987a7a110a1ffa1b645d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/cloud/" title="Cloud"><span class="brz-span">Cloud</span></a></li><li data-menu-item-id="c2550318160c54984569057295ac03da" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/strategic-consulting/" title="Strategic Consulting"><span class="brz-span">Strategic Consulting</span></a></li><li data-menu-item-id="665800b383d08bb9876ef0ed37f039cb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/security-consulting/" title="Security Consulting"><span class="brz-span">Security Consulting</span></a></li></ul></li><li data-menu-item-id="dfb98c9e7a9e936fd686d6fd1ea1d11f" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/blogs-insights/" title="Blogs &amp; Insights"><span class="brz-span">Blogs &amp; Insights</span></a></li><li data-menu-item-id="b75b1436086c633dcba350ae9013c970" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-menu__item-dropdown"><a class="brz-a" target="" href="https://pursuitsoftware.com/careers/" title="Careers"><span class="brz-span">Careers</span></a><ul class="brz-menu__sub-menu" style="--offset: 5px; position: absolute; inset: 0px auto auto 0px; margin: 0px; transform: translate(0px, 31px);" data-popper-reference-hidden="" data-popper-placement="bottom-start"><li data-menu-item-id="3e6e124bb6a2ff41f24d37fa6ea0e1a7" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/current-openings/" title="Current Openings"><span class="brz-span">Current Openings</span></a></li><li data-menu-item-id="965c7b4cdcafe4d5358d3c1e4a645550" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/join-us/" title="Join Us"><span class="brz-span">Join Us</span></a></li></ul></li><li data-menu-item-id="51003264eeb26d933cb9be8daa2a944c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/contact-us/" title="Contact Us"><span class="brz-span">Contact Us</span></a></li></ul></nav><div class="brz-mm-menu__icon"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/editor/menu-3.svg#brz_icon"></use></svg></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-ebx6D" data-brz-custom-id="nPThkT5qozpC"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div class="brz-wrapper-clone brz-css-jivEC"><div class="brz-d-xs-flex brz-flex-xs-wrap brz-css-nliBD brz-css-gKwJC" data-brz-custom-id=""><div class="brz-wrapper-clone__item" id="mWVvkVUnfKrW"><a class="brz-a brz-btn brz-css-nNxx7 brz-css-zJ1SB brz-css-jLapM" href="./contact-us" target="_self" rel="noopener" data-brz-link-type="external" data-brz-custom-id="mWVvkVUnfKrW"><svg class="brz-icon-svg align-[initial] brz-css-yEZet brz-css-svhw6"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/glyph/tail-right.svg#nc_icon"></use></svg><span data-brz-translate-text="1" class="brz-span brz-text__editor" contenteditable="false" style="">CONTACT US</span></a></div></div></div></div></div></div></div></div></div></div><div class="brz-section__menu-item brz-css-unoKW brz-css-gNImw" data-brz-custom-id="jFAYXt7OgkNN"><div class="brz-bg"><div class="brz-bg-color"></div></div><div class="brz-container brz-css-hBTtj brz-css-tvK4m"><div class="brz-row__container brz-css-u6pBk brz-css-neM50" data-brz-custom-id="s9Fd_YlfUg7i"><div class="brz-bg"></div><div class="brz-row brz-css-gLDTI brz-css-gkfTB"><div class="brz-columns brz-css-eMMsk brz-css-qGQZh" data-brz-custom-id="zrd1AP5oxktv"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT brz-css-eZa2h"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-image brz-css-aBQPb" data-brz-custom-id="cnp0qnzEXKaK"><picture class="brz-picture brz-d-block brz-p-relative brz-css-njdOR"><source srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-67x63x0x0x67x63x1761236992.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-134x126x0x0x134x126x1761236992.png 2x" media="(min-width: 992px)"><source srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-29x27x0x0x29x27x1761236992.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-58x54x0x0x58x54x1761236992.png 2x" media="(min-width: 768px)"><img decoding="async" class="brz-img" srcset="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-33x31x0x0x33x31x1761236992.png 1x, https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-66x62x0x0x66x62x1761236992.png 2x" src="https://pursuitsoftware.com/wp-content/uploads/brizy/imgs/PursuitSoftwareLogo-67x63x0x0x67x63x1761236992.png" alt="" draggable="false" loading="lazy"></picture></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-sMH8f" data-brz-custom-id="rYwWS29z6hty"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT brz-css-dQuwb"><div id="" class="brz-css-tvv04 brz-css-i1pEJ brz-wrapper"><div class="brz-menu__container brz-css-qwBJy brz-css-n6s3t" data-mmenu-id="#jCFbDrbAthF0_e4e7a729afc4d8b8aae5" data-mmenu-position="position-left" data-mmenu-title="Menu" data-mmenu-stickytitle="on" data-mmenu-closingicon="%7B%22desktop%22%3A%22off%22%2C%22tablet%22%3A%22off%22%2C%22mobile%22%3A%22off%22%7D" data-brz-custom-id="jCFbDrbAthF0"><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" class="brz-menu brz-menu__preview brz-css-bfLzj brz-css-rtsEA"><ul class="brz-menu__ul" data-menu-items-active=""><li data-menu-item-id="41ecccc1acabbf8e7732aa31b2df59af" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page menu-item-home"><a class="brz-a" target="" href="https://pursuitsoftware.com/" title="Home" data-qa-ref="e1"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/home-minimal.svg#nc_icon"></use></svg><span class="brz-span">Home</span></a></li><li data-menu-item-id="fc1827d161ff5c4cefaf32df10871fdb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/about-us/" title="About Us" data-qa-ref="e2"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/family.svg#nc_icon"></use></svg><span class="brz-span">About Us</span></a></li><li data-menu-item-id="f553251291048131e73a0d70386d6f85" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-menu__item-dropdown"><a class="brz-a" target="" href="https://pursuitsoftware.com/services/" title="Services" data-qa-ref="e3"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/settings-gear-65.svg#nc_icon"></use></svg><span class="brz-span">Services</span></a><ul class="brz-menu__sub-menu" style="--offset: 5px; position: absolute; inset: 0px auto auto 0px; margin: 0px; transform: translate(0px, 54px);" data-popper-placement="bottom-start"><li data-menu-item-id="d568ef37047a389d956a571ea84fb948" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/product-engineering/" title="Product Engineering"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/settings.svg#nc_icon"></use></svg><span class="brz-span">Product Engineering</span></a></li><li data-menu-item-id="eb98883e5465987a7a110a1ffa1b645d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/cloud/" title="Cloud"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/cloud-25.svg#nc_icon"></use></svg><span class="brz-span">Cloud</span></a></li><li data-menu-item-id="c2550318160c54984569057295ac03da" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/strategic-consulting/" title="Strategic Consulting"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/b-check.svg#nc_icon"></use></svg><span class="brz-span">Strategic Consulting</span></a></li><li data-menu-item-id="665800b383d08bb9876ef0ed37f039cb" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/security-consulting/" title="Security Consulting"><span class="brz-span">Security Consulting</span></a></li></ul></li><li data-menu-item-id="dfb98c9e7a9e936fd686d6fd1ea1d11f" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/blogs-insights/" title="Blogs &amp; Insights" data-qa-ref="e4"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/signature.svg#nc_icon"></use></svg><span class="brz-span">Blogs &amp; Insights</span></a></li><li data-menu-item-id="b75b1436086c633dcba350ae9013c970" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page brz-menu__item-dropdown"><a class="brz-a" target="" href="https://pursuitsoftware.com/careers/" title="Careers" data-qa-ref="e5"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/bulb-63.svg#nc_icon"></use></svg><span class="brz-span">Careers</span></a><ul class="brz-menu__sub-menu" style="--offset: 5px; position: absolute; inset: 0px auto auto 0px; margin: 0px; transform: translate(0px, 54px);" data-popper-placement="bottom-start"><li data-menu-item-id="3e6e124bb6a2ff41f24d37fa6ea0e1a7" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/current-openings/" title="Current Openings"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/briefcase-24.svg#nc_icon"></use></svg><span class="brz-span">Current Openings</span></a></li><li data-menu-item-id="965c7b4cdcafe4d5358d3c1e4a645550" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/join-us/" title="Join Us"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/handshake.svg#nc_icon"></use></svg><span class="brz-span">Join Us</span></a></li></ul></li><li data-menu-item-id="51003264eeb26d933cb9be8daa2a944c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/contact-us/" title="Contact Us" data-qa-ref="e6"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/outline/send-2.svg#nc_icon"></use></svg><span class="brz-span">Contact Us</span></a></li></ul></nav><div class="brz-mm-menu__icon"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/editor/menu-3.svg#brz_icon"></use></svg></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-bFlMW" data-brz-custom-id="rrdVRNyg2pfM"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT brz-css-iUOqw"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-search-container brz-search-container--minimal brz-css-mCCUg brz-css-fwtZF" data-brz-custom-id="mhKrJL5AmuZ6"><form class="brz-form brz-search-form" action="https://pursuitsoftware.com" method="get"><svg class="brz-icon-svg align-[initial] brz-search-icon__style1"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/editor/search.svg#brz_icon"></use></svg><input name="s" class="brz-input brz-search" placeholder="Search" data-qa-ref="e7" style=""></form></div></div></div></div></div></div></div></div></section><section id="834a769654c69bf1b7a1_kYqUUnhU4myH" class="brz-section brz-css-ghxQH brz-css-tGqVc"><div class="brz-section__content brz-section--fullWidth brz-css-vA8aF brz-css-sDlYF" data-brz-custom-id="tqqBr06yTyg3"><div class="brz-bg"><div class="brz-bg-image"></div></div><div class="brz-container brz-css-fmW_S brz-css-gGfcC"><div class="brz-row__container brz-css-u6pBk" data-brz-custom-id="e66UDGIU9NuO"><div class="brz-bg"></div><div class="brz-row brz-css-gLDTI brz-css-q4OXe"><div class="brz-columns brz-css-eMMsk brz-css-njRGf" data-brz-custom-id="gxl3GTn1_KQN"><div class="brz-bg"><div class="brz-bg-image"></div></div><div class="brz-column__items brz-css-qiDbT brz-css-bw6lA"><div id="" class="brz-css-tvv04 brz-css-tk1h4 brz-wrapper"><div class="brz-spacer brz-css-hWJ2K brz-css-wV7nO"></div></div><div id="" data-brz-iteration-count="1" class="brz-css-tvv04 brz-css-u_gZU brz-wrapper brz-animated brz-css-u_Att brz-css-iJPMi brz-initialized brz-animate-opacity" data-animationid="qizXzAtBMH5l" data-brz-iteration-completed="2"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="x8DTg2_5wxws"><div data-brz-translate-text="1"><h1 class="brz-text-xs-center brz-tp-lg-heading1 brz-text-lg-center brz-fs-xs-46 brz-fss-xs-px brz-fw-xs-400 brz-ls-xs-m_2 brz-lh-xs-1_3 brz-tp-xs-empty brz-css-nKLB1" data-uniq-id="vineX" data-generated-css="brz-css-abrUn"><strong class="brz-cp-color8">Terms &amp; Conditions</strong></h1></div></div></div><div id="" data-brz-iteration-count="1" class="brz-css-tvv04 brz-css-vDo01 brz-wrapper brz-animated brz-css-fPmmu brz-css-r6sxu brz-initialized brz-animate-opacity" data-animationid="gdnEULsaE5NU" data-brz-iteration-completed="2"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="doH4iLqAcZhv"><div data-brz-translate-text="1"><h2 class="brz-text-xs-center brz-tp-lg-heading2 brz-text-lg-center brz-fss-xs-px brz-fw-xs-300 brz-ls-xs-m_1 brz-lh-xs-1_3 brz-tp-xs-empty brz-fs-xs-34 brz-css-uG2Ek" data-uniq-id="b1pgw" data-generated-css="brz-css-z6qsd"><span class="brz-cp-color3">Scroll Down</span></h2></div></div></div><div id="" class="brz-css-tvv04 brz-css-tk1h4 brz-wrapper"><div class="brz-spacer brz-css-hWJ2K brz-css-x_WbD"></div></div></div></div></div></div></div></div></section><section id="bcc0eb4d1e5976c2c295_gDx6qNTyvSeF" class="brz-section brz-css-ghxQH"><div class="brz-section__content brz-section--boxed brz-css-vA8aF" data-brz-custom-id="jtt1NM_pxszs"><div class="brz-container brz-css-fmW_S"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="rnJaT36zFaGp"><div data-brz-translate-text="1"><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-ee7wA" data-uniq-id="uWG9R" data-generated-css="brz-css-d8k1A"><span class="brz-cp-color7">Please read these Terms and Conditions ("Terms", "Terms and Conditions") carefully before using the https://www.pursuitsoftware.com website and related software platforms (the "Service") operated by Pursuit Software ("us", "we", or "our"). </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-wdPOX" data-uniq-id="fYHh2" data-generated-css="brz-css-jMRXq"><span class="brz-cp-color7"> </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-t3DxE" data-uniq-id="dZqvS" data-generated-css="brz-css-hivnP"><span class="brz-cp-color7">Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. These Terms apply to all visitors, users, and others who access or use the Service. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-z7SdD" data-uniq-id="chfBz" data-generated-css="brz-css-sfsx0"><br></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-g3wql" data-uniq-id="o_LSL" data-generated-css="brz-css-hPfzG"><span class="brz-cp-color7">By accessing or using the Service, you agree to be bound by these Terms. If you disagree with any part of the terms, then you may not access the Service. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-euMhv" data-uniq-id="aKa3_" data-generated-css="brz-css-pKTql"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-tp-lg-heading5 ql-align-justify brz-text-lg-justify brz-css-cviP5" data-uniq-id="vktaI" data-generated-css="brz-css-wa4tE"><strong class="brz-cp-color7">1. Use of the Service</strong><span class="brz-cp-color7">&nbsp;</span></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-q0EMO" data-uniq-id="wC332" data-generated-css="brz-css-lVQLC"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-aTnSq" data-uniq-id="w3HbQ" data-generated-css="brz-css-dO0sg"><span class="brz-cp-color7">1.1. You must be at least 18 years old to use this Service.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-dJKrr" data-uniq-id="ok28a" data-generated-css="brz-css-s4HQy"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-wdjTf" data-uniq-id="cwf5G" data-generated-css="brz-css-wI7DX"><span class="brz-cp-color7">1.2. You are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer. You agree to accept responsibility for all activities that occur under your account or password.</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-d5nKO" data-uniq-id="pK771" data-generated-css="brz-css-cGhkL"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-t2_G6" data-uniq-id="pc45Y" data-generated-css="brz-css-bqxQx"><span class="brz-cp-color7">1.3. You may not use the Service for any illegal or unauthorized purpose. You must not, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright and data protection laws).&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-wmSH2" data-uniq-id="iUJ4X" data-generated-css="brz-css-hl0e2"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-zeYCi" data-uniq-id="mmu1q" data-generated-css="brz-css-tHv4O"><strong class="brz-cp-color7" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">2. Intellectual Property</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-dLqf0" data-uniq-id="g075E" data-generated-css="brz-css-lxH2R"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-tPIy9" data-uniq-id="sGjX9" data-generated-css="brz-css-j1um5"><span class="brz-cp-color7">2.1. The Service and its original content, features, and functionality are and will remain the exclusive property of Pursuit Software and its licensors. The Service is protected by copyright, trademark, and other laws of both the United States and foreign countries.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-biDlZ" data-uniq-id="xMudd" data-generated-css="brz-css-loYmq"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-hbjkb" data-uniq-id="euMF8" data-generated-css="brz-css-iQ_bH"><span class="brz-cp-color7">2.2. Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of Pursuit Software.&nbsp;</span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-jRixX" data-uniq-id="r7Oum" data-generated-css="brz-css-dqo3b"><span class="brz-cp-color7"> </span></p><h5 class="brz-ff-lato brz-ft-google brz-fs-lg-16 brz-fss-lg-px brz-fw-lg-400 brz-lh-lg-1_3 brz-ls-lg-0 brz-vfw-lg-400 brz-fwdth-lg-100 brz-fsft-lg-0 brz-bcp-empty brz-text-lg-justify brz-tp-lg-heading5 ql-align-justify brz-css-qeo4D" data-uniq-id="b7HWS" data-generated-css="brz-css-hiddv"><strong class="brz-bold-true brz-cp-color7" style="color: rgb(128, 128, 128); text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px;">3. Data Protection and Privacy </strong></h5><h5 class="brz-ff-lato brz-ft-google brz-fs-lg-16 brz-fss-lg-px brz-fw-lg-400 brz-lh-lg-1_3 brz-ls-lg-0 brz-vfw-lg-400 brz-fwdth-lg-100 brz-fsft-lg-0 brz-bcp-empty brz-text-lg-justify brz-tp-lg-heading5 ql-align-justify brz-css-h0voQ" data-uniq-id="iNw1e" data-generated-css="brz-css-ikBLQ"><strong class="brz-bold-true brz-cp-color7" style="color: rgb(128, 128, 128); text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px;"> </strong></h5><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-kRGfF" data-uniq-id="xwfru" data-generated-css="brz-css-p0our"><span class="brz-cp-color7">3.1. Our collection and use of your account data are governed by our Privacy Policy. </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-hOxIs" data-uniq-id="u2r8R" data-generated-css="brz-css-eOX1q"><span class="brz-cp-color7"> </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-cvGnR" data-uniq-id="lnAQX" data-generated-css="brz-css-hdYT4"><span class="brz-cp-color7">3.2. Where you utilize our Service to process the personal data of your clients, employees, or other third parties, you act as the "Data Controller" and Pursuit Software acts as the "Data Processor" under the General Data Protection Regulation (GDPR) and applicable data protection laws. </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-sLdkp" data-uniq-id="yFJoR" data-generated-css="brz-css-o13hN"><span class="brz-cp-color7"> </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-gRK8x" data-uniq-id="zVx9p" data-generated-css="brz-css-efEyH"><span class="brz-cp-color7">3.3. Such processing is exclusively governed by our Data Processing Addendum (DPA), which forms an integral part of these Terms and is incorporated herein by reference. </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-w0VhU" data-uniq-id="cOxrt" data-generated-css="brz-css-jOZp7"><span class="brz-cp-color7"> </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-hjNDC" data-uniq-id="q2l7E" data-generated-css="brz-css-f4SNs"><span class="brz-cp-color7">3.4. You warrant that you have established a valid lawful basis to collect and transfer any third-party personal data to our platforms, and you agree not to upload highly sensitive personal data (e.g., health information, special categories of data under GDPR Art. 9) unless explicitly supported by a separate written agreement with us. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-ibdGD" data-uniq-id="aoM4B" data-generated-css="brz-css-yeEb_"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-rzAor" data-uniq-id="u1Ook" data-generated-css="brz-css-qfFUo"><strong class="brz-cp-color7 brz-bold-true" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">4. Links To Other Web Sites</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-vnJlr" data-uniq-id="bKUUU" data-generated-css="brz-css-vIc5g"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-mkRyd" data-uniq-id="lDmYg" data-generated-css="brz-css-ycixd"><span class="brz-cp-color7">4.1. Our Service may contain links to third-party web sites or services that are not owned or controlled by Pursuit Software.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-bYrjW" data-uniq-id="lcrFa" data-generated-css="brz-css-zqnZL"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-qCWZP" data-uniq-id="wi0K1" data-generated-css="brz-css-pPPOw"><span class="brz-cp-color7">4.2. Pursuit Software has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party web sites or services. You further acknowledge and agree that Pursuit Software shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with use of or reliance on any such content, goods or services available on or through any such web sites or services.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-iyQg5" data-uniq-id="b0sUH" data-generated-css="brz-css-uEBBt"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-zatxx" data-uniq-id="w1LHX" data-generated-css="brz-css-mcqEk"><strong class="brz-bold-true brz-cp-color7" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">5. Termination</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-s_cES" data-uniq-id="mxzi6" data-generated-css="brz-css-cWOaj"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-e3MqB" data-uniq-id="hTMUD" data-generated-css="brz-css-pbGBk"><span class="brz-cp-color7">5.1. We may terminate or suspend access to our Service immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-uiYTq" data-uniq-id="gi5Ih" data-generated-css="brz-css-rReuu"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-nEoVU" data-uniq-id="bvLPQ" data-generated-css="brz-css-tESej"><span class="brz-cp-color7">5.2. All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-btAhi" data-uniq-id="aGlsr" data-generated-css="brz-css-bX1QR"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-yfTAR" data-uniq-id="aPsN9" data-generated-css="brz-css-f_iQm"><strong class="brz-cp-color7 brz-bold-true" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">6. Disclaimer</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-dSljr" data-uniq-id="jP8Wz" data-generated-css="brz-css-ctXVc"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-jkSDy" data-uniq-id="r2loT" data-generated-css="brz-css-woQBC"><span class="brz-cp-color7">6.1. Your use of the Service is at your sole risk. The Service is provided on an "AS IS" and "AS AVAILABLE" basis. The Service is provided without warranties of any kind, whether express or implied, including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, non-infringement or course of performance.&nbsp;</span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-xqmrp" data-uniq-id="uA00k" data-generated-css="brz-css-neTs4"><span class="brz-cp-color7"> </span></p><h5 class="brz-ff-lato brz-ft-google brz-fs-lg-16 brz-fss-lg-px brz-fw-lg-400 brz-lh-lg-1_3 brz-ls-lg-0 brz-vfw-lg-400 brz-fwdth-lg-100 brz-fsft-lg-0 brz-bcp-empty brz-text-lg-justify brz-tp-lg-heading5 ql-align-justify brz-css-pyZkO" data-uniq-id="eCXr3" data-generated-css="brz-css-uRK5h"><strong class="brz-bold-true brz-cp-color7" style="color: rgb(128, 128, 128); text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px;">7. Limitation of Liability</strong></h5><h5 class="brz-ff-lato brz-ft-google brz-fs-lg-16 brz-fss-lg-px brz-fw-lg-400 brz-lh-lg-1_3 brz-ls-lg-0 brz-vfw-lg-400 brz-fwdth-lg-100 brz-fsft-lg-0 brz-bcp-empty brz-text-lg-justify brz-tp-lg-heading5 ql-align-justify brz-css-lIhzE" data-uniq-id="g0Z8E" data-generated-css="brz-css-oeCWD"><strong class="brz-bold-true brz-cp-color7" style="color: rgb(128, 128, 128); text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px;"> </strong></h5><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-f02KE" data-uniq-id="hQRU2" data-generated-css="brz-css-uBWpf"><span class="brz-cp-color7">7.1. To the maximum extent permitted by applicable law, in no event shall Pursuit Software, its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service. </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-kUprX" data-uniq-id="fFFWf" data-generated-css="brz-css-tEovb"><span class="brz-cp-color7"> </span></p><p class="brz-text-lg-justify brz-tp-lg-paragraph ql-align-justify brz-css-tGdcV" data-uniq-id="noRmH" data-generated-css="brz-css-xKHSy"><span class="brz-cp-color7">7.2. Furthermore, Pursuit Software shall not be held liable for any regulatory fines or penalties incurred by you due to your failure to comply with GDPR or other data protection regulations regarding your end-users. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-nZPL_" data-uniq-id="fGZMf" data-generated-css="brz-css-odm5h"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-g7YiC" data-uniq-id="jwaLH" data-generated-css="brz-css-cmBk7"><strong class="brz-bold-true brz-cp-color7" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">8. Governing Law</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-oRp8D" data-uniq-id="pMj3q" data-generated-css="brz-css-ufuPD"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-nRb9z" data-uniq-id="den_E" data-generated-css="brz-css-wKckl"><span class="brz-cp-color7">8.1. These Terms shall be governed and construed in accordance with the laws of your State/Country, without regard to its conflict of law provisions. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-egcPU" data-uniq-id="rZmEd" data-generated-css="brz-css-yp0xT"><br></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-x74EZ" data-uniq-id="vNP93" data-generated-css="brz-css-h7Z80"><span class="brz-cp-color7">8.2. Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-oURYb" data-uniq-id="oclmf" data-generated-css="brz-css-rPXC_"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-yo_DH" data-uniq-id="yFj7r" data-generated-css="brz-css-rr8l8"><strong class="brz-cp-color7 brz-bold-true" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">9. Changes</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-x5LIh" data-uniq-id="yN5Hj" data-generated-css="brz-css-vNzjX"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-cXJH3" data-uniq-id="p5JIk" data-generated-css="brz-css-b8Cdh"><span class="brz-cp-color7">9.1. We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice via email or a prominent notice on our platform prior to any new terms taking effect. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-css-nVQ16" data-uniq-id="odHQp" data-generated-css="brz-css-vcH9G"><br></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-gi3k_" data-uniq-id="zg5SB" data-generated-css="brz-css-iGpdu"><span class="brz-cp-color7">9.2. By continuing to access or use our Service after those revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, please stop using the Service. </span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-vCLvL" data-uniq-id="t4XkN" data-generated-css="brz-css-c35oH"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><h5 class="brz-bcp-empty brz-fsft-lg-0 brz-fwdth-lg-100 brz-vfw-lg-400 brz-ls-lg-0 brz-lh-lg-1_3 brz-fw-lg-400 brz-fss-lg-px brz-fs-lg-16 brz-ft-google brz-tp-lg-heading5 brz-ff-lato ql-align-justify brz-text-lg-justify brz-css-w4Q0B" data-uniq-id="q4nd8" data-generated-css="brz-css-aiuLE"><strong class="brz-bold-true brz-cp-color7" style="text-shadow: rgba(0, 0, 0, 0) 0px 0px 0px; color: rgb(128, 128, 128);">10. Contact Us</strong></h5><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-center brz-css-lQmvv" data-uniq-id="fceCS" data-generated-css="brz-css-m76WF"><span class="brz-cp-color7">&nbsp;&nbsp;</span></p><p class="brz-tp-lg-paragraph ql-align-justify brz-text-lg-justify brz-css-y5RT2" data-uniq-id="s2jK6" data-generated-css="brz-css-rsxrz"><span class="brz-cp-color7">If you have any questions about these Terms, please contact us at:&nbsp;</span><a class="link--external brz-cp-color7" style="color: rgb(70, 120, 134);" href="mailto:contact@pursuitsoftware.com" data-brz-link-type="external" data-qa-ref="e8">contact@pursuitsoftware.com</a></p><p class="brz-text-lg-justify ql-align-justify brz-tp-lg-paragraph brz-css-tumDz" data-uniq-id="pUFaW" data-generated-css="brz-css-y53B7"><a class="link--external brz-cp-color7" style="color: rgb(70, 120, 134);" href="mailto:contact@pursuitsoftware.com" data-brz-link-type="external" data-qa-ref="e9"> </a></p><p class="brz-text-lg-justify ql-align-justify brz-tp-lg-paragraph brz-css-fqVwk" data-uniq-id="kd1Tb" data-generated-css="brz-css-gqsl7"><span class="brz-cp-color7 brz-span" style="color: rgba(var(--brz-global-color7),1);">DPO: Rajiv Ranjan Pandey </span></p><p class="ql-align-justify brz-tp-lg-paragraph brz-text-lg-justify brz-css-dyV3P" data-uniq-id="hUxMp" data-generated-css="brz-css-eApZ4"><a class="link--external brz-cp-color7" style="color: rgba(var(--brz-global-color7),1);" href="mailto:compliance@pursuitsoftware.com" data-brz-link-type="external" data-qa-ref="e10">DPO Email: compliance@pursuitsoftware.com </a></p><p class="ql-align-justify brz-tp-lg-paragraph brz-css-kORdO" data-uniq-id="t7owI" data-generated-css="brz-css-p2EFs"><span style="color: rgba(var(--brz-global-color7),1);" class="brz-cp-color7">DPO Contact No: +91-9147415520</span></p></div></div></div></div></div></section><section id="b476bdd9ca9b18b1f3f5_gF8HcXXetHp2" class="brz-section brz-css-ghxQH"><div class="brz-section__content brz-section--boxed brz-css-vA8aF brz-css-nySvb" data-brz-custom-id="zI4T9teFcPVP"><div class="brz-bg"><div class="brz-bg-color"></div></div><div class="brz-container brz-css-fmW_S"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-icon-text brz-css-rdVvP" data-brz-custom-id="m9ND9jORZiLD"><div class="brz-icon__container" data-brz-custom-id="rTtrCn8MMnvr"><span class="brz-icon brz-span brz-css-nuAdS brz-css-mYntj"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/glyph/pin-copy.svg#nc_icon"></use></svg></span></div><div class="brz-text-btn"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="lSPrQPcCwDkk"><div data-brz-translate-text="1"><p class="brz-tp-lg-abovetitle brz-css-zcKSX" data-generated-css="brz-css-qjtsx" data-uniq-id="xemcu"><strong class="brz-cp-color8">OUR LOCATIONS</strong></p></div></div></div></div></div><div class="brz-row__container brz-css-u6pBk" data-brz-custom-id="n2_sylU2JZtR"><div class="brz-bg"></div><div class="brz-row brz-css-gLDTI brz-css-q4OXe"><div class="brz-columns brz-css-eMMsk brz-css-c3hX8" data-brz-custom-id="nYNLWzipHGJr"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="w3DpCG5ogRCi"><div data-brz-translate-text="1"><p class="brz-tp-lg-button brz-css-bHTba" data-generated-css="brz-css-tkwjy" data-uniq-id="armiq"><strong class="brz-cp-color8">GREATER NYC</strong></p></div></div></div><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="xyHSUyCcBZjz"><div data-brz-translate-text="1"><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-tqcf8" data-generated-css="brz-css-misqt" data-uniq-id="ydxtt"><strong class="brz-cp-color6">100 Overlook Center, </strong></p><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-wV4SI" data-generated-css="brz-css-rfxnq" data-uniq-id="hozwl"><strong class="brz-cp-color6">2nd. Floor Princeton, </strong></p><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-mRIjH" data-generated-css="brz-css-gqghl" data-uniq-id="khzjs"><strong class="brz-cp-color6">New Jersey 08540, USA</strong></p></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-cMMx9" data-brz-custom-id="aw1s5z6gl6co"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="whkosPw6rOz1"><div data-brz-translate-text="1"><p class="brz-tp-lg-button brz-css-iXXMG" data-generated-css="brz-css-hfhpf" data-uniq-id="ekaft"><strong class="brz-cp-color8">BAY AREA</strong></p></div></div></div><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="uU3KBBxz__ap"><div data-brz-translate-text="1"><p class="brz-lh-sm-undefined brz-lh-xs-1_6 brz-fs-xs-14 brz-ls-sm-undefined brz-ls-xs-0 brz-fw-sm-undefined brz-fw-xs-300 brz-fss-lg-px brz-fw-lg-300 brz-ls-lg-0 brz-lh-lg-1_8 brz-tp-lg-empty brz-ff-quattrocento_sans brz-ft-google brz-fs-lg-13 brz-css-b71sv" data-uniq-id="vklps" data-generated-css="brz-css-dteqd"><strong class="brz-cp-color6">2880 Zanker Road, </strong></p><p class="brz-lh-sm-undefined brz-lh-xs-1_6 brz-fs-xs-14 brz-ls-sm-undefined brz-ls-xs-0 brz-fw-sm-undefined brz-fw-xs-300 brz-fss-lg-px brz-fw-lg-300 brz-ls-lg-0 brz-lh-lg-1_8 brz-tp-lg-empty brz-ff-quattrocento_sans brz-ft-google brz-fs-lg-13 brz-css-aBQ0T" data-uniq-id="qhxdj" data-generated-css="brz-css-otquu"><strong class="brz-cp-color6">Suite 203, San Jose, California 95134, USA</strong></p></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-ph76Z" data-brz-custom-id="cLd2iI7Yefws"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="kdWC5SlNmgKn"><div data-brz-translate-text="1"><p class="brz-tp-lg-button brz-css-aCFOn" data-generated-css="brz-css-kvmfq" data-uniq-id="vdict"><strong class="brz-cp-color8">SOUTH EAST &amp; LATAM</strong></p></div></div></div><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="o19eaIIdAR56"><div data-brz-translate-text="1"><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-qduv8" data-generated-css="brz-css-zputb" data-uniq-id="tyawm"><strong class="brz-cp-color6">848 Brickell Avenue, Penthouse 5,</strong></p><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-oJTTt" data-generated-css="brz-css-zputb" data-uniq-id="tyawm"><strong class="brz-cp-color6">Miami, Florida 33131 (P),</strong></p><p class="brz-fs-lg-13 brz-ft-google brz-ff-quattrocento_sans brz-tp-lg-empty brz-lh-lg-1_8 brz-ls-lg-0 brz-fw-lg-300 brz-fss-lg-px brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-css-exqJa" data-generated-css="brz-css-zputb" data-uniq-id="tyawm"><strong class="brz-cp-color6">USA</strong></p></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-aRsNE" data-brz-custom-id="aWIeolmPMY7B"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="hlWkFjJ48zt4"><div data-brz-translate-text="1"><p class="brz-tp-lg-button brz-css-hZkzc" data-generated-css="brz-css-hwcti" data-uniq-id="zhrbr"><strong class="brz-cp-color8">KOLKATA, INDIA</strong></p></div></div></div><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="qQIIaY_JJrOr"><div data-brz-translate-text="1"><p class="brz-lh-lg-1_8 brz-lh-sm-undefined brz-lh-xs-1_6 brz-fs-xs-14 brz-ls-lg-0 brz-ls-sm-undefined brz-ls-xs-0 brz-ff-quattrocento_sans brz-ft-google brz-fw-lg-300 brz-fw-sm-undefined brz-fw-xs-300 brz-fs-lg-13 brz-tp-lg-empty brz-fss-lg-px brz-css-q1o0T" data-uniq-id="psitr" data-generated-css="brz-css-gopfq"><strong class="brz-cp-color6">SDF Building, Unit # 128, Salt Lake Electronics Complex, Sector V, Kolkata, West Bengal, 700091, India</strong></p></div></div></div></div></div><div class="brz-columns brz-css-eMMsk brz-css-xRRBI" data-brz-custom-id="oGJr4GAZBk8W"><div class="brz-bg"></div><div class="brz-column__items brz-css-qiDbT"><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="qXKQlIjpXrWQ"><div data-brz-translate-text="1"><p class="brz-tp-lg-button brz-css-fGMkv" data-generated-css="brz-css-ujxsd" data-uniq-id="zzqhe"><strong class="brz-cp-color8">INDORE, INDIA</strong></p></div></div></div><div id="" class="brz-css-tvv04 brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-iFKsj" data-brz-custom-id="z8O1kTUGv9p6"><div data-brz-translate-text="1"><p class="brz-fw-xs-300 brz-fw-sm-undefined brz-ls-xs-0 brz-ls-sm-undefined brz-fs-xs-14 brz-lh-xs-1_6 brz-lh-sm-undefined brz-ff-quattrocento_sans brz-ft-google brz-fs-lg-13 brz-fss-lg-px brz-fw-lg-300 brz-ls-lg-0 brz-lh-lg-1_8 brz-tp-lg-empty brz-css-nA3qe" data-generated-css="brz-css-jdCns" data-uniq-id="xEtTK"><strong class="brz-cp-color6">DNR 90, Yeshwant Niwas Rd, 569/3, Unit# 301, 3rd floor, Indore, Madhya Pradesh, 452003, India</strong></p></div></div></div></div></div></div></div></div></div></section>
+<!-- GLOBAL BLOCK [5375]-->
+<footer id="0436c93aaeeacf6165af_lJPrW8EsKYcl" class="brz-footer brz-css-vtryd brz-css-uA7Wz" data-brz-custom-id="lJPrW8EsKYcl"><div class="brz-bg"><div class="brz-bg-color"></div></div><div class="brz-container brz-css-kdbXw"><div id="" class="brz-css-u7K8r brz-wrapper"><div class="brz-line brz-line-default brz-css-mpYeQ brz-css-b42XA" data-brz-custom-id="iXHdMzbnkcBs"><hr class="brz-hr"></div></div><div class="brz-row__container brz-css-rJyAz" data-brz-custom-id="a1MbD927mWET"><div class="brz-bg"></div><div class="brz-row brz-css-dgOnv brz-css-d6EWW"><div class="brz-columns brz-css-v26ZF brz-css-s7J_z" data-brz-custom-id="i2pFjDNZkhaA"><div class="brz-bg"></div><div class="brz-column__items brz-css-kWiIn brz-css-oSuqO"><div id="" class="brz-css-u7K8r brz-css-q8qDq brz-wrapper"><div class="brz-rich-text brz-rich-text__custom brz-css-eqzcI" data-brz-custom-id="nKtK_8CVyW4z"><div data-brz-translate-text="1"><p class="brz-text-sm-center brz-fs-sm-13 brz-fs-xs-14 brz-lh-sm-1_7 brz-text-xs-center brz-fw-xs-300 brz-lh-xs-1_7 brz-fw-sm-300 brz-text-lg-justify brz-tp-lg-paragraph brz-css-y5iSx" data-generated-css="brz-css-oa6K5" data-uniq-id="ueYWE"><span class="brz-cp-color8">© 2026 Pursuit Software. All rights reserved.</span></p></div></div></div></div></div><div class="brz-columns brz-css-v26ZF brz-css-wqVWH" data-brz-custom-id="nP48iAyZymsK"><div class="brz-bg"></div><div class="brz-column__items brz-css-kWiIn brz-css-z9Q4e"><div id="" class="brz-css-u7K8r brz-wrapper"><div class="brz-menu__container brz-css-anE4O" data-mmenu-id="#i2EJY7RKm3gh_e4e7a729afc4d8b8aae5" data-mmenu-position="position-left" data-mmenu-title="Menu" data-mmenu-stickytitle="off" data-mmenu-closingicon="%7B%22desktop%22%3A%22off%22%2C%22tablet%22%3A%22off%22%2C%22mobile%22%3A%22off%22%7D" data-brz-custom-id="i2EJY7RKm3gh"><nav data-mods="%7B%22desktop%22%3A%22horizontal%22%2C%22tablet%22%3A%22horizontal%22%2C%22mobile%22%3A%22horizontal%22%7D" class="brz-menu brz-menu__preview brz-css-qmpKg brz-css-fN1p4"><ul class="brz-menu__ul" data-menu-items-active="cb488423e206bd7b3b1acafe24c7477c"><li data-menu-item-id="b04775390d25bc273d58cd20d313021a" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/cookie-policy/" title="Cookie Policy" data-qa-ref="e11"><span class="brz-span">Cookie Policy</span></a></li><li data-menu-item-id="cb488423e206bd7b3b1acafe24c7477c" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-5343 current_page_item brz-menu__item--current"><a class="brz-a" target="" href="https://pursuitsoftware.com/terms-conditions/" title="Terms &amp; Conditions" data-qa-ref="e12"><span class="brz-span">Terms &amp; Conditions</span></a></li><li data-menu-item-id="2b3d336bbacb6050654a202b7d93927d" class="brz-menu__item menu-item menu-item-type-post_type menu-item-object-page"><a class="brz-a" target="" href="https://pursuitsoftware.com/privacy-policy-2/" title="Privacy Policy" data-qa-ref="e13"><span class="brz-span">Privacy Policy</span></a></li></ul></nav><div class="brz-mm-menu__icon"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/editor/menu-3.svg#brz_icon"></use></svg></div></div></div></div></div><div class="brz-columns brz-css-v26ZF brz-css-foRuR" data-brz-custom-id="sAbKuYrv9KI1"><div class="brz-bg"></div><div class="brz-column__items brz-css-kWiIn brz-css-t1xcF"><div class="brz-wrapper-clone brz-css-hrLPo"><div class="brz-d-xs-flex brz-flex-xs-wrap brz-css-c1glX brz-css-q0lGF" data-brz-custom-id=""><div class="brz-wrapper-clone__item" id="nZZATpa1AAfw"><div class="brz-icon__container" data-brz-custom-id="nZZATpa1AAfw"><a class="brz-a" href="https://www.linkedin.com/company/pursuit-software/" target="_blank" rel="noopener" data-brz-link-type="external" data-qa-ref="e14"><span class="brz-icon brz-span brz-css-eQqP6 brz-css-cC0Fd"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/glyph/logo-linkedin.svg#nc_icon"></use></svg></span></a></div></div><div class="brz-wrapper-clone__item" id="wJ0CfV0KcXTj"><div class="brz-icon__container" data-brz-custom-id="wJ0CfV0KcXTj"><a class="brz-a" href="./contact-us" target="_blank" rel="noopener" data-brz-link-type="external" data-qa-ref="e15"><span class="brz-icon brz-span brz-css-eQqP6 brz-css-qHxiR"><svg class="brz-icon-svg align-[initial]"><use href="/wp-content/plugins/brizy/public/editor-build/prod/editor/icons/glyph/email-83.svg#nc_icon"></use></svg></span></a></div></div></div></div></div></div></div></div></div></footer>
+    
+<!-- END GLOBAL BLOCK [5375]-->
+
+<div class="brz-mm-wrapper__blocker brz-mm-slideout"><a href="#mm-0"><span class="brz-mm-sronly">Close menu</span></a></div></div>
+    		<style>
+			:root {
+				-webkit-user-select: none;
+				-webkit-touch-callout: none;
+				-ms-user-select: none;
+				-moz-user-select: none;
+				user-select: none;
+			}
+		</style>
+		<script type="text/javascript">
+			/*<![CDATA[*/
+			document.oncontextmenu = function(event) {
+				if (event.target.tagName != 'INPUT' && event.target.tagName != 'TEXTAREA') {
+					event.preventDefault();
+				}
+			};
+			document.ondragstart = function() {
+				if (event.target.tagName != 'INPUT' && event.target.tagName != 'TEXTAREA') {
+					event.preventDefault();
+				}
+			};
+			/*]]>*/
+		</script>
+		<script src="https://pursuitsoftware.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js"></script>
+<script id="starter-templates-zip-preview-js-extra">
+var starter_templates_zip_preview = {"AstColorPaletteVarPrefix":"--ast-global-","AstEleColorPaletteVarPrefix":"--ast-global-"};
+</script>
+<script src="https://pursuitsoftware.com/wp-content/plugins/astra-sites/inc/lib/onboarding/assets/dist/template-preview/main.js?ver=06758d4d807d9d22c6ea" id="starter-templates-zip-preview-js"></script>
+<script id="ct-scripts-js-extra">
+var ct_localizations = {"ajax_url":"https:\/\/pursuitsoftware.com\/wp-admin\/admin-ajax.php","public_url":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/","rest_url":"https:\/\/pursuitsoftware.com\/wp-json\/","search_url":"https:\/\/pursuitsoftware.com\/search\/QUERY_STRING\/","show_more_text":"Show more","more_text":"More","search_live_results":"Search results","search_live_no_results":"No results","search_live_no_result":"No results","search_live_one_result":"You got %s result. Please press Tab to select it.","search_live_many_results":"You got %s results. Please press Tab to select one.","clipboard_copied":"Copied!","clipboard_failed":"Failed to Copy","expand_submenu":"Expand dropdown menu","collapse_submenu":"Collapse dropdown menu","dynamic_js_chunks":[],"dynamic_styles":{"lazy_load":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/non-critical-styles.min.css?ver=2.0.73","search_lazy":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/non-critical-search-styles.min.css?ver=2.0.73","back_to_top":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/back-to-top.min.css?ver=2.0.73"},"dynamic_styles_selectors":[{"selector":".ct-header-cart, #woo-cart-panel","url":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/cart-header-element-lazy.min.css?ver=2.0.73"},{"selector":".flexy","url":"https:\/\/pursuitsoftware.com\/wp-content\/themes\/blocksy\/static\/bundle\/flexy.min.css?ver=2.0.73"}]};
+</script>
+<script src="https://pursuitsoftware.com/wp-content/themes/blocksy/static/bundle/main.js?ver=2.0.73" id="ct-scripts-js"></script>
+<script class="brz-script brz-script-preview-lib" data-brz-group="group-1_3" src="https://pursuitsoftware.com/wp-content/plugins/brizy/public/editor-build/prod/editor/js/group-1_3.min.js?ver=298-wp" id="brizy-asset-group-1_3-20-js"></script>
+<script class="brz-script brz-script-preview-lib-pro" data-brz-group="group-1_2" src="https://pursuitsoftware.com/wp-content/plugins/brizy-pro/public/editor-build/prod/js/group-1_2.pro.min.js?ver=172-wp" id="brizy-asset-group-1_2-21-js"></script>
+<script class="brz-script brz-script-preview-pro" src="https://pursuitsoftware.com/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=172-wp" id="brizy-asset-main-30-js"></script>
+<script id="brizy-asset-main-30-js-after">
+document.addEventListener('DOMContentLoaded', () => window.Brz.emit("init.dom", jQuery(document.body)));
+</script>
+
+
+
+</body>

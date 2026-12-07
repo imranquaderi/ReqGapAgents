@@ -1,0 +1,486 @@
+{
+  "status": "approved",
+  "approved_by": "Imran Quaderi (bulk accept, not reviewed line by line)",
+  "approved_at": "2026-12-07T07:35:31.960Z",
+  "sheet": "baseline/review_sheet.csv",
+  "sheet_sha256": "0cd11cecaeec3799f21adce19b5d4e3b7a233783dc3b238d3e21daa00c5a7d9e",
+  "draft": "baseline/baseline_draft.json",
+  "draft_sha256": "f3aa829c6f96107d9bdc63819c60ae21682c24325313949a32bdba10af382329",
+  "baseline_sha256": "b935c0f4bc9c2373bead260dbcf33c40bed9ed7843d82a0cdd17a33b20c60422",
+  "counts": {
+    "draft": 154,
+    "accepted": 154,
+    "rejected": 0,
+    "pending": 0,
+    "needs_change": 0,
+    "ambiguity_decisions": 51
+  },
+  "accepted": [
+    "BR-001",
+    "BR-002",
+    "BR-003",
+    "BR-004",
+    "BR-005",
+    "BR-006.1",
+    "BR-006.2",
+    "BR-006.3",
+    "BR-006.4",
+    "BR-007.1",
+    "BR-007.2",
+    "BR-008.1",
+    "BR-008.2",
+    "BR-009",
+    "BR-010",
+    "BR-011",
+    "BR-012",
+    "BR-013",
+    "BR-014",
+    "BR-015",
+    "BR-016",
+    "BR-017",
+    "BR-018",
+    "BR-019",
+    "BR-020",
+    "BR-021.1",
+    "BR-021.2",
+    "BR-021.3",
+    "BR-021.4",
+    "BR-022.1",
+    "BR-022.2",
+    "BR-023",
+    "BR-024.1",
+    "BR-024.2",
+    "BR-025",
+    "BR-026",
+    "BR-027",
+    "BR-028",
+    "BR-029.1",
+    "BR-029.2",
+    "BR-029.3",
+    "BR-030",
+    "BR-030.I1",
+    "BR-031.1",
+    "BR-031.2",
+    "BR-032",
+    "BR-033.1",
+    "BR-033.2",
+    "BR-034",
+    "BR-035",
+    "BR-036",
+    "BR-037",
+    "BR-038.1",
+    "BR-038.2",
+    "BR-039",
+    "BR-040",
+    "BR-041",
+    "BR-042.1",
+    "BR-042.2",
+    "BR-043.1",
+    "BR-043.2",
+    "BR-H01",
+    "BR-H02.1",
+    "BR-H02.2",
+    "BR-H03",
+    "BR-H04.1",
+    "BR-H04.2",
+    "BR-H05.1",
+    "BR-H05.2",
+    "BR-H06",
+    "BR-H07",
+    "BR-H08",
+    "BL-432851aee5",
+    "BL-eed6d362ea",
+    "BL-fcb6cd8dad",
+    "BL-ddc68090bf",
+    "BL-85149c3b75",
+    "BL-53399279af",
+    "BL-bf7a15098c",
+    "BL-a50d555951",
+    "BL-ca408156bb",
+    "BL-3b7c696f54",
+    "BL-ee58cb010b",
+    "BL-522bf8cabe",
+    "BL-10390f6596",
+    "BL-a7d9e988fd",
+    "BL-7f30e5afb5",
+    "BL-a57bdfab2b",
+    "BL-881e632844",
+    "BL-e3422a86f1",
+    "BL-7d83fee985",
+    "BL-3735539c18",
+    "BL-e67c37ee2e",
+    "BL-0b818a6089",
+    "BL-a120ce9d6d",
+    "BL-3c5257f0f5",
+    "BL-029d1686e2",
+    "BL-f88d2abba9.1",
+    "BL-f88d2abba9.2",
+    "BL-8a4141191f.1",
+    "BL-8a4141191f.2",
+    "BL-17e2828a08",
+    "BL-64ac9e1715",
+    "BL-b2810e36cb",
+    "BL-7d69eae821.1",
+    "BL-7d69eae821.2",
+    "BL-afadf82212",
+    "BL-320c226df9.1",
+    "BL-320c226df9.2",
+    "BL-3c318c6d7c",
+    "BL-70b1e809d4",
+    "BL-982474ba18.1",
+    "BL-982474ba18.2",
+    "BL-9e56039fe3",
+    "BL-4468860963",
+    "BL-ba5c131eb2.1",
+    "BL-ba5c131eb2.2",
+    "BL-ef716bc1a4",
+    "BL-c8ef7f042d.1",
+    "BL-c8ef7f042d.2",
+    "BL-528c5917a8",
+    "BL-e988f23b89.1",
+    "BL-e988f23b89.2",
+    "BL-eea7dd06e1",
+    "BL-c07a69e7f2",
+    "BL-fd2f1c69b8",
+    "BL-ef4e742740",
+    "BO-01",
+    "BO-02",
+    "BO-03",
+    "BO-04",
+    "BO-05",
+    "BO-06",
+    "AC-01.1",
+    "AC-01.2",
+    "AC-02.1",
+    "AC-02.2",
+    "AC-02.3",
+    "AC-03.1",
+    "AC-03.2",
+    "AC-04",
+    "AC-05.1",
+    "AC-05.2",
+    "AC-06",
+    "AC-07",
+    "AC-08",
+    "AC-09.1",
+    "AC-09.2",
+    "AC-09.3",
+    "AC-09.4",
+    "AC-10",
+    "AC-11.1",
+    "AC-11.2",
+    "AC-12"
+  ],
+  "rejected": [],
+  "pending": [],
+  "needs_change": [],
+  "ambiguity_decisions": [
+    {
+      "amb_id": "AMB-60e9e328",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-d1fad8ea",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-e2dfd7b7",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-c75ac310",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-69d8ac0b",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-7a75251d",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-b4a12f86",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-73743cfe",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-fb3dfa4e",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-2772bcbf",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-23e9568d",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-91dd8209",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-bd0e94ea",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-394294bc",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-2d8b79bc",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-39da3bb7",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-8a1fd50c",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-f832d356",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-9181239f",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-15cffd8e",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-d354c0fd",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-f5ccc006",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-ce87f08b",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-9327e3ea",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-baf0f2e7",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-94cd6741",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-649b212c",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-b849b326",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-82a9684a",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-68976a1c",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-db67d908",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-b9bf5d93",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-ada3b34b",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-fdabf727",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-44c388fc",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-bd1b577b",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-65b7d136",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-9ac479bd",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-ce26cede",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-a56f0a01",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-26638d98",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-18ccc31c",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-0e12676c",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-ef7ee23d",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-0475d7ec",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-9b509d02",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-46b8881d",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-bfa0970d",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-4b3f410b",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-17b10858",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    },
+    {
+      "amb_id": "AMB-bccc8898",
+      "decision": "accepted",
+      "raw": "accept",
+      "comment": "Accepted in bulk without line-by-line review (dev run)"
+    }
+  ],
+  "warnings": []
+}

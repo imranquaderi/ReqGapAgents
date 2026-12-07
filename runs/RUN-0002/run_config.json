@@ -1,0 +1,124 @@
+{
+  "run_id": "RUN-0002",
+  "base_url": "https://a-yadav-bakki.github.io/Loan-Application-Approval-System-BA-case-study/",
+  "allowed_domains": [
+    "a-yadav-bakki.github.io"
+  ],
+  "environment": "test",
+  "environment_note": "Public static clickable prototype; all data is kept in browser localStorage, no backend. Treated as a test environment.",
+  "roles": {
+    "Anonymous": {
+      "storage_state": null
+    },
+    "Applicant": {
+      "storage_state": "sessions/applicant.json",
+      "test_user": "mobile 9876543210 (demo OTP shown on page)",
+      "login_steps": [
+        {
+          "nav": "applicant.html"
+        },
+        {
+          "fill": "#mobile",
+          "value": "9876543210"
+        },
+        {
+          "click": "#loginStep1 button.primary"
+        },
+        {
+          "fill": "#otp",
+          "value_from": "#demoOtp"
+        },
+        {
+          "click": "#loginStep2 button.primary"
+        },
+        {
+          "wait_for": "#app"
+        }
+      ]
+    },
+    "Credit Officer": {
+      "storage_state": "sessions/credit_officer.json",
+      "test_user": "m.iyer (demo password)",
+      "login_steps": [
+        {
+          "nav": "officer.html"
+        },
+        {
+          "fill": "#uid",
+          "value": "m.iyer"
+        },
+        {
+          "fill": "#pwd",
+          "value": "demo"
+        },
+        {
+          "click": "#login button.primary"
+        },
+        {
+          "wait_idle": true
+        }
+      ]
+    },
+    "Senior Credit Officer": {
+      "storage_state": "sessions/senior_credit_officer.json",
+      "test_user": "r.kulkarni (demo password)",
+      "login_steps": [
+        {
+          "nav": "officer.html"
+        },
+        {
+          "fill": "#uid",
+          "value": "r.kulkarni"
+        },
+        {
+          "fill": "#pwd",
+          "value": "demo"
+        },
+        {
+          "click": "#login button.primary"
+        },
+        {
+          "wait_idle": true
+        }
+      ]
+    }
+  },
+  "roles_explored": [
+    "Anonymous",
+    "Applicant",
+    "Credit Officer",
+    "Senior Credit Officer"
+  ],
+  "reset_command": null,
+  "reset_note": "No backend: a fresh browser context restored from the role's storage_state is the data reset (empty localStorage reseeds demo data).",
+  "test_data_prefix": "QA_AUTO_",
+  "allow_api_probe": false,
+  "allow_fault_injection": false,
+  "allow_api_replay": false,
+  "destructive_action_blocklist": {
+    "url_patterns": [],
+    "http_methods_on_real_records": [],
+    "actions": []
+  },
+  "budgets": {
+    "max_actions": 2000,
+    "max_minutes": 30,
+    "max_replays": 300
+  },
+  "retrieval": {
+    "top_k": 8,
+    "widen_top_k": 15,
+    "threshold": 0.35
+  },
+  "replay": {
+    "runs": 1,
+    "sample_rate": 0.3,
+    "priority_confidence": 0.8
+  },
+  "embedding": {
+    "provider": "local",
+    "model": "local-hash-v1",
+    "allow_external_send": false
+  },
+  "explorer_errors": []
+}

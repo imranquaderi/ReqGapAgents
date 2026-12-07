@@ -1,0 +1,510 @@
+{
+  "run_id": "RUN-0003",
+  "batch": "A1",
+  "nodes": [
+    {
+      "id": "N-/",
+      "screen": "/",
+      "role": "Anonymous",
+      "structure_fingerprint": "b92a8b5eae",
+      "title": "Pursuit Software - In Pursuit of Excellence",
+      "evidence": [
+        "EV-0001",
+        "EV-0003"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/about-us/",
+      "screen": "/about-us/",
+      "role": "Anonymous",
+      "structure_fingerprint": "0b41d3b29a",
+      "title": "About Us - Pursuit Software",
+      "evidence": [
+        "EV-0006",
+        "EV-0008"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/services/",
+      "screen": "/services/",
+      "role": "Anonymous",
+      "structure_fingerprint": "238ce644de",
+      "title": "Services - Pursuit Software",
+      "evidence": [
+        "EV-0009",
+        "EV-0011"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/strategic-consulting/",
+      "screen": "/strategic-consulting/",
+      "role": "Anonymous",
+      "structure_fingerprint": "a61c6804b2",
+      "title": "Strategic Consulting - Pursuit Software",
+      "evidence": [
+        "EV-0022",
+        "EV-0023"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/security-consulting/",
+      "screen": "/security-consulting/",
+      "role": "Anonymous",
+      "structure_fingerprint": "3dd234839f",
+      "title": "Security Consulting - Pursuit Software",
+      "evidence": [
+        "EV-0024",
+        "EV-0025"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/cloud/",
+      "screen": "/cloud/",
+      "role": "Anonymous",
+      "structure_fingerprint": "1ee7a5b064",
+      "title": "Cloud - Pursuit Software",
+      "evidence": [
+        "EV-0026",
+        "EV-0028"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/product-engineering/",
+      "screen": "/product-engineering/",
+      "role": "Anonymous",
+      "structure_fingerprint": "d8a9750d49",
+      "title": "Product Engineering - Pursuit Software",
+      "evidence": [
+        "EV-0029",
+        "EV-0031"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/blogs-insights/",
+      "screen": "/blogs-insights/",
+      "role": "Anonymous",
+      "structure_fingerprint": "ab7a571b06",
+      "title": "Blogs & Insights - Pursuit Software",
+      "evidence": [
+        "EV-0032",
+        "EV-0034"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/blogs-insights/bpage/{id}/",
+      "screen": "/blogs-insights/bpage/{id}/",
+      "role": "Anonymous",
+      "structure_fingerprint": "ab7a571b06",
+      "title": "Blogs & Insights - Pursuit Software",
+      "evidence": [
+        "EV-0056",
+        "EV-0058"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/careers/",
+      "screen": "/careers/",
+      "role": "Anonymous",
+      "structure_fingerprint": "b229b84437",
+      "title": "Careers - Pursuit Software",
+      "evidence": [
+        "EV-0035",
+        "EV-0037"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/current-openings/",
+      "screen": "/current-openings/",
+      "role": "Anonymous",
+      "structure_fingerprint": "61a5dcc22b",
+      "title": "Current Openings - Pursuit Software",
+      "evidence": [
+        "EV-0040",
+        "EV-0042"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/join-us/",
+      "screen": "/join-us/",
+      "role": "Anonymous",
+      "structure_fingerprint": "ff2c20a0b5",
+      "title": "Join Us - Pursuit Software",
+      "evidence": [
+        "EV-0043",
+        "EV-0044"
+      ],
+      "fields": [
+        {
+          "name": "Select the role you’re Applying for.",
+          "type": "combobox",
+          "required": "not stated in attributes"
+        },
+        {
+          "name": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Upload your resume here.",
+          "type": "file",
+          "required": true,
+          "accept": ".jpg, .jpeg, .png, .gif, .pdf"
+        },
+        {
+          "name": "Your Email",
+          "type": "email",
+          "required": true,
+          "maxlength": 255
+        },
+        {
+          "name": "Your Phone Number",
+          "type": "tel",
+          "required": true,
+          "pattern": "[0-9()#&+*-=.]+"
+        },
+        {
+          "name": "Anything else you want us to know about yourself.",
+          "type": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "N-/contact-us/",
+      "screen": "/contact-us/",
+      "role": "Anonymous",
+      "structure_fingerprint": "a9fdcc2642",
+      "title": "Contact Us - Pursuit Software",
+      "evidence": [
+        "EV-0038",
+        "EV-0039"
+      ],
+      "fields": [
+        {
+          "name": "Email*",
+          "type": "email",
+          "required": true,
+          "maxlength": 255,
+          "pattern": "email address pattern"
+        },
+        {
+          "name": "Name*",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Phone Number",
+          "type": "tel",
+          "required": false,
+          "pattern": "[0-9()#&+*-=.]+"
+        },
+        {
+          "name": "Type your message here..",
+          "type": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "N-/cookie-policy/",
+      "screen": "/cookie-policy/",
+      "role": "Anonymous",
+      "structure_fingerprint": "58e5e507e3",
+      "title": "Cookie Policy - Pursuit Software",
+      "evidence": [
+        "EV-0045",
+        "EV-0047"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/terms-conditions/",
+      "screen": "/terms-conditions/",
+      "role": "Anonymous",
+      "structure_fingerprint": "73ee3a4762",
+      "title": "Terms & Conditions - Pursuit Software",
+      "evidence": [
+        "EV-0048",
+        "EV-0050"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/privacy-policy-2/",
+      "screen": "/privacy-policy-2/",
+      "role": "Anonymous",
+      "structure_fingerprint": "659ce98139",
+      "title": "Privacy Policy - Pursuit Software",
+      "evidence": [
+        "EV-0051",
+        "EV-0053"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/{post-slug}/ (case study)",
+      "screen": "/{post-slug}/ (case study)",
+      "role": "Anonymous",
+      "structure_fingerprint": "8b105b0ef3",
+      "title": "Case study post",
+      "evidence": [
+        "EV-0054",
+        "EV-0055"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/category/case-study/",
+      "screen": "/category/case-study/",
+      "role": "Anonymous",
+      "structure_fingerprint": "1b38763df4",
+      "title": "Case Study - Pursuit Software",
+      "evidence": [
+        "EV-0062",
+        "EV-0064"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/telemedicine/ (featured app)",
+      "screen": "/telemedicine/ (featured app)",
+      "role": "Anonymous",
+      "structure_fingerprint": "6669cea482",
+      "title": "Telemedicine - Pursuit Software",
+      "evidence": [
+        "EV-0059",
+        "EV-0061"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/b2b-pharmacy-supply-chain/ (featured app)",
+      "screen": "/b2b-pharmacy-supply-chain/ (featured app)",
+      "role": "Anonymous",
+      "structure_fingerprint": "75ac198499",
+      "title": "B2B Pharmacy Supply Chain - Pursuit Software",
+      "evidence": [
+        "EV-0065",
+        "EV-0067"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/?s=",
+      "screen": "/?s=",
+      "role": "Anonymous",
+      "structure_fingerprint": null,
+      "title": "Search Results",
+      "evidence": [
+        "EV-0082",
+        "EV-0085"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/qa-auto-does-not-exist/ (404)",
+      "screen": "/qa-auto-does-not-exist/ (404)",
+      "role": "Anonymous",
+      "structure_fingerprint": "27254c7576",
+      "title": "Page Not Found - Pursuit Software",
+      "evidence": [
+        "EV-0086",
+        "EV-0088"
+      ],
+      "fields": []
+    },
+    {
+      "id": "N-/wp-json/",
+      "screen": "/wp-json/",
+      "role": "Anonymous",
+      "structure_fingerprint": null,
+      "title": "WordPress REST index (JSON)",
+      "evidence": [
+        "EV-0089",
+        "EV-0091"
+      ],
+      "fields": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": "/about-us/",
+      "action": "click About Us / FIND OUT MORE ABOUT US",
+      "outcome": "opens About Us",
+      "evidence_id": "EV-0006",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/services/",
+      "action": "click Services / VIEW ALL SERVICES",
+      "outcome": "opens Services",
+      "evidence_id": "EV-0009",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/blogs-insights/",
+      "action": "click Blogs & Insights",
+      "outcome": "opens blog list",
+      "evidence_id": "EV-0032",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/careers/",
+      "action": "click Careers",
+      "outcome": "opens Careers",
+      "evidence_id": "EV-0035",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/contact-us/",
+      "action": "click Contact Us / GET IN TOUCH",
+      "outcome": "opens Contact Us; Google Maps request refused (off domain, read-only)",
+      "evidence_id": "EV-0038",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/current-openings/",
+      "action": "click AVAILABLE JOBS",
+      "outcome": "opens job list",
+      "evidence_id": "EV-0040",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/strategic-consulting/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0022",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/security-consulting/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0024",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/cloud/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0026",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/product-engineering/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0029",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/telemedicine/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "outcome": "301 then page",
+      "evidence_id": "EV-0059",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/b2b-pharmacy-supply-chain/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "outcome": "301 then page",
+      "evidence_id": "EV-0065",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/current-openings/",
+      "to": "/join-us/",
+      "action": "click APPLY NOW",
+      "outcome": "opens application form; reCAPTCHA request refused (off domain)",
+      "evidence_id": "EV-0043",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/blogs-insights/bpage/{id}/",
+      "action": "click page 2",
+      "outcome": "opens second list page of three posts",
+      "evidence_id": "EV-0056",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/{post-slug}/ (case study)",
+      "action": "click READ MORE",
+      "outcome": "opens case study; Facebook request refused, 1 console error",
+      "evidence_id": "EV-0054",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/{post-slug}/ (case study)",
+      "to": "/category/case-study/",
+      "action": "click CASE STUDY",
+      "outcome": "opens category list of three",
+      "evidence_id": "EV-0062",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/contact-us/",
+      "to": "/contact-us/",
+      "action": "fill Email/Name/Phone fields",
+      "outcome": "refused: blocklist_action submit, no request sent",
+      "evidence_id": "EV-0070",
+      "charter_id": "CH-02"
+    },
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "fill search \"QA_AUTO cloud\" and press Enter",
+      "outcome": "GET /?s=QA_AUTO+cloud, heading \"Search Results for QA_AUTO cloud\", \"No results\"",
+      "evidence_id": "EV-0082",
+      "charter_id": "CH-02"
+    },
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "open /?s=cloud",
+      "outcome": "list of site pages/posts with excerpts, raw template text in two excerpts",
+      "evidence_id": "EV-0084",
+      "charter_id": "CH-02"
+    },
+    {
+      "from": "any page",
+      "to": "/qa-auto-does-not-exist/ (404)",
+      "action": "open unknown address",
+      "outcome": "HTTP 404, \"Oops! That page can’t be found.\", 1 console error",
+      "evidence_id": "EV-0086",
+      "charter_id": "CH-02"
+    },
+    {
+      "from": "any page",
+      "to": "/wp-json/",
+      "action": "open /wp-json/",
+      "outcome": "200 JSON index of API namespaces, no login",
+      "evidence_id": "EV-0089",
+      "charter_id": "CH-02"
+    }
+  ]
+}

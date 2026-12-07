@@ -1,0 +1,29 @@
+{
+  "segment": "SEG-search-site-search-anonymous",
+  "role": "Anonymous",
+  "form": "form#0 GET /?s=",
+  "edges": [
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "fill search \"QA_AUTO cloud\" and press Enter",
+      "outcome": "GET /?s=QA_AUTO+cloud, heading \"Search Results for QA_AUTO cloud\", \"No results\"",
+      "evidence_id": "EV-0082",
+      "charter_id": "CH-02"
+    },
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "open /?s=cloud",
+      "outcome": "list of site pages/posts with excerpts, raw template text in two excerpts",
+      "evidence_id": "EV-0084",
+      "charter_id": "CH-02"
+    }
+  ],
+  "evidence": [
+    "EV-0080",
+    "EV-0082",
+    "EV-0084",
+    "EV-0085"
+  ]
+}

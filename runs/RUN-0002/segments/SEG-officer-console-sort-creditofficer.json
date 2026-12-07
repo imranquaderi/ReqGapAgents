@@ -1,0 +1,73 @@
+{
+  "segment_id": "SEG-officer-console-sort-creditofficer",
+  "segment": "SEG-officer-console-sort-creditofficer",
+  "charters": [
+    "CH-02"
+  ],
+  "facts": [
+    "Age header toggles ↑ (oldest first) / ↓ (EV-0189)",
+    "Amount ↑ sorts ascending (EV-0194)",
+    "Grade ↑ A before C (EV-0196)",
+    "Applicant and Status headers: no indicator, order unchanged (EV-0192/0198)"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0189",
+    "EV-0194",
+    "EV-0196",
+    "EV-0192"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-console-sort-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Age header toggles ↑ (oldest first) / ↓ (EV-0189)",
+        "Amount ↑ sorts ascending (EV-0194)",
+        "Grade ↑ A before C (EV-0196)",
+        "Applicant and Status headers: no indicator, order unchanged (EV-0192/0198)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-console-sort-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Age header toggles ↑ (oldest first) / ↓ (EV-0189)",
+        "Amount ↑ sorts ascending (EV-0194)",
+        "Grade ↑ A before C (EV-0196)",
+        "Applicant and Status headers: no indicator, order unchanged (EV-0192/0198)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-console-sort-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Age header toggles ↑ (oldest first) / ↓ (EV-0189)",
+        "Amount ↑ sorts ascending (EV-0194)",
+        "Grade ↑ A before C (EV-0196)",
+        "Applicant and Status headers: no indicator, order unchanged (EV-0192/0198)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-console-sort-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Age header toggles ↑ (oldest first) / ↓ (EV-0189)",
+        "Amount ↑ sorts ascending (EV-0194)",
+        "Grade ↑ A before C (EV-0196)",
+        "Applicant and Status headers: no indicator, order unchanged (EV-0192/0198)"
+      ]
+    }
+  ]
+}

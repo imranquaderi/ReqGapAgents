@@ -1,0 +1,15 @@
+{
+ "run_id": "RUN-0002",
+ "role": "Applicant",
+ "evidence": [
+  "EV-0040",
+  "EV-0051",
+  "EV-0067",
+  "EV-0111",
+  "EV-0113",
+  "EV-0114"
+ ],
+ "facts": [
+  "4 step wizard to status page; docs required; consent required silently; FOIR indicator"
+ ]
+}

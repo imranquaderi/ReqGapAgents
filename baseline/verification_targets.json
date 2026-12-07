@@ -1,0 +1,1306 @@
+[
+  {
+    "req_id": "BR-001",
+    "condition": "Customer accesses the application",
+    "expected": "Customer can access the application using their registered mobile number",
+    "values": [],
+    "actor": "Customer",
+    "category": "access_control",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-82a9684a"
+    ]
+  },
+  {
+    "req_id": "BR-002",
+    "condition": "Customer authenticates",
+    "expected": "Customer is authenticated using an OTP-based verification mechanism",
+    "values": [],
+    "actor": "Customer",
+    "category": "access_control",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-b849b326"
+    ]
+  },
+  {
+    "req_id": "BR-003",
+    "condition": "Access to customer information is unauthorized",
+    "expected": "Access is prevented",
+    "values": [],
+    "actor": "System",
+    "category": "access_control",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-17b10858"
+    ]
+  },
+  {
+    "req_id": "BR-004",
+    "condition": "Customer is authenticated",
+    "expected": "Customer can access their existing applications",
+    "values": [],
+    "actor": "Customer",
+    "category": "access_control",
+    "priority": "High",
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BR-005",
+    "condition": "Customer starts a new application",
+    "expected": "A new personal loan application is initiated",
+    "values": [],
+    "actor": "Customer",
+    "category": "data_handling",
+    "priority": "High",
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BR-009",
+    "condition": "Customer selects loan amount and tenure (process step 4)",
+    "expected": "Proposed monthly EMI is calculated from loan amount, interest rate and tenure",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-bd0e94ea",
+      "AMB-f832d356"
+    ]
+  },
+  {
+    "req_id": "BR-010",
+    "condition": "Application not yet submitted",
+    "expected": "Customer can review their application information before submission",
+    "values": [],
+    "actor": "Customer",
+    "category": "ui_behavior",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-baf0f2e7"
+    ]
+  },
+  {
+    "req_id": "BR-011",
+    "condition": "Application not yet finally submitted",
+    "expected": "An eligibility pre-check is provided before final submission",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-ce26cede"
+    ]
+  },
+  {
+    "req_id": "BR-014",
+    "condition": "Applicant PAN details and submitted identity information are available",
+    "expected": "System validates whether the PAN details match the submitted identity information",
+    "values": [],
+    "actor": "System",
+    "category": "validation",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-9ac479bd"
+    ]
+  },
+  {
+    "req_id": "BR-016",
+    "condition": null,
+    "expected": "Credit officer can review submitted documents",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-649b212c"
+    ]
+  },
+  {
+    "req_id": "BR-017",
+    "condition": "Additional documents are required",
+    "expected": "Credit officer can request additional documents",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "state_transition",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-f5ccc006",
+      "AMB-649b212c"
+    ]
+  },
+  {
+    "req_id": "BR-019",
+    "condition": "Application submitted (process step 7)",
+    "expected": "Applicant's credit bureau score is retrieved through the configured integration interface",
+    "values": [],
+    "actor": "System",
+    "category": "integration",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-15cffd8e",
+      "AMB-d354c0fd",
+      "AMB-bccc8898"
+    ]
+  },
+  {
+    "req_id": "BR-022.1",
+    "condition": "Applicant has a recent default",
+    "expected": "Applicant is identified",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-b4a12f86"
+    ]
+  },
+  {
+    "req_id": "BR-022.2",
+    "condition": "Applicant has a recent write-off",
+    "expected": "Applicant is identified",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-b4a12f86"
+    ]
+  },
+  {
+    "req_id": "BR-023",
+    "condition": "Applicant appears on the internal negative list",
+    "expected": "Applicant is identified",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-65b7d136"
+    ]
+  },
+  {
+    "req_id": "BR-025",
+    "condition": "Application fails any mandatory eligibility rule",
+    "expected": "Application is automatically rejected",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328"
+    ],
+    "note": "Decision mapped from detached PDF column (constant-offset layout alignment); confirm with QA before reporting conflicts."
+  },
+  {
+    "req_id": "BR-026",
+    "condition": "Application satisfies all straight-through processing criteria",
+    "expected": "Application is automatically approved",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-394294bc"
+    ]
+  },
+  {
+    "req_id": "BR-027",
+    "condition": "Application requires additional assessment",
+    "expected": "Application is routed to the appropriate credit officer queue",
+    "values": [],
+    "actor": null,
+    "category": "state_transition",
+    "priority": "High",
+    "blocked_by_ambiguities": [
+      "AMB-ada3b34b"
+    ]
+  },
+  {
+    "req_id": "BR-029.1",
+    "condition": null,
+    "expected": "Credit officer can view applicant information",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310"
+    ]
+  },
+  {
+    "req_id": "BR-029.2",
+    "condition": null,
+    "expected": "Credit officer can view submitted documents",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310"
+    ]
+  },
+  {
+    "req_id": "BR-029.3",
+    "condition": null,
+    "expected": "Credit officer can view credit evaluation results",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310"
+    ]
+  },
+  {
+    "req_id": "BR-030",
+    "condition": "Application is eligible and within the officer's approval authority",
+    "expected": "Credit officer can approve the application",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-9181239f"
+    ]
+  },
+  {
+    "req_id": "BR-030.I1",
+    "condition": "Application exceeds the officer's approval authority",
+    "expected": "Credit officer cannot approve it; it is escalated to a senior credit officer (BR-034)",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9181239f",
+      "AMB-26638d98"
+    ]
+  },
+  {
+    "req_id": "BR-031.1",
+    "condition": null,
+    "expected": "Credit officer can reject the application",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310"
+    ]
+  },
+  {
+    "req_id": "BR-031.2",
+    "condition": "Credit officer rejects an application",
+    "expected": "Rejection carries an appropriate rejection reason",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "validation",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-fdabf727"
+    ]
+  },
+  {
+    "req_id": "BR-034",
+    "condition": "Application exceeds the officer's approval authority",
+    "expected": "Application is escalated to a senior credit officer",
+    "values": [],
+    "actor": null,
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-9181239f",
+      "AMB-26638d98"
+    ]
+  },
+  {
+    "req_id": "BR-036",
+    "condition": "An important processing event occurs",
+    "expected": "Application status is updated",
+    "values": [],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-44c388fc"
+    ]
+  },
+  {
+    "req_id": "BR-037",
+    "condition": "Additional documents or information are required",
+    "expected": "Customer is notified",
+    "values": [],
+    "actor": "System",
+    "category": "notification",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-f5ccc006",
+      "AMB-ce87f08b"
+    ]
+  },
+  {
+    "req_id": "BR-038.1",
+    "condition": "Application is approved",
+    "expected": "Customer is notified",
+    "values": [],
+    "actor": "System",
+    "category": "notification",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-ce87f08b"
+    ]
+  },
+  {
+    "req_id": "BR-038.2",
+    "condition": "Application is rejected",
+    "expected": "Customer is notified",
+    "values": [],
+    "actor": "System",
+    "category": "notification",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-ce87f08b"
+    ]
+  },
+  {
+    "req_id": "BR-041",
+    "condition": "A configured business rule is changed",
+    "expected": "Version history of the business rule is maintained",
+    "values": [],
+    "actor": "System",
+    "category": "audit",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310"
+    ]
+  },
+  {
+    "req_id": "BR-042.1",
+    "condition": "An important application activity occurs",
+    "expected": "The activity is recorded in the audit log",
+    "values": [],
+    "actor": "System",
+    "category": "audit",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-bd1b577b"
+    ]
+  },
+  {
+    "req_id": "BR-042.2",
+    "condition": "An important credit officer activity occurs",
+    "expected": "The activity is recorded in the audit log",
+    "values": [],
+    "actor": "System",
+    "category": "audit",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-c75ac310",
+      "AMB-bd1b577b"
+    ]
+  },
+  {
+    "req_id": "BR-H01",
+    "condition": "Applicant age is not between 21 and 60 years",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "applicant.age.min",
+        "value": 21,
+        "unit": "years",
+        "inclusive": null
+      },
+      {
+        "attribute": "applicant.age.max",
+        "value": 60,
+        "unit": "years",
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-69d8ac0b"
+    ]
+  },
+  {
+    "req_id": "BR-H02.1",
+    "condition": "Applicant is salaried | Monthly income is below the minimum of 20,000",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "applicant.monthly_income.min",
+        "value": 20000,
+        "unit": null,
+        "inclusive": true,
+        "raw_text": "s20,000"
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-e2dfd7b7",
+      "AMB-b9bf5d93"
+    ]
+  },
+  {
+    "req_id": "BR-H02.2",
+    "condition": "Applicant is self-employed | Monthly income is below the minimum of 30,000",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "applicant.monthly_income.min",
+        "value": 30000,
+        "unit": null,
+        "inclusive": true,
+        "raw_text": "s30,000"
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-e2dfd7b7",
+      "AMB-b9bf5d93"
+    ]
+  },
+  {
+    "req_id": "BR-H03",
+    "condition": "Credit bureau score is below 650",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "credit_bureau_score.min",
+        "value": 650,
+        "unit": null,
+        "inclusive": true
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328"
+    ]
+  },
+  {
+    "req_id": "BR-H04.1",
+    "condition": "Applicant has an active default within the previous 24 months",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "default.lookback",
+        "value": 24,
+        "unit": "months",
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-b4a12f86"
+    ]
+  },
+  {
+    "req_id": "BR-H04.2",
+    "condition": "Applicant has an active write-off within the previous 24 months",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "write_off.lookback",
+        "value": 24,
+        "unit": "months",
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-b4a12f86"
+    ]
+  },
+  {
+    "req_id": "BR-H05.1",
+    "condition": "PAN is not verified",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-9ac479bd"
+    ]
+  },
+  {
+    "req_id": "BR-H05.2",
+    "condition": "Applicant name does not match",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-9ac479bd"
+    ]
+  },
+  {
+    "req_id": "BR-H06",
+    "condition": "Identity verification is not successful",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328"
+    ]
+  },
+  {
+    "req_id": "BR-H07",
+    "condition": "Post-loan FOIR exceeds 60%",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [
+      {
+        "attribute": "foir.post_loan.max",
+        "value": 60,
+        "unit": "%",
+        "inclusive": true
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-91dd8209"
+    ]
+  },
+  {
+    "req_id": "BR-H08",
+    "condition": "Applicant appears on the internal negative list",
+    "expected": "Application is rejected (outcome per BR-025 / 8.3 row 1; 8.1 column not attachable per row)",
+    "values": [],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-65b7d136"
+    ]
+  },
+  {
+    "req_id": "BL-fcb6cd8dad",
+    "condition": "Total score is in the range 85–100",
+    "expected": "Risk grade A is assigned",
+    "values": [
+      {
+        "attribute": "risk_score.min",
+        "value": 85,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_score.max",
+        "value": 100,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_grade",
+        "value": "A",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-7a75251d"
+    ]
+  },
+  {
+    "req_id": "BL-ddc68090bf",
+    "condition": "Total score is in the range 70–84",
+    "expected": "Risk grade B is assigned",
+    "values": [
+      {
+        "attribute": "risk_score.min",
+        "value": 70,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_score.max",
+        "value": 84,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_grade",
+        "value": "B",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-7a75251d"
+    ]
+  },
+  {
+    "req_id": "BL-85149c3b75",
+    "condition": "Total score is in the range 55–69",
+    "expected": "Risk grade C is assigned",
+    "values": [
+      {
+        "attribute": "risk_score.min",
+        "value": 55,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_score.max",
+        "value": 69,
+        "unit": "points",
+        "inclusive": null
+      },
+      {
+        "attribute": "risk_grade",
+        "value": "C",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-7a75251d"
+    ]
+  },
+  {
+    "req_id": "BL-53399279af",
+    "condition": "Total score is below 55",
+    "expected": "Risk grade D is assigned",
+    "values": [
+      {
+        "attribute": "risk_score.max",
+        "value": 55,
+        "unit": "points",
+        "inclusive": false
+      },
+      {
+        "attribute": "risk_grade",
+        "value": "D",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-7a75251d"
+    ]
+  },
+  {
+    "req_id": "BL-bf7a15098c",
+    "condition": "All mandatory rules pass AND credit score ≥750 AND FOIR ≤40% AND loan amount ≤5,00,000",
+    "expected": "Automatic approval",
+    "values": [
+      {
+        "attribute": "credit_score.min",
+        "value": 750,
+        "unit": null,
+        "inclusive": true
+      },
+      {
+        "attribute": "foir.max",
+        "value": 40,
+        "unit": "%",
+        "inclusive": true
+      },
+      {
+        "attribute": "loan_amount.max",
+        "value": 500000,
+        "unit": null,
+        "inclusive": true,
+        "raw_text": "s5,00,000"
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-e2dfd7b7",
+      "AMB-fb3dfa4e",
+      "AMB-23e9568d",
+      "AMB-91dd8209",
+      "AMB-394294bc"
+    ],
+    "note": "Decision mapped from detached PDF column (constant-offset layout alignment); confirm with QA before reporting conflicts."
+  },
+  {
+    "req_id": "BL-a50d555951",
+    "condition": "All mandatory rules pass AND risk grade A or B AND loan amount ≤5,00,000 AND automatic approval criteria not met",
+    "expected": "Manual credit review",
+    "values": [
+      {
+        "attribute": "risk_grade",
+        "value": [
+          "A",
+          "B"
+        ],
+        "unit": null,
+        "inclusive": null
+      },
+      {
+        "attribute": "loan_amount.max",
+        "value": 500000,
+        "unit": null,
+        "inclusive": true,
+        "raw_text": "s5,00,000"
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-e2dfd7b7"
+    ],
+    "note": "Decision mapped from detached PDF column (constant-offset layout alignment); confirm with QA before reporting conflicts."
+  },
+  {
+    "req_id": "BL-ca408156bb",
+    "condition": "All mandatory rules pass AND loan amount exceeds 5,00,000",
+    "expected": "Senior credit review",
+    "values": [
+      {
+        "attribute": "loan_amount.min",
+        "value": 500000,
+        "unit": null,
+        "inclusive": false,
+        "raw_text": "s5,00,000"
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-e2dfd7b7",
+      "AMB-2772bcbf",
+      "AMB-9181239f"
+    ],
+    "note": "Decision mapped from detached PDF column (constant-offset layout alignment); confirm with QA before reporting conflicts."
+  },
+  {
+    "req_id": "BL-3b7c696f54",
+    "condition": "All mandatory rules pass AND risk grade C or D",
+    "expected": "Manual review with high-risk flag",
+    "values": [
+      {
+        "attribute": "risk_grade",
+        "value": [
+          "C",
+          "D"
+        ],
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-60e9e328",
+      "AMB-fb3dfa4e",
+      "AMB-2772bcbf",
+      "AMB-a56f0a01"
+    ],
+    "note": "Decision mapped from detached PDF column (constant-offset layout alignment); confirm with QA before reporting conflicts."
+  },
+  {
+    "req_id": "BL-ee58cb010b",
+    "condition": "Customer submits the application",
+    "expected": "Submitted information is validated",
+    "values": [],
+    "actor": "System",
+    "category": "validation",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-15cffd8e"
+    ]
+  },
+  {
+    "req_id": "BL-522bf8cabe",
+    "condition": "Eligibility rules evaluated and risk grade assigned",
+    "expected": "Outcome is one of: automatic approval, automatic rejection, manual credit review",
+    "values": [
+      {
+        "attribute": "decision.outcomes",
+        "value": [
+          "automatic approval",
+          "automatic rejection",
+          "manual credit review"
+        ],
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "business_rule",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-10390f6596",
+    "condition": null,
+    "expected": "Application status is one of the 8 listed statuses",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": [
+          "Draft",
+          "Submitted",
+          "Under Verification",
+          "Under Credit Review",
+          "Additional Documents Required",
+          "Approved",
+          "Rejected",
+          "Counter-Offer Issued"
+        ],
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-44c388fc"
+    ]
+  },
+  {
+    "req_id": "BL-a7d9e988fd",
+    "condition": "Application initiated but not submitted",
+    "expected": "Application status is \"Draft\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Draft",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-7f30e5afb5",
+    "condition": "Application successfully submitted",
+    "expected": "Application status is \"Submitted\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Submitted",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-baf0f2e7"
+    ]
+  },
+  {
+    "req_id": "BL-a57bdfab2b",
+    "condition": "KYC and supporting information are being verified",
+    "expected": "Application status is \"Under Verification\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Under Verification",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-649b212c"
+    ]
+  },
+  {
+    "req_id": "BL-881e632844",
+    "condition": "Application is awaiting credit assessment",
+    "expected": "Application status is \"Under Credit Review\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Under Credit Review",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-e3422a86f1",
+    "condition": "Further information is required",
+    "expected": "Application status is \"Additional Documents Required\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Additional Documents Required",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-f5ccc006"
+    ]
+  },
+  {
+    "req_id": "BL-7d83fee985",
+    "condition": "Loan application approved",
+    "expected": "Application status is \"Approved\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Approved",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-3735539c18",
+    "condition": "Loan application rejected",
+    "expected": "Application status is \"Rejected\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Rejected",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-e67c37ee2e",
+    "condition": "Revised loan terms offered to applicant",
+    "expected": "Application status is \"Counter-Offer Issued\"",
+    "values": [
+      {
+        "attribute": "application.status",
+        "value": "Counter-Offer Issued",
+        "unit": null,
+        "inclusive": null
+      }
+    ],
+    "actor": "System",
+    "category": "state_transition",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9327e3ea"
+    ]
+  },
+  {
+    "req_id": "BL-afadf82212",
+    "condition": "Application is approved",
+    "expected": "Approved loan information shall be transferred to the existing Loan Management System.",
+    "values": [],
+    "actor": "System",
+    "category": "integration",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-d354c0fd",
+      "AMB-bccc8898"
+    ]
+  },
+  {
+    "req_id": "BL-3c318c6d7c",
+    "condition": null,
+    "expected": "Applicants can register.",
+    "values": [],
+    "actor": "Applicant",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-82a9684a"
+    ]
+  },
+  {
+    "req_id": "BL-70b1e809d4",
+    "condition": null,
+    "expected": "Applicants can respond to information requests.",
+    "values": [],
+    "actor": "Applicant",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-982474ba18.1",
+    "condition": null,
+    "expected": "Applicants can view offers (counter-offers).",
+    "values": [],
+    "actor": "Applicant",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9327e3ea"
+    ]
+  },
+  {
+    "req_id": "BL-982474ba18.2",
+    "condition": null,
+    "expected": "Applicants can view decisions on their applications.",
+    "values": [],
+    "actor": "Applicant",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-9e56039fe3",
+    "condition": null,
+    "expected": "Credit officers can access applications assigned to them.",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-ada3b34b",
+      "AMB-0e12676c"
+    ]
+  },
+  {
+    "req_id": "BL-4468860963",
+    "condition": null,
+    "expected": "Senior credit officers can review applications exceeding standard approval limits.",
+    "values": [],
+    "actor": "Senior Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9181239f"
+    ]
+  },
+  {
+    "req_id": "BL-ba5c131eb2.1",
+    "condition": null,
+    "expected": "Senior credit officers can approve high-value applications.",
+    "values": [],
+    "actor": "Senior Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9181239f"
+    ]
+  },
+  {
+    "req_id": "BL-ba5c131eb2.2",
+    "condition": null,
+    "expected": "Senior credit officers can reject high-value applications.",
+    "values": [],
+    "actor": "Senior Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-9181239f"
+    ]
+  },
+  {
+    "req_id": "BL-ef716bc1a4",
+    "condition": null,
+    "expected": "Senior credit officers can review escalations.",
+    "values": [],
+    "actor": "Senior Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-c8ef7f042d.1",
+    "condition": null,
+    "expected": "System administrators can manage users.",
+    "values": [],
+    "actor": "System Administrator",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-c8ef7f042d.2",
+    "condition": null,
+    "expected": "System administrators can manage roles.",
+    "values": [],
+    "actor": "System Administrator",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-528c5917a8",
+    "condition": null,
+    "expected": "System administrators can configure eligibility rules.",
+    "values": [],
+    "actor": "System Administrator",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-18ccc31c"
+    ]
+  },
+  {
+    "req_id": "BL-e988f23b89.1",
+    "condition": null,
+    "expected": "System administrators can maintain interest-rate grids.",
+    "values": [],
+    "actor": "System Administrator",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-f832d356",
+      "AMB-18ccc31c"
+    ]
+  },
+  {
+    "req_id": "BL-e988f23b89.2",
+    "condition": null,
+    "expected": "System administrators can maintain system settings.",
+    "values": [],
+    "actor": "System Administrator",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-eea7dd06e1",
+    "condition": null,
+    "expected": "Credit risk managers can define eligibility thresholds.",
+    "values": [],
+    "actor": "Credit Risk Manager",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-18ccc31c"
+    ]
+  },
+  {
+    "req_id": "BL-c07a69e7f2",
+    "condition": null,
+    "expected": "Credit risk managers can maintain scoring parameters.",
+    "values": [],
+    "actor": "Credit Risk Manager",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-2d8b79bc"
+    ]
+  },
+  {
+    "req_id": "BL-fd2f1c69b8",
+    "condition": null,
+    "expected": "Credit risk managers can review risk outcomes.",
+    "values": [],
+    "actor": "Credit Risk Manager",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "BL-ef4e742740",
+    "condition": null,
+    "expected": "Credit risk managers can manage business-rule versions.",
+    "values": [],
+    "actor": "Credit Risk Manager",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-18ccc31c"
+    ]
+  },
+  {
+    "req_id": "AC-01.1",
+    "condition": null,
+    "expected": "Customers can successfully authenticate.",
+    "values": [],
+    "actor": "Customer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": [
+      "AMB-b849b326"
+    ]
+  },
+  {
+    "req_id": "AC-09.1",
+    "condition": null,
+    "expected": "Credit officers can approve applications.",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  },
+  {
+    "req_id": "AC-09.2",
+    "condition": null,
+    "expected": "Credit officers can reject applications.",
+    "values": [],
+    "actor": "Credit Officer",
+    "category": "access_control",
+    "priority": null,
+    "blocked_by_ambiguities": []
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "run_id": "RUN-0002",
+  "batches": [
+    "A1",
+    "A2",
+    "B"
+  ],
+  "nodes": 20,
+  "edges": 68,
+  "segments": 15,
+  "screens_items": 13,
+  "role_matrix_rows": 6,
+  "evidence_items": 879,
+  "cited_evidence": 123,
+  "cited_but_missing": [],
+  "evidence_number_gaps": [
+    "EV-0045",
+    "EV-0064",
+    "EV-0306",
+    "EV-0339",
+    "EV-0351",
+    "EV-0367",
+    "EV-0438",
+    "EV-0453",
+    "EV-0529",
+    "EV-0618",
+    "EV-0752",
+    "EV-0782"
+  ],
+  "screenshots_missing": []
+}

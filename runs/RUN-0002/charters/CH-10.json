@@ -1,0 +1,28 @@
+{
+  "charter_id": "CH-10",
+  "batch": "A2",
+  "role": "Applicant",
+  "mission": "Eligibility outcomes after submission: submit applications that differ in one factor at a time from a valid baseline (age just under 21 / at 21 / at 60 / just over 60, income just below/at the minimum for salaried and self-employed, loan amount at and just above 5,00,000, high FOIR) and record the decision/status/queue/message shown to the applicant for each.",
+  "area": "eligibility decision",
+  "spec_targets": [
+    "BR-025",
+    "BR-026",
+    "BR-027",
+    "BR-H01",
+    "BR-H02.1",
+    "BR-H02.2",
+    "BR-H07",
+    "BL-bf7a15098c",
+    "BL-ca408156bb"
+  ],
+  "techniques": [
+    "boundary values",
+    "decision table"
+  ],
+  "start_url": "applicant.html",
+  "budget": {
+    "actions": 60,
+    "minutes": 30
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

@@ -1,3 +1,11 @@
 node_modules/
 .claude/settings.local.json
 *.log
+
+# Client documents are confidential: keep them out of git
+client_docs/*
+!client_docs/README.md
+
+# Explorer driver state and saved role sessions (auth state)
+.driver/
+sessions/

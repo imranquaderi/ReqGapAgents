@@ -1,0 +1,25 @@
+{
+  "run_id": "RUN-0002",
+  "batch": "F1",
+  "charters": [
+    "CH-11",
+    "CH-14",
+    "CH-12",
+    "CH-13"
+  ],
+  "actions": {
+    "CH-11": 20,
+    "CH-14": 5,
+    "CH-12": 75,
+    "CH-13": 60
+  },
+  "anomalies": [
+    "Status page rate 12% p.a. (EMI 9,964) differs from step-2 indicative 13.5% (EMI 10,181) for same amount/tenure (EV-0917, EV-0933)",
+    "Password field value shows <redacted> in evidence even for QA_AUTO_wrong1 (EV-0938)",
+    "Salaried income 20000 and Self-employed 30000 end at status \"In progress\" (credit officer review), not at a decision (EV-1009, EV-1073)",
+    "Same reference LN-2026-000128 shown on every submitted application in CH-12/CH-13",
+    "Income 19999/29999 gives HTML validation message on the field but Continue proceeds and value is kept (EV-0954, EV-1016)",
+    "Status-page rate differs by employment type at income 80000: Salaried 12% p.a. (EV-1099), Self-employed 13.5% p.a. (EV-1153); step-2 indicative rate is 13.5% in all (EV-1081, EV-1135)"
+  ],
+  "blocked": []
+}

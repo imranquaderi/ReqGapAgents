@@ -1,0 +1,66 @@
+{
+  "segment_id": "SEG-officer-console-queue-creditofficer",
+  "segment": "SEG-officer-console-queue-creditofficer",
+  "charters": [
+    "CH-02"
+  ],
+  "facts": [
+    "Queue default filter Awaiting review shows 3 rows (EV-0001/0002); count '3 awaiting review'",
+    "Docs requested: 1 row (EV-0011/0012)",
+    "Decided: empty state text 'No applications match this filter.' (EV-0013/0014)",
+    "All: 4 rows (EV-0003)",
+    "Senior Credit Officer sees identical 3 rows and same filters (EV-0036); header limit ₹15,00,000 vs ₹5,00,000"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0001",
+    "EV-0011",
+    "EV-0013",
+    "EV-0003",
+    "EV-0036"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-console-queue-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Queue default filter Awaiting review shows 3 rows (EV-0001/0002); count '3 awaiting review'",
+        "Docs requested: 1 row (EV-0011/0012)",
+        "Decided: empty state text 'No applications match this filter.' (EV-0013/0014)",
+        "All: 4 rows (EV-0003)",
+        "Senior Credit Officer sees identical 3 rows and same filters (EV-0036); header limit ₹15,00,000 vs ₹5,00,000"
+      ]
+    },
+    {
+      "segment": "SEG-officer-console-queue-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Queue default filter Awaiting review shows 3 rows (EV-0001/0002); count '3 awaiting review'",
+        "Docs requested: 1 row (EV-0011/0012)",
+        "Decided: empty state text 'No applications match this filter.' (EV-0013/0014)",
+        "All: 4 rows (EV-0003)",
+        "Senior Credit Officer sees identical 3 rows and same filters (EV-0036); header limit ₹15,00,000 vs ₹5,00,000"
+      ]
+    },
+    {
+      "segment": "SEG-officer-console-queue-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Queue default filter Awaiting review shows 3 rows (EV-0001/0002); count '3 awaiting review'",
+        "Docs requested: 1 row (EV-0011/0012)",
+        "Decided: empty state text 'No applications match this filter.' (EV-0013/0014)",
+        "All: 4 rows (EV-0003)",
+        "Senior Credit Officer sees identical 3 rows and same filters (EV-0036); header limit ₹15,00,000 vs ₹5,00,000"
+      ]
+    }
+  ]
+}

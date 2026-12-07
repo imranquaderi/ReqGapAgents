@@ -365,7 +365,7 @@ async function nfr(browser) {
 }
 
 (async () => {
-  const browser = await chromium.launch({ channel: 'msedge', headless: true });
+  const browser = await chromium.launch({ channel: process.env.DRIVER_CHANNEL || 'chrome', headless: true });
   for (const c of charters) {
     let s;
     try { s = await c.fn(browser); }
@@ -381,7 +381,12 @@ async function nfr(browser) {
     fs.writeFileSync(path.join(OUT, 'segments', id + '.json'), JSON.stringify({ segment_id: id, run_id: RUN_ID, roles, screens: [...new Set(actions.map(a => a.url.split('#')[0]))], actions }, null, 2));
   }
   fs.writeFileSync(path.join(OUT, 'nfr/results.json'), JSON.stringify(nfrResults, null, 2));
-  fs.writeFileSync(path.join(OUT, 'run_config.json'), JSON.stringify({
+  // An existing run_config.json is owned by the Orchestrator: only refresh explorer_errors in it.
+  const cfgFile = path.join(OUT, 'run_config.json');
+  if (fs.existsSync(cfgFile)) {
+    const cfg = JSON.parse(fs.readFileSync(cfgFile, 'utf8')); cfg.explorer_errors = errors;
+    fs.writeFileSync(cfgFile, JSON.stringify(cfg, null, 2));
+  } else fs.writeFileSync(cfgFile, JSON.stringify({
     run_id: RUN_ID, base_url: BASE + '/', environment: 'test',
     environment_note: 'Public static clickable prototype; all data is kept in browser localStorage, no backend. Treated as a test environment.',
     roles: { Anonymous: {}, Applicant: { sign_in: 'mobile + demo OTP shown on page' }, 'Credit Officer': { user_id: 'm.iyer' }, 'Senior Credit Officer': { user_id: 'r.kulkarni' } },

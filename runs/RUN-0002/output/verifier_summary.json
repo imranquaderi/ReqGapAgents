@@ -1,0 +1,47 @@
+{
+ "total_findings": 61,
+ "by_status": {
+  "verified": 52,
+  "flagged": 9
+ },
+ "by_flag_reason": {
+  "none": 48,
+  "likely_defect": 4,
+  "replay_error": 5,
+  "unsupported_claim": 4,
+  "low_confidence": 5
+ },
+ "by_route": {
+  "auditor": 52,
+  "human_review": 5,
+  "rejected": 4
+ },
+ "replays_run": 66,
+ "replay_evidence_statuses": {
+  "replay_error": 4,
+  "reproducible": 58,
+  "not_reproducible": 4
+ },
+ "replay_errors": 4,
+ "findings_with_replay_error": 5,
+ "nfr_rechecks": {
+  "run": 0,
+  "by_check": {},
+  "statuses": {}
+ },
+ "defect_flag_disagreements": [
+  "DR-0007",
+  "DR-0039",
+  "DR-0056",
+  "DR-0058",
+  "DR-0060"
+ ],
+ "trimmed": [
+  "DR-0023",
+  "DR-0024",
+  "DR-0025",
+  "DR-0039",
+  "DR-0056"
+ ],
+ "note": "22 findings (DR-0010, 0011, 0016, 0030, 0031, 0033, 0041, 0042, 0044-0054, 0056-0058) were re-verified after the replay driver fix, in Google Chrome, with 17 new evidence replays (1 run each). Not-passed evidence replays caused by stale date-boundary data (EV-0216, EV-0262, EV-0280, EV-0380, EV-0450) or redacted passwords (EV-0024, EV-0027) are counted as replay_error cases for the findings, not as not_reproducible; in the confidence formula an errored replay counts 0.5, a pass 1. EV-0054 judged by me (only diff was an unrecorded page-load GET)."
+}

@@ -1,0 +1,55 @@
+{
+  "segment_id": "SEG-officer-signin-errors-anonymous",
+  "segment": "SEG-officer-signin-errors-anonymous",
+  "run_id": "RUN-0002",
+  "role": "Anonymous",
+  "batch": "F1",
+  "evidence": [
+    "EV-0939",
+    "EV-0943",
+    "EV-0948"
+  ],
+  "facts": [
+    {
+      "text": "sign in m.iyer + QA_AUTO_wrong1 -> 'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0939"
+      ]
+    },
+    {
+      "text": "sign in empty user ID + QA_AUTO_wrong1 -> 'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0943"
+      ]
+    },
+    {
+      "text": "sign in QA_AUTO_nouser + QA_AUTO_wrong1 -> 'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0948"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "/officer.html",
+      "action": "sign in m.iyer + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0939",
+      "charter_id": "CH-14"
+    },
+    {
+      "from": "/officer.html",
+      "action": "sign in empty user ID + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0943",
+      "charter_id": "CH-14"
+    },
+    {
+      "from": "/officer.html",
+      "action": "sign in QA_AUTO_nouser + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0948",
+      "charter_id": "CH-14"
+    }
+  ]
+}

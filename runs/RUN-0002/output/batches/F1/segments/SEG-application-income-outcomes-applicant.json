@@ -1,0 +1,56 @@
+{
+  "segment_id": "SEG-application-income-outcomes-applicant",
+  "segment": "SEG-application-income-outcomes-applicant",
+  "run_id": "RUN-0002",
+  "role": "Applicant",
+  "batch": "F1",
+  "evidence": [
+    "EV-0954",
+    "EV-0979",
+    "EV-1009",
+    "EV-1016",
+    "EV-1041",
+    "EV-1073"
+  ],
+  "facts": [
+    {
+      "text": "Salaried, DOB -30y, EMIs 0, income 19999, amount 50000, tenure 36, submitted -> status \"We couldn't approve this application\", Reason: Income below minimum",
+      "evidence": [
+        "EV-0979"
+      ]
+    },
+    {
+      "text": "Salaried, income 20000, otherwise same -> status \"In progress\", Under review: A credit officer is reviewing your application; no reason, rate or EMI shown",
+      "evidence": [
+        "EV-1009"
+      ]
+    },
+    {
+      "text": "Self-employed, income 29999, otherwise same -> status \"We couldn't approve this application\", Reason: Income below minimum",
+      "evidence": [
+        "EV-1041"
+      ]
+    },
+    {
+      "text": "Self-employed, income 30000, otherwise same -> status \"In progress\", Under review: A credit officer is reviewing your application",
+      "evidence": [
+        "EV-1073"
+      ]
+    },
+    {
+      "text": "Typing 19999 / 29999 in income (step 1000) shows HTML validity message with nearest values; Continue opened step 2 and review showed Rs19,999 / Rs29,999",
+      "evidence": [
+        "EV-0954",
+        "EV-1016"
+      ]
+    },
+    {
+      "text": "Step 2 indicative EMI Rs1,697 at 13.5% p.a., FOIR 8% (income 19999), 6% (self-employed 29999/30000), Likely eligible",
+      "evidence": [
+        "EV-0959",
+        "EV-1023",
+        "EV-1055"
+      ]
+    }
+  ]
+}

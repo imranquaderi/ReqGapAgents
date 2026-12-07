@@ -1,0 +1,357 @@
+{
+  "charter_id": "CH-01",
+  "sessions": [
+    {
+      "session": "A1",
+      "role": "Anonymous",
+      "started_at": "2026-12-04T14:47:32.036Z",
+      "ended_at": "2026-12-04T14:52:26.699Z",
+      "actions": 38,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0008",
+        "EV-0010",
+        "EV-0016",
+        "EV-0018",
+        "EV-0020",
+        "EV-0031",
+        "EV-0032",
+        "EV-0037",
+        "EV-0038",
+        "EV-0040",
+        "EV-0042",
+        "EV-0044",
+        "EV-0050",
+        "EV-0051",
+        "EV-0055",
+        "EV-0057",
+        "EV-0067",
+        "EV-0068",
+        "EV-0069",
+        "EV-0081",
+        "EV-0086",
+        "EV-0087",
+        "EV-0088",
+        "EV-0090",
+        "EV-0108",
+        "EV-0109",
+        "EV-0110",
+        "EV-0111",
+        "EV-0112",
+        "EV-0113",
+        "EV-0114",
+        "EV-0118",
+        "EV-0120",
+        "EV-0124",
+        "EV-0126",
+        "EV-0129",
+        "EV-0132",
+        "EV-0133"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 12,
+      "log": [
+        {
+          "evidence_id": "EV-0008",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0010",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0016",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0018",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0020",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0031",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0032",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0037",
+          "command": "act",
+          "target": "textbox \"••••••\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0038",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0040",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0042",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0044",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0050",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0051",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0055",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0057",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0067",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0068",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0069",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0081",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0086",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0087",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0088",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0090",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0108",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0109",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0110",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0111",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0112",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0113",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0114",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0118",
+          "command": "refresh",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0120",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0124",
+          "command": "act",
+          "target": "button \"Start a new application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0126",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0129",
+          "command": "act",
+          "target": "button \"Sign out\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0132",
+          "command": "back",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0133",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A1",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:52:29.280Z",
+      "ended_at": "2026-12-04T14:53:19.212Z",
+      "actions": 2,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0135",
+        "EV-0137"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0135",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0137",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

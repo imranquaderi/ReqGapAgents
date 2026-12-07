@@ -1,0 +1,125 @@
+{
+  "segment_id": "SEG-application-age-and-rate-applicant",
+  "segment": "SEG-application-age-and-rate-applicant",
+  "run_id": "RUN-0002",
+  "role": "Applicant",
+  "batch": "F1",
+  "evidence": [
+    "EV-0896",
+    "EV-0900",
+    "EV-0904",
+    "EV-0908",
+    "EV-0912",
+    "EV-0917",
+    "EV-0930",
+    "EV-0933"
+  ],
+  "facts": [
+    {
+      "text": "fill DOB -21y (2005-12-07), click Continue -> step 2 opened, no message",
+      "evidence": [
+        "EV-0896"
+      ]
+    },
+    {
+      "text": "fill DOB -21y+1d (2005-12-08), click Continue -> stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": [
+        "EV-0900"
+      ]
+    },
+    {
+      "text": "fill DOB -60y (1966-12-07), click Continue -> step 2 opened, no message",
+      "evidence": [
+        "EV-0904"
+      ]
+    },
+    {
+      "text": "fill DOB -61y+1d (1965-12-08), click Continue -> step 2 opened, no message",
+      "evidence": [
+        "EV-0908"
+      ]
+    },
+    {
+      "text": "fill DOB -61y (1965-12-07), click Continue -> stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": [
+        "EV-0912"
+      ]
+    },
+    {
+      "text": "DOB -30y, defaults amount 300000 tenure 36 -> EMI Rs10,181 at 13.5% p.a. indicative; FOIR 19% Likely eligible",
+      "evidence": [
+        "EV-0917"
+      ]
+    },
+    {
+      "text": "Upload x4 then Continue -> review page: loan 3,00,000, 36 months, EMI 10,181/month",
+      "evidence": [
+        "EV-0930"
+      ]
+    },
+    {
+      "text": "check consent, Submit application -> status page: Approved, Rs3,00,000 over 36 months at 12% p.a., EMI Rs9,964; ref LN-2026-000128; toast 'Application submitted — reference LN-2026-000128 sent by SMS and email'",
+      "evidence": [
+        "EV-0933"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -21y (2005-12-07), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0896",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -21y+1d (2005-12-08), click Continue",
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": "EV-0900",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -60y (1966-12-07), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0904",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -61y+1d (1965-12-08), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0908",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -61y (1965-12-07), click Continue",
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": "EV-0912",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step2",
+      "action": "DOB -30y, defaults amount 300000 tenure 36",
+      "outcome": "EMI Rs10,181 at 13.5% p.a. indicative; FOIR 19% Likely eligible",
+      "evidence": "EV-0917",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step3",
+      "action": "Upload x4 then Continue",
+      "outcome": "review page: loan 3,00,000, 36 months, EMI 10,181/month",
+      "evidence": "EV-0930",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step4",
+      "action": "check consent, Submit application",
+      "outcome": "status page: Approved, Rs3,00,000 over 36 months at 12% p.a., EMI Rs9,964; ref LN-2026-000128; toast 'Application submitted — reference LN-2026-000128 sent by SMS and email'",
+      "evidence": "EV-0933",
+      "charter_id": "CH-11"
+    }
+  ]
+}

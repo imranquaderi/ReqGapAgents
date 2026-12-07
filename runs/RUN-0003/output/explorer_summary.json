@@ -1,0 +1,127 @@
+{
+  "run_id": "RUN-0003",
+  "batches": [
+    "A1"
+  ],
+  "evidence_items": 91,
+  "evidence_blocked": 15,
+  "evidence_with_driver_error": 0,
+  "screens_visited": 23,
+  "screens_unreached": 5,
+  "charters": [
+    {
+      "id": "CH-01",
+      "status": "done",
+      "remaining": "Third instances of project and blog post pages were not opened; the small-screen menu could not be opened by hand."
+    },
+    {
+      "id": "CH-02",
+      "status": "partial",
+      "remaining": "Inline validation messages were not observed because typing into the Contact Us form was refused; the Join Us form fields were not typed into; the 375 px menu could not be opened by hand."
+    }
+  ],
+  "anomalies": [
+    {
+      "text": "The Cookie Policy says a cookie consent banner and a \"Manage Cookie Preferences\" footer link exist, but neither was present on the home page or any other page visited (EV-0003, EV-0047).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Terms & Conditions mention account and password responsibilities although no login or account page was found on the public site (EV-0050, EV-0003).",
+      "batch": "A1"
+    },
+    {
+      "text": "Search results for \"cloud\" show unrendered template text such as \"{{ brizy_dc_global_blocks position=’top’ }}\" in the excerpts of Security Consulting and Terms & Conditions (EV-0085).",
+      "batch": "A1"
+    },
+    {
+      "text": "The WordPress REST index at /wp-json/ opens for an anonymous visitor and lists installed API namespaces (EV-0089, EV-0091).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Contact Us page lists five offices while the footer lists seven (EV-0039, EV-0003).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Careers page lists five core values and the About Us page lists six with different names (EV-0037, EV-0008).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Contact Us page requests a Google Maps embed whose address contains an API key as a query parameter (EV-0038).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Join Us page shows the role dropdown, consent text and Submit but no consent checkbox was found in the page structure, and the Contact Us acknowledgement also has no checkbox (EV-0044, EV-0069).",
+      "batch": "A1"
+    },
+    {
+      "text": "Typing into the Contact Us fields was refused by the exploration tool on every attempt, so the inline validation messages were not observed (EV-0070).",
+      "batch": "A1"
+    },
+    {
+      "text": "On a blog post page one browser console error was recorded and a Facebook script request was made without any consent prompt (EV-0054).",
+      "batch": "A1"
+    },
+    {
+      "text": "The unknown-address page recorded one console error for the HTTP 404 response (EV-0086, EV-0087).",
+      "batch": "A1"
+    },
+    {
+      "text": "Every scanned page lacked the Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options and Referrer-Policy headers (EV-0002).",
+      "batch": "A1"
+    },
+    {
+      "text": "Accessibility scans found serious colour-contrast violations on 18 of 21 page types and unnamed links on 16 of them; for example on the home page 13 elements failed colour contrast and 2 links had no name (EV-0002, NFR-0018).",
+      "batch": "A1"
+    },
+    {
+      "text": "The /wp-json/ page has no document title and no language attribute (NFR-0486, EV-0090).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Current Openings page lists two postings both titled Quality Engineering Lead with different requirements (EV-0042).",
+      "batch": "A1"
+    },
+    {
+      "text": "The Privacy Policy and Cookie Policy refer to a Last Updated date but none was found in the visible page text (EV-0047, EV-0053).",
+      "batch": "A1"
+    }
+  ],
+  "per_batch": [
+    {
+      "batch": "A1",
+      "run_id": "RUN-0003",
+      "actions_used": {
+        "CH-01": 49,
+        "CH-02": 10
+      },
+      "evidence_items": 91,
+      "screens": 22,
+      "templates_reached": 22,
+      "forms": 4,
+      "fields_tested": 0,
+      "business_rules": 71,
+      "blocked_count": 15,
+      "anomalies": [
+        "The Cookie Policy says a cookie consent banner and a \"Manage Cookie Preferences\" footer link exist, but neither was present on the home page or any other page visited (EV-0003, EV-0047).",
+        "The Terms & Conditions mention account and password responsibilities although no login or account page was found on the public site (EV-0050, EV-0003).",
+        "Search results for \"cloud\" show unrendered template text such as \"{{ brizy_dc_global_blocks position=’top’ }}\" in the excerpts of Security Consulting and Terms & Conditions (EV-0085).",
+        "The WordPress REST index at /wp-json/ opens for an anonymous visitor and lists installed API namespaces (EV-0089, EV-0091).",
+        "The Contact Us page lists five offices while the footer lists seven (EV-0039, EV-0003).",
+        "The Careers page lists five core values and the About Us page lists six with different names (EV-0037, EV-0008).",
+        "The Contact Us page requests a Google Maps embed whose address contains an API key as a query parameter (EV-0038).",
+        "The Join Us page shows the role dropdown, consent text and Submit but no consent checkbox was found in the page structure, and the Contact Us acknowledgement also has no checkbox (EV-0044, EV-0069).",
+        "Typing into the Contact Us fields was refused by the exploration tool on every attempt, so the inline validation messages were not observed (EV-0070).",
+        "On a blog post page one browser console error was recorded and a Facebook script request was made without any consent prompt (EV-0054).",
+        "The unknown-address page recorded one console error for the HTTP 404 response (EV-0086, EV-0087).",
+        "Every scanned page lacked the Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options and Referrer-Policy headers (EV-0002).",
+        "Accessibility scans found serious colour-contrast violations on 18 of 21 page types and unnamed links on 16 of them; for example on the home page 13 elements failed colour contrast and 2 links had no name (EV-0002, NFR-0018).",
+        "The /wp-json/ page has no document title and no language attribute (NFR-0486, EV-0090).",
+        "The Current Openings page lists two postings both titled Quality Engineering Lead with different requirements (EV-0042).",
+        "The Privacy Policy and Cookie Policy refer to a Last Updated date but none was found in the visible page text (EV-0047, EV-0053)."
+      ],
+      "roles_explored": [
+        "Anonymous"
+      ]
+    }
+  ]
+}

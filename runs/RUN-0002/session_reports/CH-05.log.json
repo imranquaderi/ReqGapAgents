@@ -1,0 +1,410 @@
+{
+  "charter_id": "CH-05",
+  "sessions": [
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:47:27.700Z",
+      "ended_at": "2026-12-04T14:51:35.192Z",
+      "actions": 40,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0006",
+        "EV-0009",
+        "EV-0015",
+        "EV-0017",
+        "EV-0022",
+        "EV-0025",
+        "EV-0033",
+        "EV-0035",
+        "EV-0039",
+        "EV-0041",
+        "EV-0043",
+        "EV-0046",
+        "EV-0047",
+        "EV-0048",
+        "EV-0049",
+        "EV-0052",
+        "EV-0056",
+        "EV-0058",
+        "EV-0060",
+        "EV-0062",
+        "EV-0065",
+        "EV-0066",
+        "EV-0071",
+        "EV-0073",
+        "EV-0074",
+        "EV-0075",
+        "EV-0077",
+        "EV-0078",
+        "EV-0080",
+        "EV-0083",
+        "EV-0084",
+        "EV-0085",
+        "EV-0089",
+        "EV-0091",
+        "EV-0093",
+        "EV-0095",
+        "EV-0096",
+        "EV-0098",
+        "EV-0100",
+        "EV-0102",
+        "EV-0103",
+        "EV-0105"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0100",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0102",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0103",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0105",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0006",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0009",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0015",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0017",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0022",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0025",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0033",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0035",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0039",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0041",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0043",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0046",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0047",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0048",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0049",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0052",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0056",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0058",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0060",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0062",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0065",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0066",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0071",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0073",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0074",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0075",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0077",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0078",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0080",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0083",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0084",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0085",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0089",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0091",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0093",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0095",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0096",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0098",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0100",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0102",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0103",
+          "command": "act",
+          "target": "slider \"Tenure\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0105",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

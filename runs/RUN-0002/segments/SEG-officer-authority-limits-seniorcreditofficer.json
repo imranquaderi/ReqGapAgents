@@ -1,0 +1,67 @@
+{
+  "segment_id": "SEG-officer-authority-limits-seniorcreditofficer",
+  "segment": "SEG-officer-authority-limits-seniorcreditofficer",
+  "charters": [
+    "CH-07"
+  ],
+  "facts": [
+    "Senior: all four outcomes enabled on 124 and 126, no Escalate (EV-0354)",
+    "Counter-offer max ₹15,00,000: 1500001 and 49999 rejected, 50000 accepted (EV-0424,0431,0655); 1500000 not tested",
+    "Approve 126 saved with notes (EV-0481)"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0354",
+    "EV-0424",
+    "EV-0481"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-authority-limits-seniorcreditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "Senior: all four outcomes enabled on 124 and 126, no Escalate (EV-0354)",
+        "Counter-offer max ₹15,00,000: 1500001 and 49999 rejected, 50000 accepted (EV-0424,0431,0655); 1500000 not tested",
+        "Approve 126 saved with notes (EV-0481)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-seniorcreditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "Senior: all four outcomes enabled on 124 and 126, no Escalate (EV-0354)",
+        "Counter-offer max ₹15,00,000: 1500001 and 49999 rejected, 50000 accepted (EV-0424,0431,0655); 1500000 not tested",
+        "Approve 126 saved with notes (EV-0481)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-seniorcreditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "Senior: all four outcomes enabled on 124 and 126, no Escalate (EV-0354)",
+        "Counter-offer max ₹15,00,000: 1500001 and 49999 rejected, 50000 accepted (EV-0424,0431,0655); 1500000 not tested",
+        "Approve 126 saved with notes (EV-0481)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-seniorcreditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "Senior: all four outcomes enabled on 124 and 126, no Escalate (EV-0354)",
+        "Counter-offer max ₹15,00,000: 1500001 and 49999 rejected, 50000 accepted (EV-0424,0431,0655); 1500000 not tested",
+        "Approve 126 saved with notes (EV-0481)"
+      ]
+    }
+  ]
+}

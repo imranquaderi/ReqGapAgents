@@ -1,0 +1,26 @@
+{
+  "endpoints": [
+    {
+      "key": "GET connect.facebook.net/app_config/json/{id}/",
+      "method": "GET",
+      "path": "connect.facebook.net/app_config/json/{id}/",
+      "triggered_by": [
+        {
+          "screen": "/privacy-policy-2/",
+          "action": "Open /enabling-a-well-thought-out-lead-nurturing-strategy-through-salesforce/ directly (address bar)"
+        }
+      ],
+      "roles": {
+        "Anonymous": {
+          "statuses": []
+        }
+      },
+      "probed": false,
+      "evidence": [
+        "EV-0054"
+      ]
+    }
+  ],
+  "run_id": "RUN-0003",
+  "updated_at": "2026-12-07T08:35:21.054Z"
+}

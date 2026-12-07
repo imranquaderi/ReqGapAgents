@@ -1,0 +1,10 @@
+URL: about:blank
+
+=== VISIBLE TEXT ===
+
+
+=== ARIA SNAPSHOT ===
+
+
+=== MAIN HTML ===
+<body></body>

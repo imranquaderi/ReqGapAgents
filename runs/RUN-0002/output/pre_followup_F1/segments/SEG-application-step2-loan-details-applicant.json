@@ -1,0 +1,133 @@
+{
+  "segment_id": "SEG-application-step2-loan-details-applicant",
+  "segment": "SEG-application-step2-loan-details-applicant",
+  "role": "Applicant",
+  "edges": [
+    {
+      "action": "step2 amount fill 1500001",
+      "outcome": "clamped to 1500000",
+      "evidence": "EV-0039",
+      "charter_id": "CH-05"
+    },
+    {
+      "action": "step2 amount fill 40000",
+      "outcome": "clamped to 50000",
+      "evidence": "EV-0089",
+      "charter_id": "CH-05"
+    },
+    {
+      "action": "step2 tenure fill 11",
+      "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+      "evidence": "EV-0093",
+      "charter_id": "CH-05"
+    },
+    {
+      "action": "step2 FOIR indicator",
+      "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+      "evidence": "EV-0043..0089",
+      "charter_id": "CH-05"
+    }
+  ],
+  "batch": "A2",
+  "evidence": [
+    "EV-0039",
+    "EV-0089",
+    "EV-0093",
+    "EV-0043"
+  ],
+  "batches": [
+    "A2"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-application-step2-loan-details-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step2 amount fill 1500001",
+          "outcome": "clamped to 1500000",
+          "evidence": "EV-0039",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 amount fill 40000",
+          "outcome": "clamped to 50000",
+          "evidence": "EV-0089",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 tenure fill 11",
+          "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+          "evidence": "EV-0093",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 FOIR indicator",
+          "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+          "evidence": "EV-0043..0089",
+          "charter_id": "CH-05"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-application-step2-loan-details-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step2 amount fill 1500001",
+          "outcome": "clamped to 1500000",
+          "evidence": "EV-0039",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 amount fill 40000",
+          "outcome": "clamped to 50000",
+          "evidence": "EV-0089",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 tenure fill 11",
+          "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+          "evidence": "EV-0093",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 FOIR indicator",
+          "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+          "evidence": "EV-0043..0089",
+          "charter_id": "CH-05"
+        }
+      ]
+    },
+    {
+      "segment": "SEG-application-step2-loan-details-applicant",
+      "role": "Applicant",
+      "edges": [
+        {
+          "action": "step2 amount fill 1500001",
+          "outcome": "clamped to 1500000",
+          "evidence": "EV-0039",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 amount fill 40000",
+          "outcome": "clamped to 50000",
+          "evidence": "EV-0089",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 tenure fill 11",
+          "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+          "evidence": "EV-0093",
+          "charter_id": "CH-05"
+        },
+        {
+          "action": "step2 FOIR indicator",
+          "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+          "evidence": "EV-0043..0089",
+          "charter_id": "CH-05"
+        }
+      ]
+    }
+  ]
+}

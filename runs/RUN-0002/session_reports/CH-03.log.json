@@ -1,0 +1,391 @@
+{
+  "charter_id": "CH-03",
+  "sessions": [
+    {
+      "session": "A1",
+      "role": "Anonymous",
+      "started_at": "2026-12-04T14:53:27.180Z",
+      "ended_at": "2026-12-04T14:57:36.536Z",
+      "actions": 40,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0150",
+        "EV-0151",
+        "EV-0157",
+        "EV-0158",
+        "EV-0159",
+        "EV-0160",
+        "EV-0162",
+        "EV-0164",
+        "EV-0165",
+        "EV-0166",
+        "EV-0167",
+        "EV-0168",
+        "EV-0169",
+        "EV-0170",
+        "EV-0171",
+        "EV-0172",
+        "EV-0173",
+        "EV-0174",
+        "EV-0175",
+        "EV-0176",
+        "EV-0177",
+        "EV-0179",
+        "EV-0181",
+        "EV-0185",
+        "EV-0186",
+        "EV-0190",
+        "EV-0200",
+        "EV-0202",
+        "EV-0204",
+        "EV-0205",
+        "EV-0206",
+        "EV-0207",
+        "EV-0210",
+        "EV-0213",
+        "EV-0215",
+        "EV-0218",
+        "EV-0221",
+        "EV-0223",
+        "EV-0233",
+        "EV-0243",
+        "EV-0245"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0245",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 5,
+      "log": [
+        {
+          "evidence_id": "EV-0150",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0151",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0157",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0158",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0159",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0160",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0162",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0164",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0165",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0166",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0167",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0168",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0169",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0170",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0171",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "paste",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0172",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0173",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "paste",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0174",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0175",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "paste",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0176",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0177",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "paste",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0179",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0181",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0185",
+          "command": "act",
+          "target": "textbox \"Mobile number\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0186",
+          "command": "act",
+          "target": "button \"Send OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0190",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0200",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0202",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0204",
+          "command": "act",
+          "target": "textbox \"••••••\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0205",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0206",
+          "command": "act",
+          "target": "textbox \"••••••\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0207",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0210",
+          "command": "act",
+          "target": "textbox \"••••••\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0213",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0215",
+          "command": "act",
+          "target": "button \"Resend OTP\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0218",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0221",
+          "command": "act",
+          "target": "textbox \"••••••\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0223",
+          "command": "act",
+          "target": "button \"Verify and continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0233",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0243",
+          "command": "act",
+          "target": "button \"Sign out\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0245",
+          "command": "snapshot",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

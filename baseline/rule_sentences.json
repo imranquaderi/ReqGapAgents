@@ -1,0 +1,1381 @@
+[
+  {
+    "sentence_id": "RS-795e9c843d51",
+    "block_id": "B-284bedf7d0c4",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "1. Executive Summary / page 3 / line 7",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "This can result in longer processing times, inconsistent eligibility decisions, application drop-offs and limited auditability.",
+    "keywords": [
+      "can",
+      "limited"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-746f898c2802",
+    "block_id": "B-edebfbe67df4",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "1. Executive Summary / page 3 / line 8",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The proposed system will provide a centralized digital platform through which customers can apply for personal loans, upload supporting documents and track application status.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-fce036978b0e",
+    "block_id": "B-fce036978b0e",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "2. Business Background / page 3 / line 13 / item 1",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "Loan application processing takes approximately 5–7 working days.",
+    "keywords": [
+      "range"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-131400749118",
+    "block_id": "B-131400749118",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "2. Business Background / page 3 / line 13 / item 2",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "Eligibility decisions may vary between credit officers.",
+    "keywords": [
+      "may",
+      "between"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-1e09ac455659",
+    "block_id": "B-1e09ac455659",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "2. Business Background / page 3 / line 13 / item 3",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "Customers may abandon applications during paper-based document submission.",
+    "keywords": [
+      "may"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-51d33512d8f8",
+    "block_id": "B-51d33512d8f8",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "2. Business Background / page 3 / line 13 / item 6",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "Audit records may be insufficient to establish a complete history of decisions and actions.",
+    "keywords": [
+      "may"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-4a2c85de0076",
+    "block_id": "B-4a2c85de0076",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "3. Business Objectives / page 3 / line 21",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Success Criteria Automated decisions within 24 hours Manual review completed within 3 working days All applications evaluated against configured business rules At least 70% of started applications submitted Customers can track application status Application decisions and officer actions are traceable",
+    "keywords": [
+      "within",
+      "at least",
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ffad1f002171",
+    "block_id": "B-ffad1f002171",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "6. User Roles / page 4 / line 18",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Access assigned applications; review information and documents; view credit evaluation; approve/reject within authority; request documents; issue counter-offers.",
+    "keywords": [
+      "within"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f8de0dc07332",
+    "block_id": "B-f8de0dc07332",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "6. User Roles / page 4 / line 19",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Review applications exceeding standard approval limits; approve/reject high-value applications; review escalations.",
+    "keywords": [
+      "exceeding",
+      "limits"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-1bb1b0da321b",
+    "block_id": "B-1bb1b0da321b",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 34",
+    "story_id": "BR-001",
+    "kind": "paragraph",
+    "text": "The system shall allow customers to access the application using their registered mobile number.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-5146480ae03d",
+    "block_id": "B-5146480ae03d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 40",
+    "story_id": "BR-002",
+    "kind": "paragraph",
+    "text": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ddf00048872f",
+    "block_id": "B-ddf00048872f",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 46",
+    "story_id": "BR-003",
+    "kind": "paragraph",
+    "text": "The system shall prevent unauthorized access to customer information.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-975206d1b2df",
+    "block_id": "B-975206d1b2df",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 52",
+    "story_id": "BR-004",
+    "kind": "paragraph",
+    "text": "The system shall allow authenticated customers to access their existing applications.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-d4e669ea942b",
+    "block_id": "B-d4e669ea942b",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 11",
+    "story_id": "BR-005",
+    "kind": "paragraph",
+    "text": "The system shall allow customers to initiate a new personal loan application.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-7f782ae2c134",
+    "block_id": "B-7f782ae2c134",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 15",
+    "story_id": "BR-006",
+    "kind": "paragraph",
+    "text": "The system shall capture applicant personal information, including name, date of birth, mobile number and address.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ff678bd13334",
+    "block_id": "B-ff678bd13334",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 19",
+    "story_id": "BR-007",
+    "kind": "paragraph",
+    "text": "The system shall capture employment details and monthly income information.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-5659a88683a8",
+    "block_id": "B-5659a88683a8",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 23",
+    "story_id": "BR-008",
+    "kind": "paragraph",
+    "text": "The system shall allow customers to select the requested loan amount and repayment tenure.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ad6ccf92c814",
+    "block_id": "B-ad6ccf92c814",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 27",
+    "story_id": "BR-009",
+    "kind": "paragraph",
+    "text": "The system shall calculate the proposed monthly EMI based on loan amount, interest rate and tenure.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-27606c498a6d",
+    "block_id": "B-27606c498a6d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 31",
+    "story_id": "BR-010",
+    "kind": "paragraph",
+    "text": "The system shall allow customers to review their application information before submission.",
+    "keywords": [
+      "shall",
+      "before"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-93995a3bc675",
+    "block_id": "B-93995a3bc675",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 35",
+    "story_id": "BR-011",
+    "kind": "paragraph",
+    "text": "The system shall provide an eligibility pre-check before final submission.",
+    "keywords": [
+      "shall",
+      "before"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-2ef9303ab8be",
+    "block_id": "B-2ef9303ab8be",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 47",
+    "story_id": "BR-012",
+    "kind": "paragraph",
+    "text": "The system shall capture PAN information for identity verification.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-7bb47b30123c",
+    "block_id": "B-7bb47b30123c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 51",
+    "story_id": "BR-013",
+    "kind": "paragraph",
+    "text": "The system shall support identity verification using the configured identity verification service.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-773d676967d5",
+    "block_id": "B-773d676967d5",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 55",
+    "story_id": "BR-014",
+    "kind": "paragraph",
+    "text": "The system shall validate whether the applicant's PAN details match the submitted identity information.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e0159532eeae",
+    "block_id": "B-e0159532eeae",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 59",
+    "story_id": "BR-015",
+    "kind": "paragraph",
+    "text": "The system shall allow applicants to upload supporting documents.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-00f78a043dbe",
+    "block_id": "B-00f78a043dbe",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 63",
+    "story_id": "BR-016",
+    "kind": "paragraph",
+    "text": "The system shall allow credit officers to review submitted documents.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-b7cbced2e07a",
+    "block_id": "B-b7cbced2e07a",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 67",
+    "story_id": "BR-017",
+    "kind": "paragraph",
+    "text": "The system shall allow credit officers to request additional documents when required.",
+    "keywords": [
+      "shall",
+      "when",
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-40f0d779659d",
+    "block_id": "B-40f0d779659d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 78",
+    "story_id": "BR-018",
+    "kind": "paragraph",
+    "text": "The system shall evaluate applicant eligibility using configurable business rules.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-30788f4ba8e3",
+    "block_id": "B-30788f4ba8e3",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 82",
+    "story_id": "BR-019",
+    "kind": "paragraph",
+    "text": "The system shall retrieve the applicant's credit bureau score through the configured integration interface.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-19948402bf25",
+    "block_id": "B-19948402bf25",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 86",
+    "story_id": "BR-020",
+    "kind": "paragraph",
+    "text": "The system shall calculate the applicant's Fixed Obligation to Income Ratio (FOIR).",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-46c0e157f6ad",
+    "block_id": "B-46c0e157f6ad",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 90",
+    "story_id": "BR-021",
+    "kind": "paragraph",
+    "text": "The system shall evaluate the applicant's age, income, credit score and repayment capacity.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e03372e412b8",
+    "block_id": "B-e03372e412b8",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 94",
+    "story_id": "BR-022",
+    "kind": "paragraph",
+    "text": "The system shall identify applicants with recent defaults or write-offs.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e45c9328d3b9",
+    "block_id": "B-e45c9328d3b9",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 98",
+    "story_id": "BR-023",
+    "kind": "paragraph",
+    "text": "The system shall identify applicants appearing on the internal negative list.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-b11e774a839d",
+    "block_id": "B-b11e774a839d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 102",
+    "story_id": "BR-024",
+    "kind": "paragraph",
+    "text": "The system shall calculate a credit risk score and assign an appropriate risk grade.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-c018afa90de5",
+    "block_id": "B-c018afa90de5",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 106",
+    "story_id": "BR-025",
+    "kind": "paragraph",
+    "text": "The system shall automatically reject applications that fail mandatory eligibility rules.",
+    "keywords": [
+      "shall",
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-34d3d4a4f6a8",
+    "block_id": "B-34d3d4a4f6a8",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 110",
+    "story_id": "BR-026",
+    "kind": "paragraph",
+    "text": "The system shall automatically approve applications that satisfy all straight-through processing criteria.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-df471d094ee1",
+    "block_id": "B-df471d094ee1",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 114",
+    "story_id": "BR-027",
+    "kind": "paragraph",
+    "text": "Applications requiring additional assessment shall be routed to the appropriate credit officer queue.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-67122536f0f6",
+    "block_id": "B-67122536f0f6",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 11",
+    "story_id": "BR-028",
+    "kind": "paragraph",
+    "text": "The system shall provide credit officers with a centralized application review queue.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-448d579c515d",
+    "block_id": "B-448d579c515d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 15",
+    "story_id": "BR-029",
+    "kind": "paragraph",
+    "text": "Credit officers shall be able to view applicant information, submitted documents and credit evaluation results.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f243089ae703",
+    "block_id": "B-f243089ae703",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 19",
+    "story_id": "BR-030",
+    "kind": "paragraph",
+    "text": "Credit officers shall be able to approve eligible applications within their approval authority.",
+    "keywords": [
+      "shall",
+      "within"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-8678accc24b3",
+    "block_id": "B-8678accc24b3",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 23",
+    "story_id": "BR-031",
+    "kind": "paragraph",
+    "text": "Credit officers shall be able to reject applications with an appropriate rejection reason.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-c1ee857cb3bd",
+    "block_id": "B-c1ee857cb3bd",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 27",
+    "story_id": "BR-032",
+    "kind": "paragraph",
+    "text": "Credit officers shall be able to issue counter-offers with revised loan terms.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f79e9f809077",
+    "block_id": "B-f79e9f809077",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 31",
+    "story_id": "BR-033",
+    "kind": "paragraph",
+    "text": "Credit officers shall be able to request additional information or documents from applicants.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-bba8fffc60df",
+    "block_id": "B-bba8fffc60df",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 35",
+    "story_id": "BR-034",
+    "kind": "paragraph",
+    "text": "Applications exceeding the officer's approval authority shall be escalated to a senior credit officer.",
+    "keywords": [
+      "exceeding",
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-fcb978f5838e",
+    "block_id": "B-fcb978f5838e",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 43",
+    "story_id": "BR-035",
+    "kind": "paragraph",
+    "text": "Customers shall be able to track the current status of their loan applications.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-0c0927267285",
+    "block_id": "B-0c0927267285",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 47",
+    "story_id": "BR-036",
+    "kind": "paragraph",
+    "text": "The system shall update application status following important processing events.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-d78e28d74302",
+    "block_id": "B-d78e28d74302",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 51",
+    "story_id": "BR-037",
+    "kind": "paragraph",
+    "text": "Customers shall be notified when additional documents or information are required.",
+    "keywords": [
+      "shall",
+      "when",
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-62dac048bfda",
+    "block_id": "B-62dac048bfda",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 55",
+    "story_id": "BR-038",
+    "kind": "paragraph",
+    "text": "Customers shall be notified when their applications are approved or rejected.",
+    "keywords": [
+      "shall",
+      "when"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-a6ea1d980f41",
+    "block_id": "B-a6ea1d980f41",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 63",
+    "story_id": "BR-039",
+    "kind": "paragraph",
+    "text": "Authorized administrators shall be able to configure credit eligibility rules.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-67abe4ebf062",
+    "block_id": "B-67abe4ebf062",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 67",
+    "story_id": "BR-040",
+    "kind": "paragraph",
+    "text": "Authorized administrators shall be able to maintain interest rate grids.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-2d16705ac54a",
+    "block_id": "B-2d16705ac54a",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 71",
+    "story_id": "BR-041",
+    "kind": "paragraph",
+    "text": "The system shall maintain version history for configured business rules.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-0b131cdfc266",
+    "block_id": "B-0b131cdfc266",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 75",
+    "story_id": "BR-042",
+    "kind": "paragraph",
+    "text": "The system shall record important application and credit officer activities in an audit log.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-daee24275dc7",
+    "block_id": "B-daee24275dc7",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 79",
+    "story_id": "BR-043",
+    "kind": "paragraph",
+    "text": "Authorized users shall be able to access application and operational reports.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-26338b485e2f",
+    "block_id": "B-b1ba77a7a13a",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / page 6 / line 87",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The thresholds below are illustrative values stated in the source project's version 1.0 business rules.",
+    "keywords": [
+      "below"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-c268bfff9ad3",
+    "block_id": "B-b1ba77a7a13a",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / page 6 / line 87",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "They must be confirmed by the business before production use.",
+    "keywords": [
+      "must",
+      "before"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e638ab3c0aaa",
+    "block_id": "B-e638ab3c0aaa",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 13",
+    "story_id": "BR-H01",
+    "kind": "paragraph",
+    "text": "Applicant age must be between 21 and 60 years.",
+    "keywords": [
+      "must",
+      "between"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-6a1ff6cc0b16",
+    "block_id": "B-6a1ff6cc0b16",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 17",
+    "story_id": "BR-H02",
+    "kind": "paragraph",
+    "text": "Minimum monthly income: s20,000 for salaried applicants and s30,000 for self-employed applicants.",
+    "keywords": [
+      "minimum"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-5ba467fc0f84",
+    "block_id": "B-5ba467fc0f84",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 21",
+    "story_id": "BR-H03",
+    "kind": "paragraph",
+    "text": "Credit bureau score must be at least 650.",
+    "keywords": [
+      "must",
+      "at least"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-b2c109dab7af",
+    "block_id": "B-b2c109dab7af",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 25",
+    "story_id": "BR-H04",
+    "kind": "paragraph",
+    "text": "No active default or write-off within the previous 24 months.",
+    "keywords": [
+      "within"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-29fb98f2c18d",
+    "block_id": "B-29fb98f2c18d",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 29",
+    "story_id": "BR-H05",
+    "kind": "paragraph",
+    "text": "PAN must be verified and applicant name must match.",
+    "keywords": [
+      "must"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-9a714d34144a",
+    "block_id": "B-9a714d34144a",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 33",
+    "story_id": "BR-H06",
+    "kind": "paragraph",
+    "text": "Identity verification must be successful.",
+    "keywords": [
+      "must"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e8af11bb8b78",
+    "block_id": "B-e8af11bb8b78",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 37",
+    "story_id": "BR-H07",
+    "kind": "paragraph",
+    "text": "Post-loan FOIR must not exceed 60%.",
+    "keywords": [
+      "must not",
+      "exceed"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e582044da024",
+    "block_id": "B-e582044da024",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 41",
+    "story_id": "BR-H08",
+    "kind": "paragraph",
+    "text": "Applicant must not appear on the internal negative list.",
+    "keywords": [
+      "must not"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ad5839ced045",
+    "block_id": "B-ad5839ced045",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 43",
+    "story_id": "BR-H08",
+    "kind": "paragraph",
+    "text": "Expected Outcome Reject if not satisfied Reject if not satisfied",
+    "keywords": [
+      "if"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-3c66628ddbea",
+    "block_id": "B-3c66628ddbea",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 44",
+    "story_id": "BR-H08",
+    "kind": "paragraph",
+    "text": "Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied",
+    "keywords": [
+      "if"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-432851aee5f7",
+    "block_id": "B-d279525e85b9",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 47",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The system shall calculate a risk score using credit bureau score, FOIR, employment type and stability, and loan-to-income ratio.",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-eed6d362ea63",
+    "block_id": "B-d279525e85b9",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 47",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The applicant shall be assigned a risk grade as follows:",
+    "keywords": [
+      "shall"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-fcb6cd8dad62",
+    "block_id": "B-fcb6cd8dad62",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 53",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "85–100",
+    "keywords": [
+      "range"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ddc68090bfb1",
+    "block_id": "B-ddc68090bfb1",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 57",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "70–84",
+    "keywords": [
+      "range"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-85149c3b75ca",
+    "block_id": "B-85149c3b75ca",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 61",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "55–69",
+    "keywords": [
+      "range"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-53399279afed",
+    "block_id": "B-53399279afed",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 65",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Below 55",
+    "keywords": [
+      "below"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-1928345d040a",
+    "block_id": "B-0ce913ddabf7",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Condition Any mandatory eligibility rule fails All mandatory rules pass; credit score ≥750;",
+    "keywords": [
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-940527080d34",
+    "block_id": "B-0ce913ddabf7",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "FOIR ≤40%; loan amount ≤s5,00,000 All mandatory rules pass;",
+    "keywords": [
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-4df1caa9fcce",
+    "block_id": "B-0ce913ddabf7",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Grade A or B; loan amount ≤s5,00,000, but automatic approval criteria are not met All mandatory rules pass; loan amount exceeds s5,00,000 All mandatory rules pass;",
+    "keywords": [
+      "mandatory",
+      "exceeds"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-6e9961a47a9f",
+    "block_id": "B-4c5639e66549",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "9. Business Process Flow / page 7 / line 76",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "System evaluates mandatory eligibility rules, calculates credit score and assigns a risk grade.",
+    "keywords": [
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-8c3521404210",
+    "block_id": "B-284631bc91ed",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "9. Business Process Flow / page 8 / line 5",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Credit officer reviews routed applications and may approve, reject, request documents or issue a counter-offer.",
+    "keywords": [
+      "may"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-25676b6ca3df",
+    "block_id": "B-284631bc91ed",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "9. Business Process Flow / page 8 / line 5",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Customer receives the decision and can track application status.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-10390f6596f5",
+    "block_id": "B-10390f6596f5",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "10. Application Statuses / page 8 / line 9",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Status Draft Submitted Under Verification Under Credit Review Additional Documents Required Approved Rejected Counter-Offer Issued",
+    "keywords": [
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e3422a86f1e3",
+    "block_id": "B-15eb5e3bedf6",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "10. Application Statuses / page 8 / line 11",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Further information is required.",
+    "keywords": [
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ebf12daf0c43",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Business Expectation Customer financial and personal information must be protected against unauthorized access.",
+    "keywords": [
+      "must"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-0b818a608905",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The application should provide a responsive experience during application submission and review.",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-a120ce9d6dd5",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The application should remain accessible during defined business operating hours.",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-3c5257f0f52c",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Important decisions and user activities must be traceable.",
+    "keywords": [
+      "must"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-029d1686e249",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The system should support increasing application volumes.",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f88d2abba9cd",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "The customer portal should be simple and accessible across desktop and mobile devices.",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-8a4141191f57",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Business rules and interest rates should be configurable without application code changes.",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-17e2828a084a",
+    "block_id": "B-dc56c9946f72",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Customer information and application records must remain consistent across the system.",
+    "keywords": [
+      "must"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-df892ad39064",
+    "block_id": "B-0acef556b267",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 8 / line 28",
+    "story_id": "AC-01",
+    "kind": "paragraph",
+    "text": "Customers can successfully authenticate and submit personal loan applications.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-a7b354ceaa9e",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "Customers can provide all mandatory personal, employment and loan information.",
+    "keywords": [
+      "can",
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-4751973fb6e9",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "The system validates applicants against all mandatory eligibility rules.",
+    "keywords": [
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-830bd523899c",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "Applications failing mandatory eligibility rules are automatically rejected.",
+    "keywords": [
+      "mandatory"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e929248b146c",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "Credit officers can approve, reject, request documents and issue counter-offers.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-4150b4c8352b",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "Customers can track their application status.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ccbe28ba0078",
+    "block_id": "B-6a33598cbf8c",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "13. Business Acceptance Criteria / page 9 / line 5",
+    "story_id": "AC-02",
+    "kind": "paragraph",
+    "text": "Approved loan information can be transferred to the existing Loan Management System through the agreed integration.",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-0f19d2413f85",
+    "block_id": "B-0f19d2413f85",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 1",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "The NBFC will provide access to the required external KYC and credit bureau services.",
+    "keywords": [
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-01b2defa100f",
+    "block_id": "B-01b2defa100f",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 6",
+    "story_id": null,
+    "kind": "list_item",
+    "text": "Required document types and verification procedures will be defined by the business.",
+    "keywords": [
+      "required"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-c9f4b85db94f",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Business Question What is the maximum and minimum permissible loan amount?",
+    "keywords": [
+      "maximum",
+      "minimum"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f2ce075a21cb",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "What should happen when credit bureau information cannot be retrieved?",
+    "keywords": [
+      "should",
+      "when",
+      "cannot"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-b16b4edd2c56",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Can customers edit submitted applications?",
+    "keywords": [
+      "can"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-ce57c605bb43",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "What are the exact approval limits for each credit officer role?",
+    "keywords": [
+      "limits"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-e0015b26a127",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "What notification channels should be supported?",
+    "keywords": [
+      "should"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-f2f76df27c8c",
+    "block_id": "B-23f737c89a52",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "15. Open Business Questions / page 9 / line 14",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "What should happen when an applicant declines a counter-offer?",
+    "keywords": [
+      "should",
+      "when"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-7ebf3de2d6ea",
+    "block_id": "B-7ebf3de2d6ea",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "16. Document Approval / page 10 / line 9",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Name TBD TBD TBD TBD TBD",
+    "keywords": [
+      "tbd"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-5d24cfe22d13",
+    "block_id": "B-a816cb47964f",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "Appendix A – Reference Material / page 10 / line 16",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "It should be reviewed and approved by the relevant business stakeholders before being treated as an authoritative baseline.",
+    "keywords": [
+      "should",
+      "before"
+    ],
+    "why": "rule_language"
+  },
+  {
+    "sentence_id": "RS-eb9c783f44dd",
+    "block_id": "B-a816cb47964f",
+    "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+    "location": "Appendix A – Reference Material / page 10 / line 16",
+    "story_id": null,
+    "kind": "paragraph",
+    "text": "Illustrative thresholds and assumptions must be validated.",
+    "keywords": [
+      "must",
+      "validated"
+    ],
+    "why": "rule_language"
+  }
+]

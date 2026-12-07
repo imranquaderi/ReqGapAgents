@@ -1,0 +1,24 @@
+{
+  "charter_id": "CH-03",
+  "batch": "A1",
+  "role": "Anonymous",
+  "mission": "Applicant sign-in: mobile number validation (empty, short, long, letters, spaces, leading zero, +91 prefix), OTP validation (empty, wrong, wrong repeatedly -> lockout?, resend, change number), what a signed-in customer sees.",
+  "area": "applicant sign-in",
+  "spec_targets": [
+    "BR-001",
+    "BR-002",
+    "AC-01.1"
+  ],
+  "techniques": [
+    "equivalence partitioning",
+    "boundary values",
+    "error guessing",
+    "state transitions"
+  ],
+  "start_url": "applicant.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

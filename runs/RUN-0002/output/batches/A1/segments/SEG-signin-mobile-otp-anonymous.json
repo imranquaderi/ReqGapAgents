@@ -1,0 +1,20 @@
+{
+ "run_id": "RUN-0002",
+ "role": "Anonymous",
+ "evidence": [
+  "EV-0158",
+  "EV-0170",
+  "EV-0186",
+  "EV-0202",
+  "EV-0207",
+  "EV-0210",
+  "EV-0215",
+  "EV-0223"
+ ],
+ "facts": [
+  "mobile maxlength 10; invalid -> Enter a valid 10-digit mobile number",
+  "OTP 3 wrong -> Too many attempts. Try again after 15 minutes.",
+  "correct OTP while locked rejected",
+  "Resend OTP while locked then correct OTP -> signed in"
+ ]
+}

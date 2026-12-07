@@ -1,0 +1,98 @@
+URL: https://pursuitsoftware.com/?s=QA_AUTO+cloud
+
+=== VISIBLE TEXT ===
+Skip to content
+HOME
+ABOUT US
+SERVICES
+BLOGS & INSIGHTS
+CAREERS
+CONTACT US
+Search Results for QA_AUTO cloud
+Sorry, but nothing matched your search terms. Please try again with some different keywords.
+No results
+
+=== ARIA SNAPSHOT ===
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "PURSUIT SOFTWARE":
+    - /url: https://pursuitsoftware.com/
+    - img "PURSUIT SOFTWARE"
+  - navigation "Header Menu":
+    - menubar:
+      - menuitem "Home"
+      - menuitem "About Us"
+      - menuitem "Services":
+        - text: Services
+        - img
+      - menuitem "Expand dropdown menu"
+      - menuitem "Blogs & Insights"
+      - menuitem "Careers":
+        - text: Careers
+        - img
+      - menuitem "Expand dropdown menu"
+      - menuitem "Contact Us"
+  - button "Search"
+- main:
+  - heading "Search Results for QA_AUTO cloud" [level=1]
+  - text: Sorry, but nothing matched your search terms. Please try again with some different keywords.
+  - search:
+    - searchbox "Search for...": QA_AUTO cloud
+    - button "Search button":
+      - img
+    - status: No results
+- contentinfo
+
+=== MAIN HTML ===
+<main id="main" class="site-main hfeed" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+		
+<div class="hero-section" data-type="type-2">
+	
+			<header class="entry-header ct-container-narrow">
+			<h1 class="page-title" title="Search Results for QA_AUTO cloud" itemprop="headline">Search Results for QA_AUTO cloud</h1><div class="page-description ct-hidden-sm">Sorry, but nothing matched your search terms. Please try again with some different keywords.</div>		</header>
+	</div>
+
+
+
+<div class="ct-container" data-vertical-spacing="top:bottom">
+	<section class="ct-no-results">
+		<div class="entry-content is-layout-flow">
+
+<form role="search" method="get" class="ct-search-form" data-form-controls="inside" data-taxonomy-filter="false" data-submit-button="icon" action="https://pursuitsoftware.com/" aria-haspopup="listbox" data-live-results="thumbs">
+
+	<input type="search" placeholder="Search" value="QA_AUTO cloud" name="s" autocomplete="off" title="Search for..." aria-label="Search for..." data-qa-ref="e12" style="">
+
+	<div class="ct-search-form-controls">
+		
+		<button type="submit" class="wp-element-button" data-button="inside:icon" aria-label="Search button" data-qa-ref="e13">
+			<svg class="ct-icon ct-search-button-content" aria-hidden="true" width="15" height="15" viewBox="0 0 15 15"><path d="M14.8,13.7L12,11c0.9-1.2,1.5-2.6,1.5-4.2c0-3.7-3-6.8-6.8-6.8S0,3,0,6.8s3,6.8,6.8,6.8c1.6,0,3.1-0.6,4.2-1.5l2.8,2.8c0.1,0.1,0.3,0.2,0.5,0.2s0.4-0.1,0.5-0.2C15.1,14.5,15.1,14,14.8,13.7z M1.5,6.8c0-2.9,2.4-5.2,5.2-5.2S12,3.9,12,6.8S9.6,12,6.8,12S1.5,9.6,1.5,6.8z"></path></svg>
+			<span class="ct-ajax-loader">
+				<svg viewBox="0 0 24 24">
+					<circle cx="12" cy="12" r="10" opacity="0.2" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="2"></circle>
+
+					<path d="m12,2c5.52,0,10,4.48,10,10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2">
+						<animateTransform attributeName="transform" attributeType="XML" type="rotate" dur="0.6s" from="0 12 12" to="360 12 12" repeatCount="indefinite"></animateTransform>
+					</path>
+				</svg>
+			</span>
+		</button>
+
+					<input type="hidden" name="post_type" value="any" style="">
+		
+		
+		
+
+		<input type="hidden" value="04e350ef6c" class="ct-live-results-nonce" style="">	</div>
+
+			<div class="screen-reader-text" aria-live="polite" role="status">
+			No results		</div>
+	
+</form>
+
+
+</div>	</section>
+
+	</div>
+	</main>

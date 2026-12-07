@@ -1,0 +1,27 @@
+{
+  "run_id": "RUN-0003",
+  "base_url": "https://pursuitsoftware.com/",
+  "allowed_domains": ["pursuitsoftware.com"],
+  "environment": "production_readonly",
+  "read_only": true,
+  "environment_note": "Live public company website, explored read-only at the user's request (2026-12-07). The driver refuses every non-GET/HEAD/OPTIONS request, so no form can be submitted and no data changed. No client documents: requirements are discovered from the site only, no gap analysis.",
+  "roles": {
+    "Anonymous": { "storage_state": null }
+  },
+  "reset_command": null,
+  "reset_note": "Read-only public site: a fresh browser context is the reset.",
+  "test_data_prefix": "QA_AUTO_",
+  "allow_api_probe": false,
+  "allow_fault_injection": false,
+  "allow_api_replay": false,
+  "destructive_action_blocklist": {
+    "url_patterns": ["*/wp-admin*", "*/wp-login*", "*logout*", "*unsubscribe*", "*/cart*", "*/checkout*"],
+    "http_methods_on_real_records": ["POST", "PUT", "PATCH", "DELETE"],
+    "actions": ["submit", "send", "subscribe", "apply_now", "book", "register", "sign_up", "download_brochure"]
+  },
+  "budgets": { "max_actions": 400, "max_minutes": 30, "max_replays": 50 },
+  "replay": { "runs": 1, "sample_rate": 0.3, "priority_confidence": 0.8 },
+  "nfr": { "enabled": true, "viewports": [375, 768, 1440], "timing_repeats": 3,
+           "axe_rules": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], "lighthouse": false, "recheck_timing_tolerance": 0.5 },
+  "embedding": { "provider": "local", "model": "local-hash-v1", "allow_external_send": false }
+}

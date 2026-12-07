@@ -1,0 +1,271 @@
+{
+  "run_id": "RUN-0002",
+  "batches": [
+    "A1",
+    "A2",
+    "B",
+    "F1"
+  ],
+  "evidence_items": 1141,
+  "evidence_blocked": 11,
+  "evidence_with_driver_error": 0,
+  "screens_visited": 14,
+  "screens_unreached": 3,
+  "charters": [
+    {
+      "id": "CH-01",
+      "status": "done",
+      "remaining": "wizard Back retention, multiple applications list, Reset demo data not clicked"
+    },
+    {
+      "id": "CH-02",
+      "status": "done",
+      "remaining": "none significant; Decided-row panel and Refresh not examined"
+    },
+    {
+      "id": "CH-03",
+      "status": "partial",
+      "remaining": "Change number, resend unlocked, OTP expiry, lock persistence, other mobiles, 9-digit/1xxxxxxxxx"
+    },
+    {
+      "id": "CH-04",
+      "status": "partial",
+      "remaining": "PAN, address, employer, years, income thresholds, EMIs, self-employed dependents, DOB cut between 60y1d and 61y0d"
+    },
+    {
+      "id": "CH-05",
+      "status": "partial",
+      "remaining": "tenure 60/61 typed, purpose effect, Back/Continue retention"
+    },
+    {
+      "id": "CH-06",
+      "status": "done",
+      "remaining": "no edit links found; second application only via rejected status button"
+    },
+    {
+      "id": "CH-07",
+      "status": "partial",
+      "remaining": "escalated item as Senior not checkable; Credit Officer approve above limit only via UI (no API); budget reached"
+    },
+    {
+      "id": "CH-08",
+      "status": "partial",
+      "remaining": "Approve as CO within limit not tested; Approve empty-notes as Senior not separate; notes length limit; double-submit; applicant-side status"
+    },
+    {
+      "id": "CH-10",
+      "status": "partial",
+      "remaining": "more FOIR levels, loan amount between 500000 and 505000, officer view"
+    },
+    {
+      "id": "CH-11",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-12",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-13",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-14",
+      "status": "done",
+      "remaining": ""
+    }
+  ],
+  "anomalies": [
+    {
+      "text": "name with digits accepted (EV-0337)",
+      "batch": "A1"
+    },
+    {
+      "text": "Resend OTP while locked then correct OTP signs in (EV-0223, replay not_reproducible)",
+      "batch": "A1"
+    },
+    {
+      "text": "empty OTP counts as attempt (EV-0202)",
+      "batch": "A1"
+    },
+    {
+      "text": "submit with consent unchecked: no message (EV-0111)",
+      "batch": "A1"
+    },
+    {
+      "text": "submit without consent shows no message",
+      "batch": "A2"
+    },
+    {
+      "text": "Upload ignores file, fixed names",
+      "batch": "A2"
+    },
+    {
+      "text": "step2 indicative rate 13.5% vs final 12% for salaried",
+      "batch": "A2"
+    },
+    {
+      "text": "typed slider values clamped silently",
+      "batch": "A2"
+    },
+    {
+      "text": "CO could Reject an application above their limit (EV-0240)",
+      "batch": "B"
+    },
+    {
+      "text": "Counter-offer amount equal to requested accepted (EV-0290); Senior counter-offer max 15,00,000 above requested 8,00,000 (limit by officer limit)",
+      "batch": "B"
+    },
+    {
+      "text": "Counter-offer 480000.5 accepted despite step=5000, stored/displayed ₹4,80,001 (EV-0452)",
+      "batch": "B"
+    },
+    {
+      "text": "Notes with <b>QA</b> displayed without literal tags in activity (EV-0481)",
+      "batch": "B"
+    },
+    {
+      "text": "Request documents without reason accepted; activity shows raw key IdentityProof; document marked Unreadable regardless (EV-0553/0560)",
+      "batch": "B"
+    },
+    {
+      "text": "Reason list for Request documents contains rejection reasons (Age outside 21–60 etc.)",
+      "batch": "B"
+    },
+    {
+      "text": "Stale toast text persists in status region after selecting another application",
+      "batch": "B"
+    },
+    {
+      "text": "driver EPERM rename of evidence/index.json under parallel sessions; snapshot blocked by budget returns no aria_snapshot",
+      "batch": "B"
+    },
+    {
+      "text": "Status page rate 12% p.a. (EMI 9,964) differs from step-2 indicative 13.5% (EMI 10,181) for same amount/tenure (EV-0917, EV-0933)",
+      "batch": "F1"
+    },
+    {
+      "text": "Password field value shows <redacted> in evidence even for QA_AUTO_wrong1 (EV-0938)",
+      "batch": "F1"
+    },
+    {
+      "text": "Salaried income 20000 and Self-employed 30000 end at status \"In progress\" (credit officer review), not at a decision (EV-1009, EV-1073)",
+      "batch": "F1"
+    },
+    {
+      "text": "Same reference LN-2026-000128 shown on every submitted application in CH-12/CH-13",
+      "batch": "F1"
+    },
+    {
+      "text": "Income 19999/29999 gives HTML validation message on the field but Continue proceeds and value is kept (EV-0954, EV-1016)",
+      "batch": "F1"
+    },
+    {
+      "text": "Status-page rate differs by employment type at income 80000: Salaried 12% p.a. (EV-1099), Self-employed 13.5% p.a. (EV-1153); step-2 indicative rate is 13.5% in all (EV-1081, EV-1135)",
+      "batch": "F1"
+    }
+  ],
+  "per_batch": [
+    {
+      "batch": "A1",
+      "run_id": "RUN-0002",
+      "driver_log_entries": 121,
+      "act_actions": 79,
+      "evidence_range": "EV-0008..EV-0456",
+      "screens": 8,
+      "forms": 6,
+      "fields_tested": 11,
+      "anomalies": [
+        "name with digits accepted (EV-0337)",
+        "Resend OTP while locked then correct OTP signs in (EV-0223, replay not_reproducible)",
+        "empty OTP counts as attempt (EV-0202)",
+        "submit with consent unchecked: no message (EV-0111)"
+      ],
+      "blocked": 2
+    },
+    {
+      "batch": "A2",
+      "charters": [
+        "CH-05",
+        "CH-06",
+        "CH-10"
+      ],
+      "evidence_range": "EV-0006..EV-0890",
+      "screens": 6,
+      "forms": 4,
+      "fields_tested": 11,
+      "anomalies": [
+        "submit without consent shows no message",
+        "Upload ignores file, fixed names",
+        "step2 indicative rate 13.5% vs final 12% for salaried",
+        "typed slider values clamped silently"
+      ],
+      "blocked": 4
+    },
+    {
+      "batch": "B",
+      "charters": {
+        "CH-02": "done",
+        "CH-07": "partial",
+        "CH-08": "partial"
+      },
+      "evidence_range": "EV-0001..EV-0693 (plus replay)",
+      "anomalies": [
+        "CO could Reject an application above their limit (EV-0240)",
+        "Counter-offer amount equal to requested accepted (EV-0290); Senior counter-offer max 15,00,000 above requested 8,00,000 (limit by officer limit)",
+        "Counter-offer 480000.5 accepted despite step=5000, stored/displayed ₹4,80,001 (EV-0452)",
+        "Notes with <b>QA</b> displayed without literal tags in activity (EV-0481)",
+        "Request documents without reason accepted; activity shows raw key IdentityProof; document marked Unreadable regardless (EV-0553/0560)",
+        "Reason list for Request documents contains rejection reasons (Age outside 21–60 etc.)",
+        "Stale toast text persists in status region after selecting another application",
+        "driver EPERM rename of evidence/index.json under parallel sessions; snapshot blocked by budget returns no aria_snapshot"
+      ],
+      "blocked": [
+        "javascript: nav (driver_refused)"
+      ],
+      "fields_tested": [
+        "uid",
+        "pwd",
+        "dOutcome",
+        "dReason",
+        "docToReupload",
+        "cAmount",
+        "cTenure",
+        "dNotes"
+      ],
+      "screens_visited": 7,
+      "replays": [
+        "EV-0598 reproducible 2/2",
+        "EV-0217 reproducible 2/2"
+      ]
+    },
+    {
+      "batch": "F1",
+      "run_id": "RUN-0002",
+      "charters": [
+        "CH-11",
+        "CH-14",
+        "CH-12",
+        "CH-13"
+      ],
+      "actions": {
+        "CH-11": 20,
+        "CH-14": 5,
+        "CH-12": 75,
+        "CH-13": 60
+      },
+      "anomalies": [
+        "Status page rate 12% p.a. (EMI 9,964) differs from step-2 indicative 13.5% (EMI 10,181) for same amount/tenure (EV-0917, EV-0933)",
+        "Password field value shows <redacted> in evidence even for QA_AUTO_wrong1 (EV-0938)",
+        "Salaried income 20000 and Self-employed 30000 end at status \"In progress\" (credit officer review), not at a decision (EV-1009, EV-1073)",
+        "Same reference LN-2026-000128 shown on every submitted application in CH-12/CH-13",
+        "Income 19999/29999 gives HTML validation message on the field but Continue proceeds and value is kept (EV-0954, EV-1016)",
+        "Status-page rate differs by employment type at income 80000: Salaried 12% p.a. (EV-1099), Self-employed 13.5% p.a. (EV-1153); step-2 indicative rate is 13.5% in all (EV-1081, EV-1135)"
+      ],
+      "blocked": []
+    }
+  ]
+}

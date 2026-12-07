@@ -1,0 +1,32 @@
+{
+  "charter_id": "CH-08",
+  "batch": "B",
+  "role": "Credit Officer",
+  "mission": "Officer decisions on queue applications: approve, reject (with and without a reason), counter-offer (amount/tenure limits), request additional documents; required fields and messages for each; resulting status in the queue and (if reachable) for the applicant; audit/history entries; repeat as Senior Credit Officer on a high-value application.",
+  "area": "officer decisions",
+  "spec_targets": [
+    "BR-016",
+    "BR-017",
+    "BR-030",
+    "BR-031.1",
+    "BR-031.2",
+    "BR-032",
+    "BR-033",
+    "BR-036",
+    "BR-042.2",
+    "BL-e67c37ee2e",
+    "BL-3735539c18",
+    "BL-7d83fee985"
+  ],
+  "techniques": [
+    "CRUD lifecycle",
+    "required fields",
+    "state transitions"
+  ],
+  "start_url": "officer.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

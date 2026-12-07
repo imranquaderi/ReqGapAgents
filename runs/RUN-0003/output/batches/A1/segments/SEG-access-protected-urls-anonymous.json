@@ -1,0 +1,12 @@
+{
+  "segment": "SEG-access-protected-urls-anonymous",
+  "role": "Anonymous",
+  "urls": [
+    {
+      "url": "/wp-json/",
+      "result": "200 JSON, no login",
+      "evidence": "EV-0089"
+    }
+  ],
+  "note": "Only one other role (none); no login pages found"
+}

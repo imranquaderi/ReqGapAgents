@@ -1,0 +1,169 @@
+{
+ "run_id": "RUN-0002",
+ "batch": "A2",
+ "screens": {
+  "found": 6,
+  "visited": 6,
+  "items": [
+   {
+    "screen": "/applicant.html#step1",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [
+     "step1-personal"
+    ],
+    "evidence": [
+     "EV-0006",
+     "EV-0009",
+     "EV-0216"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step2",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [
+     "step2-loan"
+    ],
+    "evidence": [
+     "EV-0015",
+     "EV-0017",
+     "EV-0039",
+     "EV-0043"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step3",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [
+     "step3-documents"
+    ],
+    "evidence": [
+     "EV-0122",
+     "EV-0125",
+     "EV-0127",
+     "EV-0144"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step4",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [
+     "step4-review"
+    ],
+    "evidence": [
+     "EV-0145",
+     "EV-0146",
+     "EV-0148"
+    ]
+   },
+   {
+    "screen": "/applicant.html#status",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0149",
+     "EV-0152",
+     "EV-0156"
+    ]
+   },
+   {
+    "screen": "/index.html",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0161",
+     "EV-0163"
+    ]
+   }
+  ],
+  "unreached": [
+   {
+    "screen": "officer.html",
+    "reason": "outside batch A2 scope"
+   },
+   {
+    "screen": "second application flow",
+    "reason": "no control on Approved/In progress status; Start a new application button seen only on rejected status, not clicked"
+   }
+  ]
+ },
+ "flows": [
+  {
+   "flow": "application-step2-loan-details",
+   "roles_completed": [
+    "Applicant"
+   ],
+   "status": "partial",
+   "charters": [
+    "CH-05"
+   ]
+  },
+  {
+   "flow": "application-steps3-4-submit-tracker",
+   "roles_completed": [
+    "Applicant"
+   ],
+   "status": "completed",
+   "charters": [
+    "CH-06"
+   ]
+  },
+  {
+   "flow": "eligibility-decision-boundaries",
+   "roles_completed": [
+    "Applicant"
+   ],
+   "status": "partial",
+   "charters": [
+    "CH-10"
+   ]
+  }
+ ],
+ "forms": {
+  "found": 4,
+  "fields": 17,
+  "fields_tested": 11
+ },
+ "role_matrix": [],
+ "api_endpoints": {
+  "found": 0,
+  "probed": 0
+ },
+ "blocked": [
+  {
+   "area": "CH-05 tenure 60/61, purpose, Back retention",
+   "reason": "budget"
+  }
+ ],
+ "charters": [
+  {
+   "id": "CH-05",
+   "status": "partial",
+   "remaining": "tenure 60/61 typed, purpose effect, Back/Continue retention"
+  },
+  {
+   "id": "CH-06",
+   "status": "done",
+   "remaining": "no edit links found; second application only via rejected status button"
+  },
+  {
+   "id": "CH-10",
+   "status": "partial",
+   "remaining": "more FOIR levels, loan amount between 500000 and 505000, officer view"
+  }
+ ],
+ "roles_explored": [
+  "Applicant"
+ ]
+}

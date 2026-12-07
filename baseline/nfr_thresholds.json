@@ -1,0 +1,122 @@
+[
+  {
+    "req_id": "BO-01",
+    "metric": "time from application submission to automated decision (start/end events not defined)",
+    "value": 24,
+    "unit": "hours",
+    "percentile": null,
+    "inclusive": null,
+    "conditions": null,
+    "check": "Measure elapsed time from submission to automated decision status in the app; observed baseline only until start/end events are confirmed."
+  },
+  {
+    "req_id": "BO-02",
+    "metric": "manual review completion time",
+    "value": 3,
+    "unit": "working days",
+    "percentile": null,
+    "inclusive": null,
+    "conditions": null,
+    "check": "Process KPI; not measurable in a single exploration run (needs workflow timestamps/reporting)."
+  },
+  {
+    "req_id": "BO-04",
+    "metric": "share of started applications that are submitted",
+    "value": 70,
+    "unit": "%",
+    "percentile": null,
+    "inclusive": true,
+    "conditions": "production business KPI",
+    "check": "Not testable by exploration; business analytics KPI."
+  },
+  {
+    "req_id": "BL-0b818a6089",
+    "metric": "responsiveness during submission and review",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": "during application submission and review",
+    "check": "No threshold stated (vague_term). Record observed page load / response times as baseline only; never as target."
+  },
+  {
+    "req_id": "BL-a120ce9d6d",
+    "metric": "availability during business operating hours",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": "defined business operating hours (not defined)",
+    "check": "No threshold stated; not measurable in exploration."
+  },
+  {
+    "req_id": "BL-029d1686e2",
+    "metric": "supported application volume",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": "increasing volumes (not quantified)",
+    "check": "No threshold stated; requires load testing with figures from the client."
+  },
+  {
+    "req_id": "BL-f88d2abba9.1",
+    "metric": "simplicity of customer portal",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "Untestable as written (vague_term)."
+  },
+  {
+    "req_id": "BL-f88d2abba9.2",
+    "metric": "customer portal usable on desktop and mobile",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": "desktop and mobile devices (models/browsers not listed)",
+    "check": "Run the customer flow at desktop and mobile viewport sizes and check it is usable; WCAG level NOT stated, so accessibility scans are informational only."
+  },
+  {
+    "req_id": "BL-8a4141191f.1",
+    "metric": "business rules configurable without code change",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "Check an authorized role can change eligibility rule values through the UI and the change takes effect."
+  },
+  {
+    "req_id": "BL-8a4141191f.2",
+    "metric": "interest rates configurable without code change",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "Check an authorized role can change the interest-rate grid through the UI and EMI calculation uses it."
+  },
+  {
+    "req_id": "BL-3c5257f0f5",
+    "metric": "traceability of decisions and user activities",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "Check decisions and user actions appear in an audit log/history (content not specified)."
+  },
+  {
+    "req_id": "BL-17e2828a08",
+    "metric": "data consistency",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "No measurable criterion; check the same application data shows identically across customer and officer views."
+  },
+  {
+    "req_id": "BR-003",
+    "metric": "unauthorized access to customer information",
+    "value": null,
+    "unit": null,
+    "percentile": null,
+    "conditions": null,
+    "check": "Role matrix + direct URL access: users without authorization must not see customer financial/personal data (security NFR merged into BR-003)."
+  }
+]

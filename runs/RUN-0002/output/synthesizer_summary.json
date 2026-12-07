@@ -1,0 +1,21 @@
+{
+  "run_id": "RUN-0002",
+  "segments_total": 15,
+  "segments_processed": 14,
+  "segments_not_processed": [{"segment": "SEG-landing-map-anonymous", "reason": "no facts, only landing page evidence EV-0010/EV-0020; nothing testable extracted"}],
+  "requirements": 61,
+  "by_flag": {"intended": 0, "likely_defect": 1, "uncertain": 60},
+  "by_category": {"validation": 20, "ui_behavior": 12, "business_rule": 10, "state_transition": 9, "access_control": 6, "data_handling": 3, "error_handling": 1},
+  "merges": 2,
+  "merge_notes": ["DOB lower bound A1 (EV-0359/EV-0380) and A2 (EV-0216/EV-0872) combined in DR-0010", "DOB upper bound A1 (EV-0450) and A2 (EV-0257/EV-0262/EV-0280) combined in DR-0011"],
+  "follow_up_charters": 16,
+  "flag_note": "No finding is flagged intended: the app is a static prototype with no backend (run_config environment_note), so no rule can be enforced in both UI and server; clear-message rules are uncertain with reason client_only_no_backend.",
+  "nfr": {"records_read": 0, "used": 0, "skipped_contaminated": 0, "ignored_refused_requests": 0, "note": "No nfr/results.json in RUN-0002; no NFR findings produced."},
+  "inputs_not_used": [
+    "Explorer anomaly 'stale toast persists in status region' - no evidence ID cited, not checked",
+    "Explorer anomaly 'Reason list for Request documents contains rejection reasons' - only an open question in DR-0059",
+    "Sign out then Back (EV-0106) and /console.html 404 (EV-0059) - not written up",
+    "Mobile paste tests (EV-0171..EV-0177) - paste did not change the field value, so not usable",
+    "Step 2 tenure fills of 60/61 (EV-0100, EV-0103) - left the slider at 12 months, unclear; open question in DR-0014"
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "status": "draft - pending QA sign-off (not approved)",
+  "run_id": "RUN-0001",
+  "documents": [
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "type": "pdf",
+      "doc_hash": "a85465df353048da",
+      "blocks": 263,
+      "unprocessed": 6,
+      "pages": 10,
+      "title": "Loan Application & Approval System (LAAS) BRD v1.0 - Draft for Review"
+    }
+  ],
+  "conventions": {
+    "modal_verbs": "run_config.json has no spec_conventions: modal verbs kept as written",
+    "document_precedence": "none (single document; contradictions not resolved)"
+  },
+  "rule_sentences": {
+    "found": 104,
+    "mapped": 77,
+    "skipped": 27,
+    "unmapped": 0,
+    "check": "node scripts/find_rule_sentences.cjs --check -> ok: true"
+  },
+  "requirements": {
+    "total": 154,
+    "by_type": {
+      "functional": 142,
+      "non_functional": 12
+    },
+    "by_derivation": {
+      "explicit": 71,
+      "split": 82,
+      "implied": 1
+    },
+    "by_category": {
+      "access_control": 32,
+      "data_handling": 15,
+      "business_rule": 45,
+      "ui_behavior": 5,
+      "integration": 10,
+      "validation": 3,
+      "state_transition": 20,
+      "notification": 3,
+      "configuration": 4,
+      "audit": 7,
+      "reporting": 2,
+      "nfr_performance": 3,
+      "nfr_availability": 1,
+      "nfr_scalability": 1,
+      "nfr_usability": 2,
+      "business_kpi": 1
+    },
+    "by_section": {
+      "7.1 Customer Registration and Authentication": 4,
+      "7.2 Loan Application Management": 12,
+      "7.3 KYC and Document Management": 6,
+      "7.4 Credit Evaluation and Eligibility": 15,
+      "7.5 Credit Officer Management": 12,
+      "7.6 Application Tracking and Notifications": 5,
+      "7.7 Administration and Audit": 7,
+      "8.1 Mandatory Eligibility Rules": 11,
+      "8.2 Credit Risk Assessment": 6,
+      "8.3 Loan Decision Rules": 4,
+      "9. Business Process Flow": 2,
+      "10. Application Statuses": 9,
+      "11. Non-Functional Business Expectations": 9,
+      "12. External System Integrations": 7,
+      "6. User Roles": 18,
+      "3. Business Objectives": 6,
+      "13. Business Acceptance Criteria": 21
+    }
+  },
+  "ambiguities": {
+    "total": 51,
+    "by_type": {
+      "placeholder": 5,
+      "missing_value": 11,
+      "boundary_unclear": 4,
+      "contradiction": 2,
+      "undefined_term": 12,
+      "missing_error_behavior": 5,
+      "open_list": 1,
+      "vague_term": 9,
+      "missing_actor": 1,
+      "untestable": 1
+    }
+  },
+  "contradictions": [
+    {
+      "amb_id": "AMB-fb3dfa4e",
+      "req_ids": [
+        "BL-bf7a15098c",
+        "BL-3b7c696f54"
+      ],
+      "sources": [
+        "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 2)",
+        "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 5)"
+      ],
+      "quote": "All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000 | All mandatory rules pass; Grade C or D",
+      "resolved": false
+    },
+    {
+      "amb_id": "AMB-2772bcbf",
+      "req_ids": [
+        "BL-ca408156bb",
+        "BL-3b7c696f54"
+      ],
+      "sources": [
+        "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 4)",
+        "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70 (row 5)"
+      ],
+      "quote": "All mandatory rules pass; loan amount exceeds s5,00,000 | All mandatory rules pass; Grade C or D",
+      "resolved": false
+    }
+  ],
+  "nfr_thresholds": {
+    "total": 13,
+    "with_numeric_value": 3
+  },
+  "verification_targets": 85,
+  "glossary_terms": 31,
+  "skipped_sentences": [
+    {
+      "sentence_id": "RS-795e9c843d51",
+      "text": "This can result in longer processing times, inconsistent eligibility decisions, application drop-offs and limited auditability.",
+      "reason": "background",
+      "note": "Executive summary: description of current process problems."
+    },
+    {
+      "sentence_id": "RS-746f898c2802",
+      "text": "The proposed system will provide a centralized digital platform through which customers can apply for personal loans, upload supporting documents and track application status.",
+      "reason": "background",
+      "note": "Executive summary vision statement; specific capabilities extracted as BR-005, BR-015, BR-035."
+    },
+    {
+      "sentence_id": "RS-fce036978b0e",
+      "text": "Loan application processing takes approximately 5–7 working days.",
+      "reason": "background",
+      "note": "Business background: current-state challenge."
+    },
+    {
+      "sentence_id": "RS-131400749118",
+      "text": "Eligibility decisions may vary between credit officers.",
+      "reason": "background",
+      "note": "Business background: current-state challenge."
+    },
+    {
+      "sentence_id": "RS-1e09ac455659",
+      "text": "Customers may abandon applications during paper-based document submission.",
+      "reason": "background",
+      "note": "Business background: current-state challenge."
+    },
+    {
+      "sentence_id": "RS-51d33512d8f8",
+      "text": "Audit records may be insufficient to establish a complete history of decisions and actions.",
+      "reason": "background",
+      "note": "Business background: current-state challenge."
+    },
+    {
+      "sentence_id": "RS-26338b485e2f",
+      "text": "The thresholds below are illustrative values stated in the source project's version 1.0 business rules.",
+      "reason": "non_requirement",
+      "note": "Section 8 disclaimer; recorded as placeholder ambiguity (illustrative thresholds)."
+    },
+    {
+      "sentence_id": "RS-c268bfff9ad3",
+      "text": "They must be confirmed by the business before production use.",
+      "reason": "non_requirement",
+      "note": "Section 8 disclaimer; recorded as placeholder ambiguity (illustrative thresholds)."
+    },
+    {
+      "sentence_id": "RS-ad5839ced045",
+      "text": "Expected Outcome Reject if not satisfied Reject if not satisfied",
+      "reason": "duplicate_of:BR-025",
+      "note": "8.1 \"Expected Outcome\" column dump (detached from rows); the outcome \"Reject if not satisfied\" is the rule BR-025 and is applied to BR-H01..BR-H08 via BR-025."
+    },
+    {
+      "sentence_id": "RS-3c66628ddbea",
+      "text": "Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied",
+      "reason": "duplicate_of:BR-025",
+      "note": "8.1 \"Expected Outcome\" column dump (detached from rows); see BR-025 and BR-H01..BR-H08 notes."
+    },
+    {
+      "sentence_id": "RS-1928345d040a",
+      "text": "Condition Any mandatory eligibility rule fails All mandatory rules pass; credit score ≥750;",
+      "reason": "duplicate_of:BR-025",
+      "note": "Sentence-splitter fragment spanning 8.3 rows 1-2; row 1 (Any mandatory eligibility rule fails -> Automatic rejection) is merged into BR-025, row 2 is BL-bf7a15098c."
+    },
+    {
+      "sentence_id": "RS-940527080d34",
+      "text": "FOIR ≤40%; loan amount ≤s5,00,000 All mandatory rules pass;",
+      "reason": "duplicate_of:BL-bf7a15098c",
+      "note": "Sentence-splitter fragment spanning 8.3 rows 2-3 (\"FOIR ≤40%; loan amount ≤s5,00,000 All mandatory rules pass;\"); its content is extracted in BL-bf7a15098c and BL-a50d555951."
+    },
+    {
+      "sentence_id": "RS-6e9961a47a9f",
+      "text": "System evaluates mandatory eligibility rules, calculates credit score and assigns a risk grade.",
+      "reason": "duplicate_of:BR-024.1",
+      "note": "Process step 8 restates BR-018/AC-04 (evaluate mandatory rules), BR-024.1 (calculate score) and BR-024.2 (assign grade); \"credit score\" wording flagged as undefined_term."
+    },
+    {
+      "sentence_id": "RS-8c3521404210",
+      "text": "Credit officer reviews routed applications and may approve, reject, request documents or issue a counter-offer.",
+      "reason": "duplicate_of:BR-030",
+      "note": "Process step 10 restates BR-030, BR-031.1, BR-017/BR-033.2 and BR-032 (added to BR-030 as additional source)."
+    },
+    {
+      "sentence_id": "RS-25676b6ca3df",
+      "text": "Customer receives the decision and can track application status.",
+      "reason": "duplicate_of:BR-035",
+      "note": "Process step 11 restates BR-035 (added as additional source) and BR-038."
+    },
+    {
+      "sentence_id": "RS-ebf12daf0c43",
+      "text": "Business Expectation Customer financial and personal information must be protected against unauthorized access.",
+      "reason": "duplicate_of:BR-003",
+      "note": "Security NFR row is the same rule as BR-003; merged as additional source."
+    },
+    {
+      "sentence_id": "RS-0f19d2413f85",
+      "text": "The NBFC will provide access to the required external KYC and credit bureau services.",
+      "reason": "non_requirement",
+      "note": "Assumption/dependency on the NBFC, not system behavior."
+    },
+    {
+      "sentence_id": "RS-01b2defa100f",
+      "text": "Required document types and verification procedures will be defined by the business.",
+      "reason": "non_requirement",
+      "note": "Assumption deferring document types to the business; recorded as missing_value ambiguity."
+    },
+    {
+      "sentence_id": "RS-c9f4b85db94f",
+      "text": "Business Question What is the maximum and minimum permissible loan amount?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-01; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-f2ce075a21cb",
+      "text": "What should happen when credit bureau information cannot be retrieved?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-03; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-b16b4edd2c56",
+      "text": "Can customers edit submitted applications?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-04; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-ce57c605bb43",
+      "text": "What are the exact approval limits for each credit officer role?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-06; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-e0015b26a127",
+      "text": "What notification channels should be supported?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-07; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-f2f76df27c8c",
+      "text": "What should happen when an applicant declines a counter-offer?",
+      "reason": "non_requirement",
+      "note": "Open business question OQ-09; recorded as ambiguity."
+    },
+    {
+      "sentence_id": "RS-7ebf3de2d6ea",
+      "text": "Name TBD TBD TBD TBD TBD",
+      "reason": "non_requirement",
+      "note": "Document approval table (approver names TBD); recorded as placeholder ambiguity."
+    },
+    {
+      "sentence_id": "RS-5d24cfe22d13",
+      "text": "It should be reviewed and approved by the relevant business stakeholders before being treated as an authoritative baseline.",
+      "reason": "non_requirement",
+      "note": "Appendix document note about review/approval of the BRD."
+    },
+    {
+      "sentence_id": "RS-eb9c783f44dd",
+      "text": "Illustrative thresholds and assumptions must be validated.",
+      "reason": "non_requirement",
+      "note": "Appendix note \"Illustrative thresholds and assumptions must be validated\"; covered by the illustrative-thresholds placeholder ambiguity."
+    }
+  ],
+  "unprocessed_sources": [
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 17",
+      "kind": "suspect_glyph",
+      "snippet": "s20,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 17",
+      "kind": "suspect_glyph",
+      "snippet": "s30,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "whole document",
+      "kind": "pdf_tables",
+      "layout_text": "baseline/pdf_layout/Loan_Application_Approval_System_BRD_v1.0.pdf.txt",
+      "reason": "PDF tables lose structure in plain text (cells may be detached from rows). Read row values in the layout text; 38 running header/footer line(s) removed"
+    }
+  ],
+  "extraction_issues": [
+    {
+      "location": "7.5-7.7 / page 6 (layout lines 252-273)",
+      "issue": "Priority column detached and shifted; 2 Medium values cannot be tied to rows; priority null for BR-028..BR-043."
+    },
+    {
+      "location": "7.2-7.4 / page 5",
+      "issue": "Priority column detached, but all values High and count equals rows; High assigned."
+    },
+    {
+      "location": "8.1 / page 7 (layout lines 308-325)",
+      "issue": "Expected Outcome column misaligned (values beside BR-H01..H04 only); not attached per row; outcome taken from BR-025 / 8.3 row 1."
+    },
+    {
+      "location": "8.3 / page 7 (layout lines 342-350)",
+      "issue": "Expected Decision column offset 2 lines from Condition; mapped by constant offset (consistent for all 5 rows incl. wrapped row). Conditions block split into cross-row \"sentences\" by find_rule_sentences.cjs (RS-1928345d040a, RS-940527080d34, RS-4df1caa9fcce)."
+    },
+    {
+      "location": "5. Stakeholders / 6. User Roles / page 4",
+      "issue": "Name and responsibility columns detached; responsibilities assigned to roles by sequence (cross-checked between both tables)."
+    },
+    {
+      "location": "page 7 / lines 17, 70",
+      "issue": "Currency glyph extracted as \"s\" (s20,000, s30,000, s5,00,000); unit left null."
+    },
+    {
+      "location": "13. Business Acceptance Criteria / page 9 / line 5",
+      "issue": "AC-02..AC-12 parsed as one block with story_id AC-02; ACs split by their own \"AC-nn.\" prefixes."
+    }
+  ],
+  "out_of_scope_per_document": [
+    "Actual loan disbursement",
+    "Loan repayment collection",
+    "Home, vehicle and gold loan processing",
+    "Co-applicant and guarantor management",
+    "Development of an independent credit bureau",
+    "Replacement of the existing Loan Management System"
+  ]
+}

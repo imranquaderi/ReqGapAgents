@@ -1,0 +1,1637 @@
+[
+  {
+    "dr_id": "DR-0001",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-001"
+    ],
+    "spec_quote": "The system shall allow customers to access the application using their registered mobile number.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 1,
+      "reach": 0.34,
+      "score": 0.24
+    },
+    "nfr": null,
+    "rationale": "Spec states access with a registered mobile number but gives no format rule or error message for invalid numbers."
+  },
+  {
+    "dr_id": "DR-0002",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.16
+    },
+    "nfr": null,
+    "rationale": "No spec item states a length limit or truncation behaviour for the mobile number field."
+  },
+  {
+    "dr_id": "DR-0003",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-002"
+    ],
+    "spec_quote": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec requires OTP-based authentication but states no attempt limit or failed-OTP message (AMB-b849b326 flags the missing error behaviour)."
+  },
+  {
+    "dr_id": "DR-0004",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-002"
+    ],
+    "spec_quote": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "Spec requires OTP-based authentication but states no lockout after 3 failures and no 15-minute wait."
+  },
+  {
+    "dr_id": "DR-0005",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-002"
+    ],
+    "spec_quote": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "Spec requires OTP-based authentication but says nothing about an empty OTP or whether it counts as an attempt."
+  },
+  {
+    "dr_id": "DR-0006",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-002"
+    ],
+    "spec_quote": "The system shall authenticate customers using an OTP-based verification mechanism.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "state",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec requires OTP-based authentication but defines no lockout state, so behaviour of a correct OTP while locked is unstated."
+  },
+  {
+    "dr_id": "DR-0007",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-002",
+      "BR-003"
+    ],
+    "spec_quote": "The system shall authenticate customers using an OTP-based verification mechanism. ... The system shall prevent unauthorized access to customer information.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "state",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 1,
+      "reach": 0.34,
+      "score": 0.34
+    },
+    "nfr": null,
+    "rationale": "Spec requires OTP authentication and preventing unauthorized access but states no lockout rule, so the Resend-OTP bypass cannot be judged against a stated rule."
+  },
+  {
+    "dr_id": "DR-0008",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-006.1",
+      "AC-02.1"
+    ],
+    "spec_quote": "The system shall capture applicant personal information, including name, date of birth, mobile number and address. ... AC-02. Customers can provide all mandatory personal, employment and loan information.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "Spec captures the name and requires mandatory personal information but does not say the name is mandatory or give the error message."
+  },
+  {
+    "dr_id": "DR-0009",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-006.1"
+    ],
+    "spec_quote": "The system shall capture applicant personal information, including name, date of birth, mobile number and address.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec captures the applicant name but states no allowed characters, so accepting digits is neither covered nor contradicted."
+  },
+  {
+    "dr_id": "DR-0012",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-008.1"
+    ],
+    "spec_quote": "The system shall allow customers to select the requested loan amount and repayment tenure.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.11
+    },
+    "nfr": null,
+    "rationale": "Spec lets customers select a loan amount but gives no maximum (AMB-39da3bb7); observed silent clamp at 15,00,000."
+  },
+  {
+    "dr_id": "DR-0013",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-008.1"
+    ],
+    "spec_quote": "The system shall allow customers to select the requested loan amount and repayment tenure.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.15
+    },
+    "nfr": null,
+    "rationale": "Spec lets customers select a loan amount but gives no minimum (AMB-39da3bb7); observed silent clamp at 50,000."
+  },
+  {
+    "dr_id": "DR-0014",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-008.2"
+    ],
+    "spec_quote": "The system shall allow customers to select the requested loan amount and repayment tenure.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.11
+    },
+    "nfr": null,
+    "rationale": "Spec lets customers select a repayment tenure but gives no minimum (AMB-8a1fd50c); observed silent clamp at 12 months."
+  },
+  {
+    "dr_id": "DR-0015",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-009"
+    ],
+    "spec_quote": "The system shall calculate the proposed monthly EMI based on loan amount, interest rate and tenure.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.73,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec says the EMI uses loan amount, interest rate and tenure but gives no rate grid (AMB-f832d356), so 13% / 13.5% by tenure is unstated."
+  },
+  {
+    "dr_id": "DR-0017",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-011",
+      "BR-020"
+    ],
+    "spec_quote": "The system shall provide an eligibility pre-check before final submission. ... The system shall calculate the applicant's Fixed Obligation to Income Ratio (FOIR).",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 1,
+      "reach": 0.67,
+      "score": 0.6
+    },
+    "nfr": null,
+    "rationale": "Spec requires an eligibility pre-check and FOIR calculation but defines no pre-check bands or labels (\"Likely eligible\", \"Borderline\")."
+  },
+  {
+    "dr_id": "DR-0018",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-011",
+      "BR-H07"
+    ],
+    "spec_quote": "The system shall provide an eligibility pre-check before final submission. ... Post-loan FOIR must not exceed 60%.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "differs"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous",
+      "not_comparable"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": true,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 1,
+      "reach": 0.67,
+      "score": 0.6
+    },
+    "nfr": null,
+    "rationale": "Spec caps post-loan FOIR at 60% (marked illustrative, AMB-60e9e328) while the pre-check shows \"exceed 60%\" at a displayed 60%; the rule engine could not compare an unconfirmed boundary, so a person should check it."
+  },
+  {
+    "dr_id": "DR-0019",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-015"
+    ],
+    "spec_quote": "The system shall allow applicants to upload supporting documents.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 1,
+      "reach": 0.67,
+      "score": 0.47
+    },
+    "nfr": null,
+    "rationale": "Spec lets applicants upload supporting documents but the required document types are to be defined (AMB-649b212c) and no blocking message is stated."
+  },
+  {
+    "dr_id": "DR-0020",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-015"
+    ],
+    "spec_quote": "The system shall allow applicants to upload supporting documents.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.15
+    },
+    "nfr": null,
+    "rationale": "Spec lets applicants upload supporting documents but says nothing about an upload with no file chosen."
+  },
+  {
+    "dr_id": "DR-0021",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.67,
+      "score": 0.44
+    },
+    "nfr": null,
+    "rationale": "No spec item mentions a consent checkbox or what happens when submitting without consent."
+  },
+  {
+    "dr_id": "DR-0022",
+    "label": "partial",
+    "matched_reqs": [
+      "AC-01.2",
+      "BL-7f30e5afb5"
+    ],
+    "spec_quote": "AC-01. Customers can successfully authenticate and submit personal loan applications. ... Application successfully submitted.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "differs",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "error_message",
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.67,
+      "score": 0.44
+    },
+    "nfr": null,
+    "rationale": "Spec states customers can submit and the status \"Submitted\" exists, but gives no confirmation message, reference format or notification channel (AMB-ce87f08b)."
+  },
+  {
+    "dr_id": "DR-0023",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.16
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses double submission of an application."
+  },
+  {
+    "dr_id": "DR-0024",
+    "label": "partial",
+    "matched_reqs": [
+      "AC-10",
+      "BR-035"
+    ],
+    "spec_quote": "AC-10. Customers can track their application status. ... Customers shall be able to track the current status of their loan applications.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "match",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "state",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec lets customers track application status but does not state behaviour after a refresh or direct URL open."
+  },
+  {
+    "dr_id": "DR-0025",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-H07",
+      "BR-025",
+      "AC-07"
+    ],
+    "spec_quote": "Post-loan FOIR must not exceed 60%. ... The system shall automatically reject applications that fail mandatory eligibility rules. ... AC-07. Applications failing mandatory eligibility rules are automatically rejected.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "match",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "match",
+      "values": "match"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.78,
+      "reach": 0.67,
+      "score": 0.47
+    },
+    "nfr": null,
+    "rationale": "Same condition and outcome (FOIR 70% above the 60% cap is auto-rejected) but the 60% threshold is flagged illustrative (AMB-60e9e328) and the decline message is not in the spec."
+  },
+  {
+    "dr_id": "DR-0032",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.73,
+      "reach": 0.34,
+      "score": 0.17
+    },
+    "nfr": null,
+    "rationale": "No spec item describes officer sign-in or how the User ID is normalised."
+  },
+  {
+    "dr_id": "DR-0033",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.27
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses showing or prefilling credentials on the sign-in page; BR-003 is a generic access rule about a different mechanism."
+  },
+  {
+    "dr_id": "DR-0034",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-003"
+    ],
+    "spec_quote": "The system shall prevent unauthorized access to customer information.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "differs",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "role",
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 1,
+      "reach": 0.67,
+      "score": 0.67
+    },
+    "nfr": null,
+    "rationale": "Spec generically requires preventing unauthorized access but does not name which roles may open the officer review queue."
+  },
+  {
+    "dr_id": "DR-0035",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.3
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses session separation between the officer and applicant portals."
+  },
+  {
+    "dr_id": "DR-0036",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-028"
+    ],
+    "spec_quote": "The system shall provide credit officers with a centralized application review queue.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.73,
+      "reach": 0.34,
+      "score": 0.12
+    },
+    "nfr": null,
+    "rationale": "Spec provides officers a review queue but states no default filter or awaiting count."
+  },
+  {
+    "dr_id": "DR-0037",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.16
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses queue filters or their empty state."
+  },
+  {
+    "dr_id": "DR-0038",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.11
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses sorting the review queue by age."
+  },
+  {
+    "dr_id": "DR-0039",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.85,
+      "reach": 0.34,
+      "score": 0.14
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses sorting the review queue by amount."
+  },
+  {
+    "dr_id": "DR-0040",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.8,
+      "reach": 0.34,
+      "score": 0.14
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses sorting the review queue by grade or other columns."
+  },
+  {
+    "dr_id": "DR-0041",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-030",
+      "BR-030.I1",
+      "BR-034"
+    ],
+    "spec_quote": "Credit officers shall be able to approve eligible applications within their approval authority. ... Applications exceeding the officer's approval authority shall be escalated to a senior credit officer.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "match",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.32
+    },
+    "nfr": null,
+    "rationale": "Same condition and outcome (above approval authority: no approve, escalate) but the spec gives no limit value (AMB-9181239f), no message, and does not mention disabling counter-offer."
+  },
+  {
+    "dr_id": "DR-0042",
+    "label": "partial",
+    "matched_reqs": [
+      "AC-09.2",
+      "BR-031.1",
+      "BR-034"
+    ],
+    "spec_quote": "AC-09. Credit officers can approve, reject, request documents and issue counter-offers. ... Credit officers shall be able to reject applications with an appropriate rejection reason. ... Applications exceeding the officer's approval authority shall be escalated to a senior credit officer.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.3
+    },
+    "nfr": null,
+    "rationale": "Spec lets officers reject applications and says above-authority applications are escalated, but does not say whether the authority limit applies to rejection."
+  },
+  {
+    "dr_id": "DR-0043",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-034",
+      "BL-ef716bc1a4"
+    ],
+    "spec_quote": "Applications exceeding the officer's approval authority shall be escalated to a senior credit officer. ... review escalations",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "state",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.73,
+      "reach": 0.34,
+      "score": 0.17
+    },
+    "nfr": null,
+    "rationale": "Spec requires escalation to a senior credit officer but states no resulting status or message."
+  },
+  {
+    "dr_id": "DR-0044",
+    "label": "partial",
+    "matched_reqs": [
+      "BL-3b7c696f54"
+    ],
+    "spec_quote": "All mandatory rules pass; Grade C or D",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": true,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.15
+    },
+    "nfr": null,
+    "rationale": "Grade C leading to review with a high-risk flag matches, but the item is part of a contradiction (AMB-fb3dfa4e, AMB-2772bcbf) and the banner text is unstated."
+  },
+  {
+    "dr_id": "DR-0045",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses validation of an officer decision submitted without an outcome."
+  },
+  {
+    "dr_id": "DR-0046",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-031.2"
+    ],
+    "spec_quote": "Credit officers shall be able to reject applications with an appropriate rejection reason.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.67,
+      "score": 0.44
+    },
+    "nfr": null,
+    "rationale": "Same rule (a rejection needs a reason) but \"appropriate rejection reason\" is vague (AMB-fdabf727) and no message is stated."
+  },
+  {
+    "dr_id": "DR-0047",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "Spec requires a reason only for rejection (BR-031.2); no item requires a reason for counter-offers."
+  },
+  {
+    "dr_id": "DR-0048",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-031.2",
+      "BL-3735539c18"
+    ],
+    "spec_quote": "Credit officers shall be able to reject applications with an appropriate rejection reason. ... Loan application rejected.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "match",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "state",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.67,
+      "score": 0.44
+    },
+    "nfr": null,
+    "rationale": "Spec requires a rejection reason and defines status Rejected, but does not say notes are optional or that no further actions are allowed after rejection."
+  },
+  {
+    "dr_id": "DR-0049",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 1,
+      "reach": 0.67,
+      "score": 0.47
+    },
+    "nfr": null,
+    "rationale": "Spec lists the application statuses but states no rule on which decision actions are available in each status."
+  },
+  {
+    "dr_id": "DR-0050",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032",
+      "AC-09.4"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec lets officers issue counter-offers with revised terms but gives no amount range or message for them."
+  },
+  {
+    "dr_id": "DR-0051",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032",
+      "AC-09.4"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec lets officers issue counter-offers with revised terms but gives no minimum amount or message for them."
+  },
+  {
+    "dr_id": "DR-0052",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032",
+      "BL-ba5c131eb2.1"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms. ... approve/reject high-value applications",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "differs",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "role",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 1,
+      "reach": 0.34,
+      "score": 0.24
+    },
+    "nfr": null,
+    "rationale": "Spec allows counter-offers with revised terms and senior approval of high-value applications but gives no senior counter-offer range."
+  },
+  {
+    "dr_id": "DR-0053",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032",
+      "AC-09.4"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms. ... AC-09. Credit officers can approve, reject, request documents and issue counter-offers.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.93,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "Spec lets officers issue counter-offers with revised terms but gives no tenure range or message for them."
+  },
+  {
+    "dr_id": "DR-0054",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032",
+      "BL-ba5c131eb2.1"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms. ... approve/reject high-value applications",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "differs",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "error_message",
+      "role",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 1,
+      "reach": 0.34,
+      "score": 0.24
+    },
+    "nfr": null,
+    "rationale": "Spec allows counter-offers with revised terms but gives no tenure range for senior officers."
+  },
+  {
+    "dr_id": "DR-0055",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-032"
+    ],
+    "spec_quote": "Credit officers shall be able to issue counter-offers with revised loan terms.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.21
+    },
+    "nfr": null,
+    "rationale": "Spec says counter-offers carry revised loan terms but does not say whether an amount equal to the request is allowed."
+  },
+  {
+    "dr_id": "DR-0056",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.72,
+      "reach": 0.34,
+      "score": 0.22
+    },
+    "nfr": null,
+    "rationale": "No spec item states precision or rounding rules for counter-offer amounts."
+  },
+  {
+    "dr_id": "DR-0057",
+    "label": "partial",
+    "matched_reqs": [
+      "BL-4468860963",
+      "BL-ba5c131eb2.1"
+    ],
+    "spec_quote": "Review applications exceeding standard approval limits ... approve/reject high-value applications",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 1,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.3
+    },
+    "nfr": null,
+    "rationale": "Spec lets senior officers review and approve/reject high-value applications but gives no senior limit and does not mention counter-offer or request documents."
+  },
+  {
+    "dr_id": "DR-0058",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.9,
+      "confidence": 0.87,
+      "reach": 0.34,
+      "score": 0.27
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses how free-text decision notes containing HTML are stored or displayed."
+  },
+  {
+    "dr_id": "DR-0059",
+    "label": "partial",
+    "matched_reqs": [
+      "AC-09.3",
+      "BR-033.2",
+      "BL-e3422a86f1"
+    ],
+    "spec_quote": "AC-09. Credit officers can approve, reject, request documents and issue counter-offers. ... Credit officers shall be able to request additional information or documents from applicants. ... Further information is required.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "differs",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "state",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.16
+    },
+    "nfr": null,
+    "rationale": "Spec lets officers request documents but does not say whether a reason is required, and the observed status \"Docs requested\" is not one of the spec status names."
+  },
+  {
+    "dr_id": "DR-0060",
+    "label": "missing",
+    "matched_reqs": [],
+    "spec_quote": "",
+    "quote_verified": false,
+    "comparison": {
+      "actor": "absent",
+      "precondition": "absent",
+      "trigger": "absent",
+      "condition": "absent",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.5,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.11
+    },
+    "nfr": null,
+    "rationale": "No spec item addresses how a document request is shown in the activity log or marked on the document."
+  },
+  {
+    "dr_id": "DR-0061",
+    "label": "partial",
+    "matched_reqs": [
+      "BR-028",
+      "BR-036"
+    ],
+    "spec_quote": "The system shall provide credit officers with a centralized application review queue. ... The system shall update application status following important processing events.",
+    "quote_verified": true,
+    "comparison": {
+      "actor": "match",
+      "precondition": "absent",
+      "trigger": "match",
+      "condition": "match",
+      "outcome": "absent",
+      "values": "absent"
+    },
+    "conflict": null,
+    "missing_aspects": [
+      "rule_value",
+      "spec_ambiguous"
+    ],
+    "defect_status": "needs_clarification",
+    "needs_human_review": false,
+    "risk": {
+      "weight": 0.7,
+      "confidence": 0.67,
+      "reach": 0.34,
+      "score": 0.16
+    },
+    "nfr": null,
+    "rationale": "Spec requires a review queue and status updates after processing events but states nothing about the awaiting count."
+  }
+]

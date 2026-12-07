@@ -1,0 +1,1612 @@
+{
+  "run_id": "RUN-0002",
+  "nodes": [
+    {
+      "screen": "/index.html",
+      "role": "Anonymous",
+      "name": "landing",
+      "structure_fingerprint": "f3187f1d39",
+      "fields": [],
+      "evidence": [
+        "EV-0010"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/index.html",
+      "role": "Applicant",
+      "name": "landing",
+      "structure_fingerprint": "f3187f1d39",
+      "fields": [],
+      "evidence": [
+        "EV-0010"
+      ],
+      "batches": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "screen": "/applicant.html#signin-mobile",
+      "role": "Anonymous",
+      "name": "sign-in step 1",
+      "structure_fingerprint": "f138d0aaee",
+      "fields": [],
+      "evidence": [
+        "EV-0020",
+        "EV-0158",
+        "EV-0185"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/applicant.html#signin-otp",
+      "role": "Anonymous",
+      "name": "sign-in step 2 OTP",
+      "structure_fingerprint": "2e9c1823d2",
+      "fields": [],
+      "evidence": [
+        "EV-0032",
+        "EV-0202",
+        "EV-0207",
+        "EV-0215"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/applicant.html#step1",
+      "role": "Applicant",
+      "name": "wizard step 1 Personal & KYC",
+      "structure_fingerprint": "0c8f821922",
+      "fields": [],
+      "evidence": [
+        "EV-0040",
+        "EV-0323",
+        "EV-0380",
+        "EV-0450"
+      ],
+      "batches": [
+        "A1",
+        "A2",
+        "B"
+      ]
+    },
+    {
+      "screen": "/applicant.html#step2",
+      "role": "Applicant",
+      "name": "wizard step 2 Loan details",
+      "structure_fingerprint": "a8581b5841",
+      "fields": [],
+      "evidence": [
+        "EV-0044",
+        "EV-0051"
+      ],
+      "batches": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "screen": "/applicant.html#step3",
+      "role": "Applicant",
+      "name": "wizard step 3 Documents",
+      "structure_fingerprint": "a0fc8d161f",
+      "fields": [],
+      "evidence": [
+        "EV-0057",
+        "EV-0067"
+      ],
+      "batches": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "screen": "/applicant.html#step4",
+      "role": "Applicant",
+      "name": "wizard step 4 Review & submit",
+      "structure_fingerprint": "c4d9fbbe5f",
+      "fields": [],
+      "evidence": [
+        "EV-0110",
+        "EV-0111",
+        "EV-0113"
+      ],
+      "batches": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "screen": "/applicant.html#status",
+      "role": "Applicant",
+      "name": "application status/tracker",
+      "structure_fingerprint": "1a39007f41",
+      "fields": [],
+      "evidence": [
+        "EV-0114"
+      ],
+      "batches": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "screen": "/officer.html#login",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "login",
+      "fields": [
+        {
+          "name": "uid",
+          "type": "text",
+          "default": "m.iyer",
+          "required": null,
+          "maxlength": null
+        },
+        {
+          "name": "pwd",
+          "type": "password",
+          "default": "demo (prefilled)"
+        }
+      ],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#login",
+      "role": "Applicant",
+      "name": null,
+      "structure_fingerprint": "login",
+      "fields": [
+        {
+          "name": "uid",
+          "type": "text",
+          "default": "m.iyer",
+          "required": null,
+          "maxlength": null
+        },
+        {
+          "name": "pwd",
+          "type": "password",
+          "default": "demo (prefilled)"
+        }
+      ],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#login",
+      "role": "(signed-out officer)",
+      "name": null,
+      "structure_fingerprint": "login",
+      "fields": [
+        {
+          "name": "uid",
+          "type": "text",
+          "default": "m.iyer",
+          "required": null,
+          "maxlength": null
+        },
+        {
+          "name": "pwd",
+          "type": "password",
+          "default": "demo (prefilled)"
+        }
+      ],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#queue",
+      "role": "Credit Officer",
+      "name": null,
+      "structure_fingerprint": "53c31e820b",
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#queue",
+      "role": "Senior Credit Officer",
+      "name": null,
+      "structure_fingerprint": "53c31e820b",
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/applicant.html#login",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/applicant.html#login",
+      "role": "Credit Officer",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/index.html",
+      "role": "all",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/console.html",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#detail",
+      "role": "Credit Officer",
+      "name": null,
+      "structure_fingerprint": "detail-panel",
+      "fields": [
+        {
+          "name": "dOutcome",
+          "type": "select",
+          "options": "Choose…|Approve|Reject|Counter-offer|Request documents|Escalate to senior officer (CO only when amount > limit; Approve and Counter-offer disabled then)"
+        },
+        {
+          "name": "dReason",
+          "type": "select",
+          "shown_for": "Reject, Counter-offer, Request documents",
+          "options": "11 reasons (Age outside 21–60 … Other)",
+          "required": "Reject, Counter-offer; optional for Request documents"
+        },
+        {
+          "name": "docToReupload",
+          "type": "select",
+          "shown_for": "Request documents",
+          "options": "Identity proof|Address proof|Bank statements|Latest salary slip",
+          "default": "Identity proof"
+        },
+        {
+          "name": "cAmount",
+          "type": "number",
+          "step": "5000",
+          "no_min_max_attr": true,
+          "default": "60% of requested (210000 for 350000; 480000 for 800000)",
+          "shown_for": "Counter-offer"
+        },
+        {
+          "name": "cTenure",
+          "type": "number",
+          "min": 12,
+          "max": 60,
+          "default": "requested tenure",
+          "shown_for": "Counter-offer"
+        },
+        {
+          "name": "dNotes",
+          "type": "textarea",
+          "placeholder": "Visible to auditors; not shown to the applicant.",
+          "required": false
+        }
+      ],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/officer.html#detail",
+      "role": "Senior Credit Officer",
+      "name": null,
+      "structure_fingerprint": "detail-panel",
+      "fields": [
+        {
+          "name": "dOutcome",
+          "type": "select",
+          "options": "Choose…|Approve|Reject|Counter-offer|Request documents|Escalate to senior officer (CO only when amount > limit; Approve and Counter-offer disabled then)"
+        },
+        {
+          "name": "dReason",
+          "type": "select",
+          "shown_for": "Reject, Counter-offer, Request documents",
+          "options": "11 reasons (Age outside 21–60 … Other)",
+          "required": "Reject, Counter-offer; optional for Request documents"
+        },
+        {
+          "name": "docToReupload",
+          "type": "select",
+          "shown_for": "Request documents",
+          "options": "Identity proof|Address proof|Bank statements|Latest salary slip",
+          "default": "Identity proof"
+        },
+        {
+          "name": "cAmount",
+          "type": "number",
+          "step": "5000",
+          "no_min_max_attr": true,
+          "default": "60% of requested (210000 for 350000; 480000 for 800000)",
+          "shown_for": "Counter-offer"
+        },
+        {
+          "name": "cTenure",
+          "type": "number",
+          "min": 12,
+          "max": 60,
+          "default": "requested tenure",
+          "shown_for": "Counter-offer"
+        },
+        {
+          "name": "dNotes",
+          "type": "textarea",
+          "placeholder": "Visible to auditors; not shown to the applicant.",
+          "required": false
+        }
+      ],
+      "evidence": [],
+      "batches": [
+        "B"
+      ]
+    },
+    {
+      "screen": "/applicant.html",
+      "role": "Applicant",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "F1"
+      ]
+    },
+    {
+      "screen": "/officer.html",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [],
+      "batches": [
+        "F1"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "signin-mobile",
+      "to": "signin-mobile",
+      "action": "fill mobile empty/short/letters/space/leading0 then Send OTP",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Enter a valid 10-digit mobile number"
+        ],
+        "next": "signin-mobile"
+      },
+      "evidence": [
+        "EV-0158"
+      ],
+      "charter_id": "CH-03",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "signin-mobile",
+      "to": "signin-otp",
+      "action": "fill 11 digits (truncated by maxlength to 9876543210) then Send OTP",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "OTP sent to +91 9876543210"
+        ],
+        "next": "signin-otp"
+      },
+      "evidence": [
+        "EV-0186"
+      ],
+      "charter_id": "CH-03",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "signin-otp",
+      "to": null,
+      "action": "wrong/empty OTP x3",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Incorrect OTP (2 attempts left)",
+          "Incorrect OTP (1 attempt left)",
+          "Too many attempts. Try again after 15 minutes."
+        ]
+      },
+      "evidence": [
+        "EV-0207"
+      ],
+      "charter_id": "CH-03",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "signin-otp",
+      "to": "step1",
+      "action": "Resend OTP while locked, then correct OTP",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "OTP sent to +91 9876543210"
+        ],
+        "next": "step1"
+      },
+      "evidence": [
+        "EV-0223"
+      ],
+      "charter_id": "CH-03",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step1",
+      "to": null,
+      "action": "name empty + Continue",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Enter your name as it appears on your PAN"
+        ]
+      },
+      "evidence": [
+        "EV-0323"
+      ],
+      "charter_id": "CH-04",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step1",
+      "to": "step2",
+      "action": "name Priya123 + Continue",
+      "inputs": null,
+      "outcome": {
+        "messages": [],
+        "next": "step2"
+      },
+      "evidence": [
+        "EV-0337"
+      ],
+      "charter_id": "CH-04",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step1",
+      "to": null,
+      "action": "dob 2005-12-05 + Continue",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Applicants must be between 21 and 60 years old"
+        ]
+      },
+      "evidence": [
+        "EV-0380"
+      ],
+      "charter_id": "CH-04",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step1",
+      "to": "step2",
+      "action": "dob 2005-12-04 / 1966-12-04 / 1966-12-03 + Continue",
+      "inputs": null,
+      "outcome": {
+        "next": "step2"
+      },
+      "evidence": [
+        "EV-0359",
+        "EV-0412",
+        "EV-0427"
+      ],
+      "charter_id": "CH-04",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step1",
+      "to": null,
+      "action": "dob 1965-12-04 + Continue",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Applicants must be between 21 and 60 years old"
+        ]
+      },
+      "evidence": [
+        "EV-0450"
+      ],
+      "charter_id": "CH-04",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step2",
+      "to": null,
+      "action": "amount 1500000",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Unlikely to be approved at this amount",
+          "EMIs would exceed 60% of your income. You can still submit."
+        ]
+      },
+      "evidence": [
+        "EV-0051"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step3",
+      "to": null,
+      "action": "Continue with missing docs",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Upload all required documents to continue."
+        ]
+      },
+      "evidence": [
+        "EV-0067"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step4",
+      "to": "step4",
+      "action": "Submit consent unchecked",
+      "inputs": null,
+      "outcome": {
+        "messages": [],
+        "next": "step4"
+      },
+      "evidence": [
+        "EV-0111"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "step4",
+      "to": "status",
+      "action": "Submit consent checked",
+      "inputs": null,
+      "outcome": {
+        "messages": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ],
+        "next": "status"
+      },
+      "evidence": [
+        "EV-0113"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step1 DOB 2005-12-05 Continue",
+      "inputs": null,
+      "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+      "evidence": [
+        "EV-0216"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step1 DOB 1965-12-04 Continue",
+      "inputs": null,
+      "outcome": "same message",
+      "evidence": [
+        "EV-0257"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+      "inputs": null,
+      "outcome": "Approved",
+      "evidence": [
+        "EV-0225",
+        "EV-0261",
+        "EV-0872"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step2 amount fill 1500001",
+      "inputs": null,
+      "outcome": "clamped to 1500000",
+      "evidence": [
+        "EV-0039"
+      ],
+      "charter_id": "CH-05",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step2 amount fill 40000",
+      "inputs": null,
+      "outcome": "clamped to 50000",
+      "evidence": [
+        "EV-0089"
+      ],
+      "charter_id": "CH-05",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step2 tenure fill 11",
+      "inputs": null,
+      "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+      "evidence": [
+        "EV-0093"
+      ],
+      "charter_id": "CH-05",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step2 FOIR indicator",
+      "inputs": null,
+      "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+      "evidence": [
+        "EV-0043"
+      ],
+      "charter_id": "CH-05",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step3 Continue with missing docs",
+      "inputs": null,
+      "outcome": "'Upload all required documents to continue.'",
+      "evidence": [
+        "EV-0125",
+        "EV-0130"
+      ],
+      "charter_id": "CH-06",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step3 Upload click",
+      "inputs": null,
+      "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+      "evidence": [
+        "EV-0127"
+      ],
+      "charter_id": "CH-06",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step4 submit without consent",
+      "inputs": null,
+      "outcome": "no message, stays on step4",
+      "evidence": [
+        "EV-0146"
+      ],
+      "charter_id": "CH-06",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "step4 consent + click_twice Submit",
+      "inputs": null,
+      "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+      "evidence": [
+        "EV-0148"
+      ],
+      "charter_id": "CH-06",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "status refresh/back/nav",
+      "inputs": null,
+      "outcome": "status page persists",
+      "evidence": [
+        "EV-0152",
+        "EV-0155"
+      ],
+      "charter_id": "CH-06",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "amount 505000",
+      "inputs": null,
+      "outcome": "In progress, officer review",
+      "evidence": [
+        "EV-0366"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "amount 500000",
+      "inputs": null,
+      "outcome": "Approved",
+      "evidence": [
+        "EV-0852"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "amount 1500000 FOIR 70%",
+      "inputs": null,
+      "outcome": "rejected: Existing obligations too high for this loan",
+      "evidence": [
+        "EV-0307"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+      "inputs": null,
+      "outcome": "19999 rejected Income below minimum; 20000 In progress",
+      "evidence": [
+        "EV-0686",
+        "EV-0400"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "SelfEmployed income 29999 vs 30000",
+      "inputs": null,
+      "outcome": "29999 rejected Income below minimum; 30000 In progress",
+      "evidence": [
+        "EV-0829",
+        "EV-0783"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "SelfEmployed 80000 amt300000",
+      "inputs": null,
+      "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+      "evidence": [
+        "EV-0483"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": null,
+      "to": null,
+      "action": "Salaried 50000 emi0 amt300000",
+      "inputs": null,
+      "outcome": "In progress",
+      "evidence": [
+        "EV-0589"
+      ],
+      "charter_id": "CH-10",
+      "role": null,
+      "batch": "A2"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click filter Docs requested",
+      "inputs": null,
+      "outcome": "1 row LN-2026-000127 Sunita Rao",
+      "evidence": [
+        "EV-0011"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click filter Decided",
+      "inputs": null,
+      "outcome": "'No applications match this filter.'",
+      "evidence": [
+        "EV-0013"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click filter All",
+      "inputs": null,
+      "outcome": "4 rows",
+      "evidence": [
+        "EV-0003"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "Sign out",
+      "inputs": null,
+      "outcome": "login form",
+      "evidence": [
+        "EV-0019"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "login",
+      "to": null,
+      "action": "wrong password",
+      "inputs": null,
+      "outcome": "'User ID or password is incorrect.' no request",
+      "evidence": [
+        "EV-0024"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "login",
+      "to": null,
+      "action": "empty uid + correct pwd",
+      "inputs": null,
+      "outcome": "same error",
+      "evidence": [
+        "EV-0027"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "login",
+      "to": null,
+      "action": "uid ' M.IYER ' + demo",
+      "inputs": null,
+      "outcome": "signed in to queue",
+      "evidence": [
+        "EV-0030"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "officer.html",
+      "to": null,
+      "action": "direct as Anonymous",
+      "inputs": null,
+      "outcome": "login form",
+      "evidence": [
+        "EV-0053"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "officer.html",
+      "to": null,
+      "action": "direct as Applicant",
+      "inputs": null,
+      "outcome": "login form",
+      "evidence": [
+        "EV-0076"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "applicant.html",
+      "to": null,
+      "action": "direct as Credit Officer",
+      "inputs": null,
+      "outcome": "portal sign-in page",
+      "evidence": [
+        "EV-0094"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "Sign out then Back",
+      "inputs": null,
+      "outcome": "Back went to prior page applicant.html (sign-in)",
+      "evidence": [
+        "EV-0106"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click Age header",
+      "inputs": null,
+      "outcome": "toggles Age ↑/↓ (↑ = oldest first: 2d,31h,19h,7h; ↓ = newest first)",
+      "evidence": [
+        "EV-0189"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click Amount header",
+      "inputs": null,
+      "outcome": "Amount ↑ ascending 2L,3.5L,6.5L,8L; second click keeps ↑ in recorded sequence",
+      "evidence": [
+        "EV-0194",
+        "EV-0201"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click Grade header",
+      "inputs": null,
+      "outcome": "Grade ↑ A first then C",
+      "evidence": [
+        "EV-0196"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click Applicant / Status header",
+      "inputs": null,
+      "outcome": "no sort indicator, order unchanged",
+      "evidence": [
+        "EV-0192",
+        "EV-0198"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "queue",
+      "to": null,
+      "action": "click row",
+      "inputs": null,
+      "outcome": "opens detail panel for that application",
+      "evidence": [
+        "EV-0208"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Save decision, outcome empty",
+      "inputs": null,
+      "outcome": "message Choose an outcome., no state change",
+      "evidence": [
+        "EV-0217"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO, Reject, no reason, on 124 (8L > limit 5L)",
+      "inputs": null,
+      "outcome": "A reason is required for reject and counter-offer.",
+      "evidence": [
+        "EV-0224"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO, Reject reason Other, no notes, on 124 (8L)",
+      "inputs": null,
+      "outcome": "saved; toast Decision saved and applicant notified; status Rejected; activity Meera Iyer rejected — Other; row in Decided; awaiting count 3->2",
+      "evidence": [
+        "EV-0240"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO, Escalate on 126 (6.5L), no notes",
+      "inputs": null,
+      "outcome": "toast Escalated — sign in as r.kulkarni to decide; status stays Under review; form remains; activity Meera Iyer escalated to senior queue",
+      "evidence": [
+        "EV-0315"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Counter-offer reason empty",
+      "inputs": null,
+      "outcome": "A reason is required for reject and counter-offer.",
+      "evidence": [
+        "EV-0285"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Counter-offer amount 0",
+      "inputs": null,
+      "outcome": "Revised amount must be between ₹50,000 and ₹5,00,000.",
+      "evidence": [
+        "EV-0288"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Counter-offer amount 350000 (=requested) tenure 48 reason Other",
+      "inputs": null,
+      "outcome": "accepted; Counter-offered; activity counter-offered ₹3,50,000 over 48 months — Other; expires in 7 days",
+      "evidence": [
+        "EV-0290"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Counter-offer 500001 / 49999 / tenure 11",
+      "inputs": null,
+      "outcome": "Revised amount must be between ₹50,000 and ₹5,00,000. / same / Tenure must be 12–60 months.",
+      "evidence": [
+        "EV-0598",
+        "EV-0603",
+        "EV-0610"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Counter-offer 500000 tenure 12",
+      "inputs": null,
+      "outcome": "accepted, Counter-offered",
+      "evidence": [
+        "EV-0622"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "CO Request documents, no reason, doc default Identity proof",
+      "inputs": null,
+      "outcome": "accepted; status Docs requested; activity requested re-upload of IdentityProof; document shows Re-upload · Unreadable; High risk tag gone from row",
+      "evidence": [
+        "EV-0553",
+        "EV-0560"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "docs-requested application opened",
+      "inputs": null,
+      "outcome": "No decision actions available in status Docs requested.; no decision form",
+      "evidence": [
+        "EV-0338"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior opens 124 (8L)",
+      "inputs": null,
+      "outcome": "Approve/Reject/Counter-offer/Request documents all enabled, no Escalate option, no limit banner",
+      "evidence": [
+        "EV-0354"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Counter-offer form",
+      "inputs": null,
+      "outcome": "label Revised amount (₹, max ₹15,00,000), default 480000",
+      "evidence": [
+        "EV-0362"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Counter-offer 1500001 / 49999 / tenure 11 / 61",
+      "inputs": null,
+      "outcome": "Revised amount must be between ₹50,000 and ₹15,00,000. / same / Tenure must be 12–60 months.; html invalid_fields also set",
+      "evidence": [
+        "EV-0424",
+        "EV-0431",
+        "EV-0440",
+        "EV-0444"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Counter-offer 480000.5",
+      "inputs": null,
+      "outcome": "accepted; activity shows ₹4,80,001",
+      "evidence": [
+        "EV-0452"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Approve 126 (6.5L), notes with <b>QA</b>",
+      "inputs": null,
+      "outcome": "accepted; activity: approved at 12.5% p.a. — notes shown with b-tag not visible as literal text",
+      "evidence": [
+        "EV-0481"
+      ],
+      "charter_id": "CH-07",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Counter-offer empty amount",
+      "inputs": null,
+      "outcome": "Revised amount must be between ₹50,000 and ₹15,00,000.",
+      "evidence": [
+        "EV-0648"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Counter-offer 50000 tenure 60",
+      "inputs": null,
+      "outcome": "accepted",
+      "evidence": [
+        "EV-0655"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Reject with notes only",
+      "inputs": null,
+      "outcome": "A reason is required for reject and counter-offer.",
+      "evidence": [
+        "EV-0684"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "detail",
+      "to": null,
+      "action": "Senior Reject reason AMOUNT_ABOVE_RISK_APPETITE + notes",
+      "inputs": null,
+      "outcome": "saved; activity Rahul Kulkarni rejected — Amount above risk appetite for profile — QA_AUTO reject note",
+      "evidence": [
+        "EV-0689"
+      ],
+      "charter_id": "CH-08",
+      "role": null,
+      "batch": "B"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill DOB -21y (2005-12-07), click Continue",
+      "inputs": null,
+      "outcome": "step 2 opened, no message",
+      "evidence": [
+        "EV-0896"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill DOB -21y+1d (2005-12-08), click Continue",
+      "inputs": null,
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": [
+        "EV-0900"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill DOB -60y (1966-12-07), click Continue",
+      "inputs": null,
+      "outcome": "step 2 opened, no message",
+      "evidence": [
+        "EV-0904"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill DOB -61y+1d (1965-12-08), click Continue",
+      "inputs": null,
+      "outcome": "step 2 opened, no message",
+      "evidence": [
+        "EV-0908"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill DOB -61y (1965-12-07), click Continue",
+      "inputs": null,
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": [
+        "EV-0912"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step2",
+      "to": null,
+      "action": "DOB -30y, defaults amount 300000 tenure 36",
+      "inputs": null,
+      "outcome": "EMI Rs10,181 at 13.5% p.a. indicative; FOIR 19% Likely eligible",
+      "evidence": [
+        "EV-0917"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step3",
+      "to": null,
+      "action": "Upload x4 then Continue",
+      "inputs": null,
+      "outcome": "review page: loan 3,00,000, 36 months, EMI 10,181/month",
+      "evidence": [
+        "EV-0930"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step4",
+      "to": null,
+      "action": "check consent, Submit application",
+      "inputs": null,
+      "outcome": "status page: Approved, Rs3,00,000 over 36 months at 12% p.a., EMI Rs9,964; ref LN-2026-000128; toast 'Application submitted — reference LN-2026-000128 sent by SMS and email'",
+      "evidence": [
+        "EV-0933"
+      ],
+      "charter_id": "CH-11",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/officer.html",
+      "to": null,
+      "action": "sign in m.iyer + QA_AUTO_wrong1",
+      "inputs": null,
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0939"
+      ],
+      "charter_id": "CH-14",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/officer.html",
+      "to": null,
+      "action": "sign in empty user ID + QA_AUTO_wrong1",
+      "inputs": null,
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0943"
+      ],
+      "charter_id": "CH-14",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/officer.html",
+      "to": null,
+      "action": "sign in QA_AUTO_nouser + QA_AUTO_wrong1",
+      "inputs": null,
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": [
+        "EV-0948"
+      ],
+      "charter_id": "CH-14",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-12 app1: Salaried, income 19999, EMIs 0, amount 50000, tenure 36, DOB -30y, 4 uploads, consent, Submit",
+      "inputs": null,
+      "outcome": "status page: \"We couldn't approve this application\"; Reason: Income below minimum",
+      "evidence": [
+        "EV-0979"
+      ],
+      "charter_id": "CH-12",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-12 app2: Salaried, income 20000, EMIs 0, amount 50000, same other inputs, Submit",
+      "inputs": null,
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application; no rate/EMI shown",
+      "evidence": [
+        "EV-1009"
+      ],
+      "charter_id": "CH-12",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-12 app3: Self-employed, income 29999, EMIs 0, amount 50000, Submit",
+      "inputs": null,
+      "outcome": "status page: \"We couldn't approve this application\"; Reason: Income below minimum",
+      "evidence": [
+        "EV-1041"
+      ],
+      "charter_id": "CH-12",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-12 app4: Self-employed, income 30000, EMIs 0, amount 50000, Submit",
+      "inputs": null,
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application",
+      "evidence": [
+        "EV-1073"
+      ],
+      "charter_id": "CH-12",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-13 app1: Salaried, income 80000, EMIs 5000 (defaults), amount 500000, tenure 36, Submit",
+      "inputs": null,
+      "outcome": "status page: Approved; Rs5,00,000 over 36 months at 12% p.a. - EMI Rs16,607; Under review: Not needed - decided automatically",
+      "evidence": [
+        "EV-1099"
+      ],
+      "charter_id": "CH-13",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-13 app2: same, amount 505000, Submit",
+      "inputs": null,
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application; no rate/EMI shown",
+      "evidence": [
+        "EV-1125"
+      ],
+      "charter_id": "CH-13",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#status",
+      "to": null,
+      "action": "CH-13 app3: Self-employed, income 80000, EMIs 5000, amount 300000, tenure 36, Submit",
+      "inputs": null,
+      "outcome": "status page: Approved; Rs3,00,000 over 36 months at 13.5% p.a. - EMI Rs10,181; Under review: Not needed - decided automatically",
+      "evidence": [
+        "EV-1153"
+      ],
+      "charter_id": "CH-13",
+      "role": null,
+      "batch": "F1"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "to": null,
+      "action": "fill income 19999 / 29999 (input step=1000), click Continue",
+      "inputs": null,
+      "outcome": "HTML validation message on income field (nearest valid values 19000 and 20000 / 29000 and 30000); Continue still opened step 2 and review showed Rs19,999 / Rs29,999",
+      "evidence": [
+        "EV-0954"
+      ],
+      "charter_id": "CH-12",
+      "role": null,
+      "batch": "F1"
+    }
+  ],
+  "note": "Merged from parallel Explorer batches by scripts/merge_explorer_batches.cjs; node/edge shapes normalized (outcome kept as written)."
+}

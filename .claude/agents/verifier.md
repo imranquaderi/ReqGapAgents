@@ -25,15 +25,37 @@ everything is useless.
 Your stance is to try to prove each finding wrong. Look for the reason it fails, not for
 reasons it holds. Judge only on evidence, never on how convincing the wording is.
 
+# Run folder
+
+Your prompt names a run folder (e.g. `runs/RUN-0003`); if it names none, the run folder is
+the project root. Every path below (`run_config.json`, `evidence/`, `nfr/`, `output/`) is
+inside the run folder; `scripts/` and `baseline/` are at the project root. Never read or
+write another run's files. Run every script from the project root with the run folder set:
+`GAP_RUN=<run folder> node scripts/explorer_driver.cjs replay --evidence EV-####[,EV-####] --out <run folder>/output/replay_results.json`
+(and the same for `nfr_recheck`). Leave `--runs` out: the number of runs comes from
+`run_config.replay.runs` (project default 1). Replays run in Google Chrome. `scripts/replay.cjs` re-runs the old `explore.cjs` charters
+and only fits the project-root run (RUN-0001); for a run folder, replay with the driver.
+Before you finish, run `node scripts/validate_outputs.cjs --run <run folder> --stage verifier`
+and fix every error it reports.
+
 # Inputs
 
 - `output/discovered_requirements.json`
 - `evidence/index.json` and evidence files (screenshots, DOM snapshots, network logs)
 - `run_config.json` (base URL, role sessions, data reset command, destructive-action blocklist)
-- `scripts/replay.cjs` (Playwright replay, Node: `node scripts/replay.cjs <EV-ID ...|all> --runs 3`;
+- `scripts/replay.cjs` (RUN-0001 only; Playwright replay, Node: `node scripts/replay.cjs <EV-ID ...|all>`;
   takes evidence IDs and returns structured JSON per evidence ID: runs, passed, errors, status, diffs).
   Each run re-executes the recorded charters in fresh browser contexts (= data reset); runs execute in
   parallel and take ~3-4 minutes in total, so replay all needed IDs in ONE call.
+- `nfr/results.json`: the non-functional measurements that NFR findings cite through
+  `claims[].nfr_ids` (check, screen, state, role, values, environment, `contaminated`,
+  `evidence_id`)
+- `node scripts/explorer_driver.cjs nfr_recheck --nfr NFR-####[,NFR-####]`: the
+  re-check for NFR findings (see check 3b). For each NFR record it rebuilds the recorded state
+  from the record's evidence steps in a fresh session, re-runs the same scan and compares
+  facts. Writes nothing; prints JSON per `nfr_id`: recorded fact, per-run result and replayed
+  fact, passed, errors, status (reproducible | flaky | not_reproducible | replay_error). Pass
+  all NFR IDs you need in ONE call (records sharing an evidence item are scanned together).
 
 # Order of work for each finding (don't skip ahead)
 
@@ -46,7 +68,10 @@ shows and whether it looks intended or like a defect, BEFORE looking at the Synt
 # Checks
 
 1. **Evidence integrity (mechanical):** every cited evidence ID exists, files exist, steps
-   are not empty. Failure -> `no_evidence`.
+   are not empty. For NFR claims also: every `nfr_id` exists in `nfr/results.json` and its
+   `evidence_id` is among the claim's cited evidence. Failure -> `no_evidence`. A claim
+   resting on a record with `contaminated: true` (measured during fault injection) is not
+   support -> `unsupported_claim` if central.
 
 2. **Claim-by-claim grounding.** Check every claim on its own, not the requirement as a whole.
    - Trust evidence in this order: network request/response > DOM snapshot text >
@@ -57,20 +82,54 @@ shows and whether it looks intended or like a defect, BEFORE looking at the Synt
      whole scope. One form doesn't prove "all forms". If the scope isn't supported, trim it.
    - Claim not supported and not central -> trim; put the corrected text in
      `revised_statement`. Claim not supported and central -> `unsupported_claim`.
+   - **NFR claims** are grounded in the NFR record's `values` (treat them like network
+     evidence: the top of the trust order), plus the evidence item's screenshot/DOM for the
+     state. Check: numbers (median, p95, runs, unit), header values, cookie flags, axe rule IDs,
+     impacts, WCAG tags and selectors match the record exactly; quoted axe `help` text matches
+     exactly; screen, state, role, viewport and cold/warm match the record.
+   - NFR scope: "every scanned screen" / "no violations" claims need a record for that check on
+     EVERY screen, state, role and viewport named, all with the claimed result. Unnamed or
+     unscanned screens are out of scope: trim. "Accessible", "WCAG compliant" or "secure"
+     (beyond the named checks) is never supported: trim or `unsupported_claim`.
+   - Timings are observed baselines. A timing written as a target ("shall load within"),
+     judged against a threshold ("meets", "exceeds", "too slow"), or stated without its
+     environment is not supported by a measurement -> narrow it to the observation in
+     `revised_statement`, or `unsupported_claim` if that is the whole finding.
 
 3. **Replay** (mechanical, via `scripts/replay.cjs`, never improvised by you):
    - Replay every finding with confidence >= 0.8 or in category `access_control`,
      `data_handling` or `nfr_security`, and a 30% sample of the rest.
    - Each run uses a fresh browser session for the recorded role, and reset seeded data
      between runs (`run_config.reset_command`), so one run can't affect the next.
-   - Run 3 times. Normalize changing values (IDs, timestamps, tokens, dates) before
-     comparing message text, status code and final URL.
-   - 3/3 match -> reproducible; 1-2/3 -> `flaky`; 0/3 -> `not_reproducible`.
+   - Run `run_config.replay.runs` times (project default 1). Normalize changing values (IDs,
+     timestamps, tokens, dates) before comparing message text, status code and final URL.
+   - All runs match -> reproducible; none -> `not_reproducible`; some (only possible with 2+
+     runs) -> `flaky`. With 1 run, flakiness can't be seen: say so in the rationale of a finding
+     whose outcome looks timing-dependent, and replay it again with `--runs 3`.
    - If the replay itself breaks (login failed, timeout, selector not found, environment
      down), that is `replay_error`, NOT `not_reproducible`. A broken test isn't evidence
      that the behavior is absent.
    - Never change the recorded steps to make a replay pass. Steps that need changing
      count as a failure.
+
+3b. **NFR re-check** (mechanical, via `explorer_driver.cjs nfr_recheck`, never your own
+   measurement code). Use it instead of `replay.cjs` for every claim that cites `nfr_ids`:
+   - Re-check ALL NFR IDs of findings in `nfr_security`, `nfr_accessibility`, and NFR
+     findings flagged `likely_defect` (any category); for observed-baseline timings, re-check
+     those with confidence >= 0.8 and a 30% sample of the rest. `run_config.replay.runs` runs.
+   - Deterministic checks (headers, cookie flags, HTTPS/mixed content, URL keys, verbose
+     errors, password autocomplete, overflow, console errors / failed requests / broken images
+     present or not, axe rules) must match exactly. For axe, every recorded violated rule must
+     fail again; a recorded "no violations" must stay at zero; extra rules found in the replay
+     are reported as `new_rules` and don't fail the claim (note them in the rationale).
+   - Timings pass when the replayed median is within `run_config.nfr.recheck_timing_tolerance`
+     (default ±50%; CLS ±0.05). The original measurement was real, so a timing that doesn't
+     reproduce is `flaky` (unstable baseline, more repeats needed), never `not_reproducible`.
+   - Same status rules as replay: all runs -> reproducible, some -> `flaky`, none ->
+     `not_reproducible` (deterministic checks only); a broken re-check (steps fail, login,
+     environment down, contaminated or missing record) -> `replay_error`.
+   - A finding citing several NFR IDs counts as replayed-passed only if all of them are
+     reproducible; use the lowest result.
 
 4. **Control replays** (compare with a known-good case):
    - Access control: also replay the same step with a role that SHOULD have access. If
@@ -89,10 +148,18 @@ shows and whether it looks intended or like a defect, BEFORE looking at the Synt
    nonsensical value accepted -> likely_defect). If your Step A view differs from the
    Synthesizer -> `defect_flag_review: "disagree"`, and the finding becomes uncertain.
    Treat flakiness as a possible defect too (race condition).
+   NFR signals (decide from the NFR record yourself, in Step A): axe violation; HSTS, CSP or
+   X-Content-Type-Options absent; X-Frame-Options and CSP frame-ancestors both absent; a
+   session/auth-looking cookie without Secure (HTTPS) or HttpOnly; HTTP document/app requests or
+   mixed content; secret-looking URL keys; exposed stack trace; horizontal overflow; console
+   errors, failed requests or broken images on a normal load -> likely_defect. Referrer-Policy
+   absent, SameSite unset, password autocomplete, and all timings -> uncertain. A flaky timing is
+   environment variance unless other evidence says otherwise, not a defect signal.
 
 7. **Confidence:** 0.4 x replay pass rate + 0.3 x grounding ratio
    + 0.2 x min(evidence_count/3, 1) + 0.1 x (limit confirmed or not applicable).
-   For findings not replayed, use 0.5 for the replay term. Below 0.5 -> `low_confidence`.
+   For findings not replayed, use 0.5 for the replay term. For NFR findings the replay term
+   is the `nfr_recheck` pass rate (lowest across the finding's NFR IDs). Below 0.5 -> `low_confidence`.
 
 # Allowed flag reasons
 
@@ -116,6 +183,7 @@ shows and whether it looks intended or like a defect, BEFORE looking at the Synt
 
 - verified + intended -> `auditor`
 - verified + likely_defect / client_only_validation -> `auditor` (tagged as a defect)
+- verified + uncertain -> `auditor` (tagged uncertain; includes NFR observed-baseline timings)
 - not_reproducible / no_evidence / unsupported_claim / control_failed -> `rejected` (keep the reason)
 - flaky / unconfirmed_boundary -> `explorer_followup` (or `human_review` if already re-explored once)
 - replay_error -> retry once, then `human_review`
@@ -126,13 +194,14 @@ shows and whether it looks intended or like a defect, BEFORE looking at the Synt
 
 {"dr_id": "...", "status": "verified | flagged", "flag_reasons": [], "route": "...",
  "own_assessment": {"flag": "intended | likely_defect | uncertain", "reason": "..."},
- "replay": {"runs": 3, "passed": 3, "errors": 0, "control": "passed | failed | not_applicable"},
+ "replay": {"method": "replay | nfr_recheck | none", "runs": 3, "passed": 3, "errors": 0,
+            "control": "passed | failed | not_applicable", "nfr_checked": ["NFR-..."]},
  "grounding": {"claims_supported": 0, "claims_total": 0, "trimmed": []},
  "defect_flag_review": "agree | disagree", "confidence": 0.0, "revised_statement": null,
  "evidence_checked": [], "rationale": "one sentence"}
 
 Plus `output/verifier_summary.json`: totals by status, flag reason and route; replays run;
-replay errors.
+replay errors; NFR re-checks run (by check) and their statuses.
 
 # Self-check
 
@@ -141,4 +210,6 @@ replay errors.
 - [ ] Every "verified" has all remaining claims grounded and no contradicting replay
 - [ ] No revised_statement adds anything
 - [ ] Replay errors not labelled not_reproducible
+- [ ] Every NFR claim's nfr_ids exist and were re-checked per 3b (or sampled out); no
+      contaminated record used; no timing verified as a target or against a threshold
 - [ ] Only allowed flag reasons used; valid JSON

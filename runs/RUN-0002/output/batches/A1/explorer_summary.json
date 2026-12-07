@@ -1,0 +1,17 @@
+{
+ "run_id": "RUN-0002",
+ "batch": "A1",
+ "driver_log_entries": 121,
+ "act_actions": 79,
+ "evidence_range": "EV-0008..EV-0456",
+ "screens": 8,
+ "forms": 6,
+ "fields_tested": 11,
+ "anomalies": [
+  "name with digits accepted (EV-0337)",
+  "Resend OTP while locked then correct OTP signs in (EV-0223, replay not_reproducible)",
+  "empty OTP counts as attempt (EV-0202)",
+  "submit with consent unchecked: no message (EV-0111)"
+ ],
+ "blocked": 2
+}

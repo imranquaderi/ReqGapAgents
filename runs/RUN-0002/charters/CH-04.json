@@ -1,0 +1,28 @@
+{
+  "charter_id": "CH-04",
+  "batch": "A1",
+  "role": "Applicant",
+  "mission": "Application step 1 (Personal & KYC): for every field, required-empty one at a time, formats (PAN format, name characters, address), date of birth around the 21 and 60 year boundaries (exact birthday, one day before/after), employment type options and dependent fields, years with employer, monthly income around 20,000 (salaried) and 30,000 (self-employed), existing EMIs. Record client-side messages and whether the step lets you continue.",
+  "area": "application wizard step 1",
+  "spec_targets": [
+    "BR-005",
+    "BR-014",
+    "BR-H01",
+    "BR-H02.1",
+    "BR-H02.2",
+    "BR-H05.1",
+    "BL-ee58cb010b"
+  ],
+  "techniques": [
+    "required fields",
+    "boundary values",
+    "formats",
+    "dependent fields"
+  ],
+  "start_url": "applicant.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

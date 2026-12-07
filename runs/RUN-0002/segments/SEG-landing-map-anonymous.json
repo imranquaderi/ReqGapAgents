@@ -1,0 +1,47 @@
+{
+  "segment_id": "SEG-landing-map-anonymous",
+  "run_id": "RUN-0002",
+  "role": "Anonymous",
+  "evidence": [
+    "EV-0010",
+    "EV-0020"
+  ],
+  "batch": "A1",
+  "batches": [
+    "A1"
+  ],
+  "merged_from": [
+    {
+      "run_id": "RUN-0002",
+      "role": "Anonymous",
+      "evidence": [
+        "EV-0010",
+        "EV-0020"
+      ]
+    },
+    {
+      "run_id": "RUN-0002",
+      "role": "Anonymous",
+      "evidence": [
+        "EV-0010",
+        "EV-0020"
+      ]
+    },
+    {
+      "run_id": "RUN-0002",
+      "role": "Anonymous",
+      "evidence": [
+        "EV-0010",
+        "EV-0020"
+      ]
+    },
+    {
+      "run_id": "RUN-0002",
+      "role": "Anonymous",
+      "evidence": [
+        "EV-0010",
+        "EV-0020"
+      ]
+    }
+  ]
+}

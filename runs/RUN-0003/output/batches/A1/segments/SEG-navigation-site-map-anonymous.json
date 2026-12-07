@@ -1,0 +1,159 @@
+{
+  "segment": "SEG-navigation-site-map-anonymous",
+  "role": "Anonymous",
+  "screens": [
+    "/",
+    "/about-us/",
+    "/services/",
+    "/strategic-consulting/",
+    "/security-consulting/",
+    "/cloud/",
+    "/product-engineering/",
+    "/blogs-insights/",
+    "/blogs-insights/bpage/{id}/",
+    "/careers/",
+    "/current-openings/",
+    "/join-us/",
+    "/contact-us/",
+    "/cookie-policy/",
+    "/terms-conditions/",
+    "/privacy-policy-2/",
+    "/{post-slug}/ (case study)",
+    "/category/case-study/",
+    "/telemedicine/ (featured app)",
+    "/b2b-pharmacy-supply-chain/ (featured app)",
+    "/?s=",
+    "/qa-auto-does-not-exist/ (404)",
+    "/wp-json/"
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": "/about-us/",
+      "action": "click About Us / FIND OUT MORE ABOUT US",
+      "outcome": "opens About Us",
+      "evidence_id": "EV-0006",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/services/",
+      "action": "click Services / VIEW ALL SERVICES",
+      "outcome": "opens Services",
+      "evidence_id": "EV-0009",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/blogs-insights/",
+      "action": "click Blogs & Insights",
+      "outcome": "opens blog list",
+      "evidence_id": "EV-0032",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/careers/",
+      "action": "click Careers",
+      "outcome": "opens Careers",
+      "evidence_id": "EV-0035",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/contact-us/",
+      "action": "click Contact Us / GET IN TOUCH",
+      "outcome": "opens Contact Us; Google Maps request refused (off domain, read-only)",
+      "evidence_id": "EV-0038",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/",
+      "to": "/current-openings/",
+      "action": "click AVAILABLE JOBS",
+      "outcome": "opens job list",
+      "evidence_id": "EV-0040",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/strategic-consulting/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0022",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/security-consulting/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0024",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/cloud/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0026",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/services/",
+      "to": "/product-engineering/",
+      "action": "click Learn More",
+      "outcome": "opens page",
+      "evidence_id": "EV-0029",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/telemedicine/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "outcome": "301 then page",
+      "evidence_id": "EV-0059",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/b2b-pharmacy-supply-chain/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "outcome": "301 then page",
+      "evidence_id": "EV-0065",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/current-openings/",
+      "to": "/join-us/",
+      "action": "click APPLY NOW",
+      "outcome": "opens application form; reCAPTCHA request refused (off domain)",
+      "evidence_id": "EV-0043",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/blogs-insights/bpage/{id}/",
+      "action": "click page 2",
+      "outcome": "opens second list page of three posts",
+      "evidence_id": "EV-0056",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/{post-slug}/ (case study)",
+      "action": "click READ MORE",
+      "outcome": "opens case study; Facebook request refused, 1 console error",
+      "evidence_id": "EV-0054",
+      "charter_id": "CH-01"
+    },
+    {
+      "from": "/{post-slug}/ (case study)",
+      "to": "/category/case-study/",
+      "action": "click CASE STUDY",
+      "outcome": "opens category list of three",
+      "evidence_id": "EV-0062",
+      "charter_id": "CH-01"
+    }
+  ]
+}

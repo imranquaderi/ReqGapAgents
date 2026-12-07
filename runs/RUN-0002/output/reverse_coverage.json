@@ -1,0 +1,1089 @@
+[
+  {
+    "req_id": "BR-004",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "screens.unreached \"second application flow\" (no control on Approved/In progress status); CH-01 remaining \"multiple applications list\""
+  },
+  {
+    "req_id": "BR-005",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-006.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding (DOB/age findings DR-0010/DR-0011 are in human_review)"
+  },
+  {
+    "req_id": "BR-006.3",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-006.4",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; address listed in remaining"
+  },
+  {
+    "req_id": "BR-007.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-007.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-010",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-012",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial (budget, blocked \"CH-04 remaining\"); PAN listed in remaining"
+  },
+  {
+    "req_id": "BR-013",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN / identity checks listed in remaining"
+  },
+  {
+    "req_id": "BR-014",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN listed in remaining"
+  },
+  {
+    "req_id": "BR-016",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-017",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-018",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-019",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BR-021.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (age findings DR-0010/DR-0011 are in human_review)"
+  },
+  {
+    "req_id": "BR-021.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income findings DR-0027/DR-0028 were rejected)"
+  },
+  {
+    "req_id": "BR-021.3",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-021.4",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-022.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-022.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-023",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-024.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-024.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-026",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-027",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BR-029.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-029.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-029.3",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-033.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BR-037",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\"; notification of a document request not checked"
+  },
+  {
+    "req_id": "BR-038.1",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\"; approval notification not checked"
+  },
+  {
+    "req_id": "BR-038.2",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\"; rejection notification not checked"
+  },
+  {
+    "req_id": "BR-039",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Authorized administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BR-040",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Authorized administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BR-041",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Rule version history needs an administration screen: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BR-042.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour"
+  },
+  {
+    "req_id": "BR-042.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour"
+  },
+  {
+    "req_id": "BR-043.1",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Authorized user reports: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BR-043.2",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Authorized user reports: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BR-H01",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (age findings DR-0010/DR-0011 are in human_review)"
+  },
+  {
+    "req_id": "BR-H02.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income findings DR-0027/DR-0028 were rejected by the Verifier)"
+  },
+  {
+    "req_id": "BR-H02.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding (income finding DR-0028 was rejected by the Verifier)"
+  },
+  {
+    "req_id": "BR-H03",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-H04.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-H04.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BR-H05.1",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN listed in remaining"
+  },
+  {
+    "req_id": "BR-H05.2",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN listed in remaining"
+  },
+  {
+    "req_id": "BR-H06",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN / identity verification listed in remaining"
+  },
+  {
+    "req_id": "BR-H08",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-432851aee5",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-eed6d362ea",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-fcb6cd8dad",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-ddc68090bf",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-85149c3b75",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-53399279af",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-bf7a15098c",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "flow eligibility-decision-boundaries partial; CH-10 remaining \"more FOIR levels, loan amount between 500000 and 505000, officer view\" (related DR-0026 rejected)"
+  },
+  {
+    "req_id": "BL-a50d555951",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-ca408156bb",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)"
+    ],
+    "reason": "flow eligibility-decision-boundaries partial; CH-10 remaining \"loan amount between 500000 and 505000, officer view\""
+  },
+  {
+    "req_id": "BL-ee58cb010b",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BL-522bf8cabe",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BL-10390f6596",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-a7d9e988fd",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-a57bdfab2b",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-881e632844",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-7d83fee985",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-e67c37ee2e",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "BL-0b818a6089",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Timings were measured in nfr/results.json (ttfb, load, lcp, ...) but no threshold exists and no NFR finding reached the Auditor; coverage file has no nfr block"
+  },
+  {
+    "req_id": "BL-a120ce9d6d",
+    "status": "not_measurable_by_exploration",
+    "related_screens": [],
+    "reason": "Availability over business hours (undefined); needs uptime monitoring over time"
+  },
+  {
+    "req_id": "BL-3c5257f0f5",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (decision-form submitted), but no finding states traceability of decisions"
+  },
+  {
+    "req_id": "BL-029d1686e2",
+    "status": "not_measurable_by_exploration",
+    "related_screens": [],
+    "reason": "Increasing application volumes (unquantified); needs a load test with client volume figures"
+  },
+  {
+    "req_id": "BL-f88d2abba9.1",
+    "status": "not_measurable_by_exploration",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Untestable as written (vague_term \"simple\"); needs a usability study or a measurable criterion from the client"
+  },
+  {
+    "req_id": "BL-f88d2abba9.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "viewport_overflow and axe measured in nfr/results.json for the customer flow, but no NFR finding reached the Auditor; coverage file has no nfr block"
+  },
+  {
+    "req_id": "BL-8a4141191f.1",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Needs an authorized role changing rules through the UI (nfr_thresholds check): role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-8a4141191f.2",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Needs an authorized role changing the interest-rate grid (nfr_thresholds check): role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-17e2828a08",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status and officer panel both reached; no finding compares the same application across views"
+  },
+  {
+    "req_id": "BL-64ac9e1715",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#step1"
+    ],
+    "reason": "CH-04 partial; PAN listed in remaining"
+  },
+  {
+    "req_id": "BL-b2810e36cb",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-7d69eae821.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-7d69eae821.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-afadf82212",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-320c226df9.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-320c226df9.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  },
+  {
+    "req_id": "BL-3c318c6d7c",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BL-70b1e809d4",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\" (document/information request not seen as Applicant)"
+  },
+  {
+    "req_id": "BL-982474ba18.1",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\" (offers after an officer decision not viewed as Applicant)"
+  },
+  {
+    "req_id": "BL-982474ba18.2",
+    "status": "not_explored",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "CH-08 partial; remaining \"applicant-side status\" (officer decisions not viewed as Applicant)"
+  },
+  {
+    "req_id": "BL-9e56039fe3",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BL-ba5c131eb2.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Senior Credit Officer reached /officer.html (queue) and detail panel (screens.items; officer-decisions flow); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BL-c8ef7f042d.1",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-c8ef7f042d.2",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-528c5917a8",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-e988f23b89.1",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-e988f23b89.2",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "System Administrator: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-eea7dd06e1",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-c07a69e7f2",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-fd2f1c69b8",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BL-ef4e742740",
+    "status": "not_explored",
+    "related_screens": [],
+    "reason": "Credit Risk Manager: role not in roles_explored (Anonymous, Applicant, Credit Officer, Senior Credit Officer) and no administration/configuration/report screen in screens.items"
+  },
+  {
+    "req_id": "BO-01",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant status page reached (CH-06, CH-11..13 done); decision shown on submission but no finding measures time to automated decision"
+  },
+  {
+    "req_id": "BO-02",
+    "status": "not_measurable_by_exploration",
+    "related_screens": [],
+    "reason": "In nfr_thresholds check: process KPI (manual review within 3 working days); needs workflow timestamps / reporting from production monitoring"
+  },
+  {
+    "req_id": "BO-03",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "BO-04",
+    "status": "not_measurable_by_exploration",
+    "related_screens": [],
+    "reason": "In nfr_thresholds check: business analytics KPI (70% completion); needs production analytics"
+  },
+  {
+    "req_id": "BO-05",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "BO-06",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour"
+  },
+  {
+    "req_id": "AC-01.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "AC-02.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "AC-02.3",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#signin-mobile",
+      "/applicant.html#signin-otp",
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant sign-in, wizard and status screens reached (screens.items); behaviour not observed as a finding"
+  },
+  {
+    "req_id": "AC-03.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-03.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-04",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-05.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-05.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-06",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step2",
+      "/applicant.html#status"
+    ],
+    "reason": "Applicant steps 2-4 and status reached (CH-06, CH-11, CH-12, CH-13 done); rule not observed as a verified finding"
+  },
+  {
+    "req_id": "AC-08",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#status",
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Applicant status page and officer panel reached (screens.items); this status/transition not observed as a finding"
+  },
+  {
+    "req_id": "AC-09.1",
+    "status": "not_explored",
+    "related_screens": [
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "CH-08 partial; remaining \"Approve as CO within limit not tested\""
+  },
+  {
+    "req_id": "AC-11.1",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour"
+  },
+  {
+    "req_id": "AC-11.2",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/officer.html (queue)",
+      "/officer.html (application detail panel)"
+    ],
+    "reason": "Officer detail panel reached with activity entries (screens.items); no finding states this audit behaviour"
+  },
+  {
+    "req_id": "AC-12",
+    "status": "explored_not_observed",
+    "related_screens": [
+      "/applicant.html#step1",
+      "/applicant.html#step2",
+      "/applicant.html#step3",
+      "/applicant.html#step4"
+    ],
+    "reason": "Applicant wizard reached (screens.items); app is client-only with no backend/integration traffic observed, so the integration was not seen"
+  }
+]

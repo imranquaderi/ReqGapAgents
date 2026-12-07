@@ -1,0 +1,13 @@
+{
+  "charter_id": "CH-13",
+  "batch": "F1",
+  "follow_up": true,
+  "follows_up": ["DR-0026", "DR-0029"],
+  "role": "Applicant",
+  "mission": "Record submitted outcomes for the loan-amount split and the self-employed rate (earlier evidence stopped before the outcome). Date of birth --date-offset -30y in every application. (1) Default salaried profile, tenure 36 months: one application for amount 5,00,000 and one for 5,05,000; submit each and record the status page (status text, rate, EMI, any note about officer review). (2) Self-employed, net monthly income 80000, amount 3,00,000, tenure 36 months: submit and record the status page with rate and EMI. Each application from a fresh start; take a snapshot of each outcome screen.",
+  "area": "application wizard -> submit -> status (decision and rate)",
+  "techniques": ["boundary values (both sides)", "equivalence partitions (employment type)", "end-to-end outcome"],
+  "start_url": "applicant.html",
+  "budget": { "actions": 70, "minutes": 30 },
+  "source": "follow-up from the Verifier (RUN-0002): DR-0026/DR-0029 rejected because the cited evidence showed only step 1 or the step 2 slider"
+}

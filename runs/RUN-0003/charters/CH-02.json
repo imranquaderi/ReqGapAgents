@@ -1,0 +1,11 @@
+{
+  "charter_id": "CH-02",
+  "batch": "A1",
+  "role": "Anonymous",
+  "mission": "Forms and interactive behaviour, WITHOUT submitting anything (the driver blocks submits and every non-GET request; never try to work around it). For each form (contact, enquiry, newsletter, job application, search): its fields, which are required, types, length/format constraints, placeholder and help texts, consent checkboxes and their wording, as shown by snapshot. Use typing and field blur only to see inline validation messages that appear without submitting. Also: site search (if GET), menus on a 375px viewport, broken links or 404 page behaviour (visit one made-up URL on the domain), and the cookie banner choices. Read only.",
+  "area": "forms, search, error pages, mobile navigation",
+  "techniques": ["field constraints", "inline validation", "error guessing (404)", "responsive"],
+  "start_url": "/",
+  "budget": { "actions": 150, "minutes": 15 },
+  "source": "user request: discover the requirements of https://pursuitsoftware.com/ (no client documents)"
+}

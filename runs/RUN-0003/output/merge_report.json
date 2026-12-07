@@ -1,0 +1,20 @@
+{
+  "run_id": "RUN-0003",
+  "batches": [
+    "A1"
+  ],
+  "merged_now": [
+    "A1"
+  ],
+  "nodes": 23,
+  "edges": 21,
+  "segments": 6,
+  "business_rules_observed": 71,
+  "screens_items": 23,
+  "role_matrix_rows": 2,
+  "evidence_items": 91,
+  "cited_evidence": 55,
+  "cited_but_missing": [],
+  "evidence_number_gaps": [],
+  "screenshots_missing": []
+}

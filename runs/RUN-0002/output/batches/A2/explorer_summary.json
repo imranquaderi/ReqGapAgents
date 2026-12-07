@@ -1,0 +1,19 @@
+{
+ "batch": "A2",
+ "charters": [
+  "CH-05",
+  "CH-06",
+  "CH-10"
+ ],
+ "evidence_range": "EV-0006..EV-0890",
+ "screens": 6,
+ "forms": 4,
+ "fields_tested": 11,
+ "anomalies": [
+  "submit without consent shows no message",
+  "Upload ignores file, fixed names",
+  "step2 indicative rate 13.5% vs final 12% for salaried",
+  "typed slider values clamped silently"
+ ],
+ "blocked": 4
+}

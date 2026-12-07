@@ -1,0 +1,145 @@
+{
+ "batch": "A2",
+ "nodes": [
+  {
+   "screen": "/applicant.html#step1",
+   "role": "Applicant"
+  },
+  {
+   "screen": "/applicant.html#step2",
+   "role": "Applicant"
+  },
+  {
+   "screen": "/applicant.html#step3",
+   "role": "Applicant"
+  },
+  {
+   "screen": "/applicant.html#step4",
+   "role": "Applicant"
+  },
+  {
+   "screen": "/applicant.html#status",
+   "role": "Applicant"
+  },
+  {
+   "screen": "/index.html",
+   "role": "Applicant"
+  }
+ ],
+ "edges": [
+  {
+   "action": "step1 DOB 2005-12-05 Continue",
+   "outcome": "stays step1, message 'Applicants must be between 21 and 60 years old' on #e-dob, no request",
+   "evidence": "EV-0216",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "step1 DOB 1965-12-04 Continue",
+   "outcome": "same message",
+   "evidence": "EV-0257",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "DOB 1966-12-03 / 1965-12-05 / 2005-12-04 full submit",
+   "outcome": "Approved",
+   "evidence": "EV-0225..0248; EV-0261..0280; EV-0872..0890",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "step2 amount fill 1500001",
+   "outcome": "clamped to 1500000",
+   "evidence": "EV-0039",
+   "charter_id": "CH-05"
+  },
+  {
+   "action": "step2 amount fill 40000",
+   "outcome": "clamped to 50000",
+   "evidence": "EV-0089",
+   "charter_id": "CH-05"
+  },
+  {
+   "action": "step2 tenure fill 11",
+   "outcome": "clamped to 12; rate 13% at 12 months, 13.5% at 36",
+   "evidence": "EV-0093",
+   "charter_id": "CH-05"
+  },
+  {
+   "action": "step2 FOIR indicator",
+   "outcome": "790000: 40% Likely eligible; 800000: 40% Borderline; 1250000: 59% Borderline; 1270000: 60% Unlikely to be approved, You can still submit",
+   "evidence": "EV-0043..0089",
+   "charter_id": "CH-05"
+  },
+  {
+   "action": "step3 Continue with missing docs",
+   "outcome": "'Upload all required documents to continue.'",
+   "evidence": "EV-0125,EV-0130",
+   "charter_id": "CH-06"
+  },
+  {
+   "action": "step3 Upload click",
+   "outcome": "toast 'Uploaded identityproof.pdf (2.1 MB)' fixed fake file, Remove appears",
+   "evidence": "EV-0127",
+   "charter_id": "CH-06"
+  },
+  {
+   "action": "step4 submit without consent",
+   "outcome": "no message, stays on step4",
+   "evidence": "EV-0146",
+   "charter_id": "CH-06"
+  },
+  {
+   "action": "step4 consent + click_twice Submit",
+   "outcome": "single ref LN-2026-000128, status Approved 12% EMI 9,964",
+   "evidence": "EV-0148",
+   "charter_id": "CH-06"
+  },
+  {
+   "action": "status refresh/back/nav",
+   "outcome": "status page persists",
+   "evidence": "EV-0152,EV-0155",
+   "charter_id": "CH-06"
+  },
+  {
+   "action": "amount 505000",
+   "outcome": "In progress, officer review",
+   "evidence": "EV-0366..0388",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "amount 500000",
+   "outcome": "Approved",
+   "evidence": "EV-0852..0870",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "amount 1500000 FOIR 70%",
+   "outcome": "rejected: Existing obligations too high for this loan",
+   "evidence": "EV-0307..0334",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "Salaried income 19999 vs 20000 (emi0, amt50000)",
+   "outcome": "19999 rejected Income below minimum; 20000 In progress",
+   "evidence": "EV-0686..0711; EV-0400..0441",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "SelfEmployed income 29999 vs 30000",
+   "outcome": "29999 rejected Income below minimum; 30000 In progress",
+   "evidence": "EV-0829..0850; EV-0783..0804",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "SelfEmployed 80000 amt300000",
+   "outcome": "Approved 13.5% EMI 10,181 (salaried 12%)",
+   "evidence": "EV-0483..0504",
+   "charter_id": "CH-10"
+  },
+  {
+   "action": "Salaried 50000 emi0 amt300000",
+   "outcome": "In progress",
+   "evidence": "EV-0589..0621",
+   "charter_id": "CH-10"
+  }
+ ]
+}

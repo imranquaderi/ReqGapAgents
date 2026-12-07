@@ -1,0 +1,225 @@
+{
+  "run_id": "RUN-0002",
+  "generated_at": "2026-12-07T07:42:21.318Z",
+  "baseline_note": "baseline/baseline.json (154 requirements) was bulk-accepted by QA without line-by-line review (approval.json: \"bulk accept, not reviewed line by line\"); labels rest on an unreviewed baseline.",
+  "findings_labelled": 52,
+  "counts_per_label": {
+    "covered": 0,
+    "partial": 36,
+    "missing": 16,
+    "conflicting": 0
+  },
+  "defect_status": {
+    "none": 0,
+    "defect_confirmed_vs_spec": 0,
+    "needs_clarification": 52
+  },
+  "needs_human_review": [
+    "DR-0018",
+    "DR-0044"
+  ],
+  "spec_coverage": {
+    "baseline_items": 154,
+    "matched": 36,
+    "pct": 23.4
+  },
+  "conflicts": {
+    "confirmed_by_code": 0,
+    "pending_human_review": 0,
+    "note": "No conflicting labels: the spec states almost no values; the only value comparisons (DR-0018, DR-0025 vs BR-H07) were not_comparable in conflict_rules."
+  },
+  "reverse_coverage": {
+    "not_explored": 34,
+    "explored_not_observed": 79,
+    "not_measurable_by_exploration": 5
+  },
+  "top_10_risks": [
+    {
+      "dr_id": "DR-0034",
+      "label": "partial",
+      "category": "access_control",
+      "score": 0.67,
+      "risk": {
+        "weight": 1,
+        "confidence": 1,
+        "reach": 0.67,
+        "score": 0.67
+      },
+      "matched_reqs": [
+        "BR-003"
+      ],
+      "rationale": "Spec generically requires preventing unauthorized access but does not name which roles may open the officer review queue."
+    },
+    {
+      "dr_id": "DR-0017",
+      "label": "partial",
+      "category": "business_rule",
+      "score": 0.6,
+      "risk": {
+        "weight": 0.9,
+        "confidence": 1,
+        "reach": 0.67,
+        "score": 0.6
+      },
+      "matched_reqs": [
+        "BR-011",
+        "BR-020"
+      ],
+      "rationale": "Spec requires an eligibility pre-check and FOIR calculation but defines no pre-check bands or labels (\"Likely eligible\", \"Borderline\")."
+    },
+    {
+      "dr_id": "DR-0018",
+      "label": "partial",
+      "category": "business_rule",
+      "score": 0.6,
+      "risk": {
+        "weight": 0.9,
+        "confidence": 1,
+        "reach": 0.67,
+        "score": 0.6
+      },
+      "matched_reqs": [
+        "BR-011",
+        "BR-H07"
+      ],
+      "rationale": "Spec caps post-loan FOIR at 60% (marked illustrative, AMB-60e9e328) while the pre-check shows \"exceed 60%\" at a displayed 60%; the rule engine could not compare an unconfirmed boundary, so a person should check it."
+    },
+    {
+      "dr_id": "DR-0019",
+      "label": "partial",
+      "category": "validation",
+      "score": 0.47,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 1,
+        "reach": 0.67,
+        "score": 0.47
+      },
+      "matched_reqs": [
+        "BR-015"
+      ],
+      "rationale": "Spec lets applicants upload supporting documents but the required document types are to be defined (AMB-649b212c) and no blocking message is stated."
+    },
+    {
+      "dr_id": "DR-0025",
+      "label": "partial",
+      "category": "business_rule",
+      "score": 0.47,
+      "risk": {
+        "weight": 0.9,
+        "confidence": 0.78,
+        "reach": 0.67,
+        "score": 0.47
+      },
+      "matched_reqs": [
+        "BR-H07",
+        "BR-025",
+        "AC-07"
+      ],
+      "rationale": "Same condition and outcome (FOIR 70% above the 60% cap is auto-rejected) but the 60% threshold is flagged illustrative (AMB-60e9e328) and the decline message is not in the spec."
+    },
+    {
+      "dr_id": "DR-0049",
+      "label": "missing",
+      "category": "state_transition",
+      "score": 0.47,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 1,
+        "reach": 0.67,
+        "score": 0.47
+      },
+      "matched_reqs": [],
+      "rationale": "Spec lists the application statuses but states no rule on which decision actions are available in each status."
+    },
+    {
+      "dr_id": "DR-0021",
+      "label": "missing",
+      "category": "error_handling",
+      "score": 0.44,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 0.93,
+        "reach": 0.67,
+        "score": 0.44
+      },
+      "matched_reqs": [],
+      "rationale": "No spec item mentions a consent checkbox or what happens when submitting without consent."
+    },
+    {
+      "dr_id": "DR-0022",
+      "label": "partial",
+      "category": "state_transition",
+      "score": 0.44,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 0.93,
+        "reach": 0.67,
+        "score": 0.44
+      },
+      "matched_reqs": [
+        "AC-01.2",
+        "BL-7f30e5afb5"
+      ],
+      "rationale": "Spec states customers can submit and the status \"Submitted\" exists, but gives no confirmation message, reference format or notification channel (AMB-ce87f08b)."
+    },
+    {
+      "dr_id": "DR-0046",
+      "label": "partial",
+      "category": "validation",
+      "score": 0.44,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 0.93,
+        "reach": 0.67,
+        "score": 0.44
+      },
+      "matched_reqs": [
+        "BR-031.2"
+      ],
+      "rationale": "Same rule (a rejection needs a reason) but \"appropriate rejection reason\" is vague (AMB-fdabf727) and no message is stated."
+    },
+    {
+      "dr_id": "DR-0048",
+      "label": "partial",
+      "category": "state_transition",
+      "score": 0.44,
+      "risk": {
+        "weight": 0.7,
+        "confidence": 0.93,
+        "reach": 0.67,
+        "score": 0.44
+      },
+      "matched_reqs": [
+        "BR-031.2",
+        "BL-3735539c18"
+      ],
+      "rationale": "Spec requires a rejection reason and defines status Rejected, but does not say notes are optional or that no further actions are allowed after rejection."
+    }
+  ],
+  "verifier_likely_defect_but_uncertain": [
+    "DR-0007",
+    "DR-0056",
+    "DR-0058",
+    "DR-0060"
+  ],
+  "notes": [
+    "All 52 findings are effectively uncertain (Synthesizer flag uncertain, or Verifier disagreement turning the flag uncertain), so every non-covered label is needs_clarification; the Verifier itself judged DR-0007 (OTP lockout bypass), DR-0056, DR-0058, DR-0060 likely defects.",
+    "Partial = the spec item states the scenario but lacks the rule value / message / state (most items carry Extractor ambiguities, so nothing could exceed partial); missing = no spec item states this rule for the entity."
+  ],
+  "nfr": {
+    "nfr_findings": 0,
+    "findings_per_label": {},
+    "findings_per_check": {},
+    "observed_baselines": 0,
+    "note": "No NFR finding was routed to the Auditor although nfr/results.json holds 47 records; behavior_graph_coverage.json has no nfr block.",
+    "baseline_items": 12,
+    "baseline_items_by_status": {
+      "matched": 0,
+      "explored_not_observed": 5,
+      "not_measurable_by_exploration": 5,
+      "not_explored": 2
+    },
+    "timing_conflicts_pending_human_review": 0
+  }
+}

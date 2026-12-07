@@ -1,0 +1,26 @@
+{
+  "charter_id": "CH-06",
+  "batch": "A2",
+  "role": "Applicant",
+  "mission": "Application steps 3-4 (Documents, Review & submit) and after submission: document upload controls, review page content and edit links, consent checkbox, submit, double submit, refresh/back after submit, the resulting status, reference number and tracker view, starting a second application.",
+  "area": "application wizard steps 3-4, tracker",
+  "spec_targets": [
+    "BR-010",
+    "BR-015",
+    "BR-035",
+    "BL-a7d9e988fd",
+    "BL-7f30e5afb5",
+    "BL-10390f6596"
+  ],
+  "techniques": [
+    "state transitions",
+    "double submit",
+    "CRUD lifecycle"
+  ],
+  "start_url": "applicant.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

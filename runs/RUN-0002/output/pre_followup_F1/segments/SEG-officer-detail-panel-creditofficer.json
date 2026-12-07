@@ -1,0 +1,65 @@
+{
+  "segment_id": "SEG-officer-detail-panel-creditofficer",
+  "segment": "SEG-officer-detail-panel-creditofficer",
+  "charters": [
+    "CH-02"
+  ],
+  "facts": [
+    "Panels: Applicant, Loan request, Rule evaluation table BR-H01..H07, Documents, Activity, Decision (EV-0208)",
+    "Limit banner: Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer. (EV-0208)",
+    "Within-limit high-risk: Flagged high risk — grade C. Review obligations and documents carefully. (EV-0269)",
+    "Docs requested / decided items: No decision actions available in status X., no form (EV-0338)",
+    "Empty outcome: Choose an outcome. (EV-0217)"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0208",
+    "EV-0269",
+    "EV-0338",
+    "EV-0217"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-detail-panel-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Panels: Applicant, Loan request, Rule evaluation table BR-H01..H07, Documents, Activity, Decision (EV-0208)",
+        "Limit banner: Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer. (EV-0208)",
+        "Within-limit high-risk: Flagged high risk — grade C. Review obligations and documents carefully. (EV-0269)",
+        "Docs requested / decided items: No decision actions available in status X., no form (EV-0338)",
+        "Empty outcome: Choose an outcome. (EV-0217)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-detail-panel-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Panels: Applicant, Loan request, Rule evaluation table BR-H01..H07, Documents, Activity, Decision (EV-0208)",
+        "Limit banner: Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer. (EV-0208)",
+        "Within-limit high-risk: Flagged high risk — grade C. Review obligations and documents carefully. (EV-0269)",
+        "Docs requested / decided items: No decision actions available in status X., no form (EV-0338)",
+        "Empty outcome: Choose an outcome. (EV-0217)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-detail-panel-creditofficer",
+      "charters": [
+        "CH-02"
+      ],
+      "facts": [
+        "Panels: Applicant, Loan request, Rule evaluation table BR-H01..H07, Documents, Activity, Decision (EV-0208)",
+        "Limit banner: Requested amount ₹8,00,000 exceeds your approval limit of ₹5,00,000. Approve and counter-offer are disabled — escalate to a senior officer. (EV-0208)",
+        "Within-limit high-risk: Flagged high risk — grade C. Review obligations and documents carefully. (EV-0269)",
+        "Docs requested / decided items: No decision actions available in status X., no form (EV-0338)",
+        "Empty outcome: Choose an outcome. (EV-0217)"
+      ]
+    }
+  ]
+}

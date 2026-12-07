@@ -1,0 +1,13 @@
+{
+  "charter_id": "CH-12",
+  "batch": "F1",
+  "follow_up": true,
+  "follows_up": ["DR-0027", "DR-0028"],
+  "role": "Applicant",
+  "mission": "Record the minimum-income outcomes through to the submitted application (earlier evidence stopped at step 1, so the decline was never shown). Date of birth --date-offset -30y, existing EMIs 0, loan amount 50,000, other fields default. Four complete applications, each from a fresh start: Salaried with net monthly income 19999, Salaried 20000, Self-employed 29999, Self-employed 30000. For each, submit and record the status page: decision/status text and any reason shown (e.g. 'Income below minimum'). Take a snapshot of each outcome screen.",
+  "area": "application wizard -> submit -> status (eligibility outcome)",
+  "techniques": ["boundary values (both sides)", "end-to-end outcome"],
+  "start_url": "applicant.html",
+  "budget": { "actions": 80, "minutes": 30 },
+  "source": "follow-up from the Verifier (RUN-0002): DR-0027/DR-0028 rejected because the cited evidence showed only step 1"
+}

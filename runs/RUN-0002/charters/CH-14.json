@@ -1,0 +1,13 @@
+{
+  "charter_id": "CH-14",
+  "batch": "F1",
+  "follow_up": true,
+  "follows_up": ["DR-0030", "DR-0031"],
+  "role": "Anonymous",
+  "mission": "Re-record the officer sign-in errors so they can be replayed. Start as Anonymous on officer.html (signed out). (1) User ID m.iyer, password QA_AUTO_wrong1 (a wrong password; the QA_AUTO_ prefix keeps it recorded and replayable), click Sign in: record the message and whether any request is sent. (2) User ID empty, password QA_AUTO_wrong1, click Sign in: record the message. (3) User ID QA_AUTO_nouser, password QA_AUTO_wrong1: record the message. Each case from a fresh start. Never type the real password in this charter.",
+  "area": "officer sign-in",
+  "techniques": ["invalid input", "required fields"],
+  "start_url": "officer.html",
+  "budget": { "actions": 20, "minutes": 10 },
+  "source": "follow-up from the Verifier (RUN-0002): earlier wrong-password evidence was redacted and can't be replayed"
+}

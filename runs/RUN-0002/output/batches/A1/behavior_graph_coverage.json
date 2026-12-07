@@ -1,0 +1,209 @@
+{
+ "run_id": "RUN-0002",
+ "batch": "A1",
+ "screens": {
+  "found": 8,
+  "visited": 8,
+  "items": [
+   {
+    "screen": "/index.html",
+    "roles_reached": [
+     "Anonymous",
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0010"
+    ]
+   },
+   {
+    "screen": "/applicant.html#signin-mobile",
+    "roles_reached": [
+     "Anonymous"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0020",
+     "EV-0158",
+     "EV-0185"
+    ]
+   },
+   {
+    "screen": "/applicant.html#signin-otp",
+    "roles_reached": [
+     "Anonymous"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0032",
+     "EV-0202",
+     "EV-0207",
+     "EV-0215"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step1",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0040",
+     "EV-0323",
+     "EV-0380",
+     "EV-0450"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step2",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0044",
+     "EV-0051"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step3",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0057",
+     "EV-0067"
+    ]
+   },
+   {
+    "screen": "/applicant.html#step4",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0110",
+     "EV-0111",
+     "EV-0113"
+    ]
+   },
+   {
+    "screen": "/applicant.html#status",
+    "roles_reached": [
+     "Applicant"
+    ],
+    "roles_blocked": [],
+    "forms_submitted": [],
+    "evidence": [
+     "EV-0114"
+    ]
+   }
+  ],
+  "unreached": [
+   {
+    "screen": "officer.html (out of batch scope)",
+    "reason": "not in A1 charters"
+   }
+  ]
+ },
+ "flows": [
+  {
+   "flow": "landing-map",
+   "roles_completed": [
+    "Anonymous",
+    "Applicant"
+   ],
+   "status": "completed",
+   "charters": [
+    "CH-01"
+   ]
+  },
+  {
+   "flow": "applicant-wizard-happy-path",
+   "roles_completed": [
+    "Applicant"
+   ],
+   "status": "completed",
+   "charters": [
+    "CH-01"
+   ]
+  },
+  {
+   "flow": "applicant-signin",
+   "roles_completed": [
+    "Anonymous"
+   ],
+   "status": "partial",
+   "charters": [
+    "CH-03"
+   ]
+  },
+  {
+   "flow": "wizard-step1-validation",
+   "roles_completed": [],
+   "status": "partial",
+   "charters": [
+    "CH-04"
+   ]
+  }
+ ],
+ "forms": {
+  "found": 6,
+  "fields": 22,
+  "fields_tested": 11
+ },
+ "role_matrix": [
+  {
+   "screen_or_endpoint": "/applicant.html wizard",
+   "role": "Anonymous",
+   "tested": true,
+   "result": "sign-in shown; wizard only after OTP",
+   "evidence": [
+    "EV-0016"
+   ]
+  }
+ ],
+ "api_endpoints": {
+  "found": 0,
+  "probed": 0
+ },
+ "blocked": [
+  {
+   "area": "CH-03 remaining",
+   "reason": "budget"
+  },
+  {
+   "area": "CH-04 remaining",
+   "reason": "budget"
+  }
+ ],
+ "charters": [
+  {
+   "id": "CH-01",
+   "status": "done",
+   "remaining": "wizard Back retention, multiple applications list, Reset demo data not clicked"
+  },
+  {
+   "id": "CH-03",
+   "status": "partial",
+   "remaining": "Change number, resend unlocked, OTP expiry, lock persistence, other mobiles, 9-digit/1xxxxxxxxx"
+  },
+  {
+   "id": "CH-04",
+   "status": "partial",
+   "remaining": "PAN, address, employer, years, income thresholds, EMIs, self-employed dependents, DOB cut between 60y1d and 61y0d"
+  }
+ ],
+ "roles_explored": [
+  "Anonymous",
+  "Applicant"
+ ]
+}

@@ -1,0 +1,372 @@
+{
+  "charter_id": "CH-04",
+  "sessions": [
+    {
+      "session": "A1",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:57:54.339Z",
+      "ended_at": "2026-12-04T15:00:57.181Z",
+      "actions": 40,
+      "budget": {
+        "actions": 40,
+        "minutes": 25
+      },
+      "evidence": [
+        "EV-0314",
+        "EV-0318",
+        "EV-0321",
+        "EV-0323",
+        "EV-0336",
+        "EV-0337",
+        "EV-0342",
+        "EV-0346",
+        "EV-0349",
+        "EV-0357",
+        "EV-0358",
+        "EV-0359",
+        "EV-0360",
+        "EV-0364",
+        "EV-0376",
+        "EV-0380",
+        "EV-0384",
+        "EV-0387",
+        "EV-0390",
+        "EV-0393",
+        "EV-0394",
+        "EV-0398",
+        "EV-0399",
+        "EV-0402",
+        "EV-0405",
+        "EV-0407",
+        "EV-0409",
+        "EV-0412",
+        "EV-0414",
+        "EV-0417",
+        "EV-0419",
+        "EV-0423",
+        "EV-0427",
+        "EV-0430",
+        "EV-0433",
+        "EV-0437",
+        "EV-0447",
+        "EV-0450",
+        "EV-0454",
+        "EV-0456"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0456",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0314",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0318",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0321",
+          "command": "act",
+          "target": "textbox \"Full name (as per PAN)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0323",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0336",
+          "command": "act",
+          "target": "textbox \"Full name (as per PAN)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0337",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0342",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0346",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0349",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0357",
+          "command": "act",
+          "target": "textbox \"Full name (as per PAN)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0358",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0359",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0360",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0364",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0376",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0380",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0384",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0387",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0390",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0393",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0394",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0398",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0399",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0402",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0405",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0407",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0409",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0412",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0414",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0417",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0419",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0423",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0427",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0430",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0433",
+          "command": "act",
+          "target": "button \"Back\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0437",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0447",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0450",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0454",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0456",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": {
+            "reason": "budget",
+            "detail": "charter budget of 40 actions used up"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

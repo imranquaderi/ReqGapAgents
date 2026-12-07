@@ -1,0 +1,18 @@
+{
+ "run_id": "RUN-0002",
+ "role": "Applicant",
+ "evidence": [
+  "EV-0323",
+  "EV-0337",
+  "EV-0359",
+  "EV-0380",
+  "EV-0387",
+  "EV-0399",
+  "EV-0412",
+  "EV-0427",
+  "EV-0450"
+ ],
+ "facts": [
+  "dob 21y0d ok, 20y364d rejected; 60y1d ok, 61y0d rejected; name Priya123 accepted"
+ ]
+}

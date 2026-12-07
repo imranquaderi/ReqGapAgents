@@ -1,0 +1,1588 @@
+[
+  {
+    "evidence_id": "EV-0158",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T05:59:10.519Z"
+  },
+  {
+    "evidence_id": "EV-0170",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T05:59:41.577Z"
+  },
+  {
+    "evidence_id": "EV-0185",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:00:27.630Z"
+  },
+  {
+    "evidence_id": "EV-0186",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:01:15.117Z"
+  },
+  {
+    "evidence_id": "EV-0202",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:02:03.957Z"
+  },
+  {
+    "evidence_id": "EV-0205",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:02:56.885Z"
+  },
+  {
+    "evidence_id": "EV-0207",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:03:51.252Z"
+  },
+  {
+    "evidence_id": "EV-0213",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:04:48.681Z"
+  },
+  {
+    "evidence_id": "EV-0215",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:06:32.683Z"
+  },
+  {
+    "evidence_id": "EV-0223",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:07:36.650Z"
+  },
+  {
+    "evidence_id": "EV-0323",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:08:00.466Z"
+  },
+  {
+    "evidence_id": "EV-0216",
+    "runs": 3,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [
+              "Applicants must be between 21 and 60 years old"
+            ],
+            "replayed": []
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [
+              "Applicants must be between 21 and 60 years old"
+            ],
+            "replayed": []
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [
+              "Applicants must be between 21 and 60 years old"
+            ],
+            "replayed": []
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:08:30.978Z"
+  },
+  {
+    "evidence_id": "EV-0359",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:09:03.886Z"
+  },
+  {
+    "evidence_id": "EV-0257",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:09:23.458Z"
+  },
+  {
+    "evidence_id": "EV-0262",
+    "runs": 3,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [],
+            "replayed": [
+              "Applicants must be between 21 and 60 years old"
+            ]
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [],
+            "replayed": [
+              "Applicants must be between 21 and 60 years old"
+            ]
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [],
+            "replayed": [
+              "Applicants must be between 21 and 60 years old"
+            ]
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:09:43.473Z"
+  },
+  {
+    "evidence_id": "EV-0074",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:10:15.695Z"
+  },
+  {
+    "evidence_id": "EV-0043",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:10:42.286Z"
+  },
+  {
+    "evidence_id": "EV-0080",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:11:16.929Z"
+  },
+  {
+    "evidence_id": "EV-0084",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:11:52.845Z"
+  },
+  {
+    "evidence_id": "EV-0125",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:12:24.371Z"
+  },
+  {
+    "evidence_id": "EV-0127",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded identityproof.pdf (2.1 MB)"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded identityproof.pdf (2.1 MB)"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded identityproof.pdf (2.1 MB)"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:13:21.824Z"
+  },
+  {
+    "evidence_id": "EV-0146",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded salaryslip.pdf (2.1 MB)"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded salaryslip.pdf (2.1 MB)"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded salaryslip.pdf (2.1 MB)"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:13:54.600Z"
+  },
+  {
+    "evidence_id": "EV-0113",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:14:40.867Z"
+  },
+  {
+    "evidence_id": "EV-0114",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:15:27.934Z"
+  },
+  {
+    "evidence_id": "EV-0152",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:16:09.352Z"
+  },
+  {
+    "evidence_id": "EV-0024",
+    "status": "replay_error",
+    "reason": "steps contain a redacted secret",
+    "replayed_at": "2026-12-07T06:16:09.371Z"
+  },
+  {
+    "evidence_id": "EV-0027",
+    "status": "replay_error",
+    "reason": "steps contain a redacted secret",
+    "replayed_at": "2026-12-07T06:16:09.390Z"
+  },
+  {
+    "evidence_id": "EV-0054",
+    "runs": 3,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "requests",
+            "recorded": [],
+            "replayed": [
+              "GET /officer.html 200"
+            ]
+          }
+        ]
+      },
+      {
+        "run": 2,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "requests",
+            "recorded": [],
+            "replayed": [
+              "GET /officer.html 200"
+            ]
+          }
+        ]
+      },
+      {
+        "run": 3,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "requests",
+            "recorded": [],
+            "replayed": [
+              "GET /officer.html 200"
+            ]
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:16:37.131Z"
+  },
+  {
+    "evidence_id": "EV-0053",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:17:09.551Z"
+  },
+  {
+    "evidence_id": "EV-0076",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:17:36.956Z"
+  },
+  {
+    "evidence_id": "EV-0097",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:18:03.629Z"
+  },
+  {
+    "evidence_id": "EV-0094",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:18:43.287Z"
+  },
+  {
+    "evidence_id": "EV-0013",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:19:24.035Z"
+  },
+  {
+    "evidence_id": "EV-0208",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:19:57.562Z"
+  },
+  {
+    "evidence_id": "EV-0301",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:20:25.309Z"
+  },
+  {
+    "evidence_id": "EV-0240",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:20:59.509Z"
+  },
+  {
+    "evidence_id": "EV-0269",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:21:28.317Z"
+  },
+  {
+    "evidence_id": "EV-0217",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:21:56.192Z"
+  },
+  {
+    "evidence_id": "EV-0226",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:22:24.812Z"
+  },
+  {
+    "evidence_id": "EV-0684",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:22:39.225Z"
+  },
+  {
+    "evidence_id": "EV-0285",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:23:06.730Z"
+  },
+  {
+    "evidence_id": "EV-0689",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:23:22.007Z"
+  },
+  {
+    "evidence_id": "EV-0338",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:23:50.111Z"
+  },
+  {
+    "evidence_id": "EV-0290",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: row \"31h Rohan Mehta LN-2026-000124 · High risk · Senior ₹8,00,000 48 mo C Under review\""
+      }
+    ],
+    "replayed_at": "2026-12-07T06:24:18.336Z"
+  },
+  {
+    "evidence_id": "EV-0337",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:25:31.417Z"
+  },
+  {
+    "evidence_id": "EV-0089",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:26:08.672Z"
+  },
+  {
+    "evidence_id": "EV-0044",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:26:37.484Z"
+  },
+  {
+    "evidence_id": "EV-0280",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:26:59.188Z"
+  },
+  {
+    "evidence_id": "EV-0194",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:27:22.553Z"
+  }
+]

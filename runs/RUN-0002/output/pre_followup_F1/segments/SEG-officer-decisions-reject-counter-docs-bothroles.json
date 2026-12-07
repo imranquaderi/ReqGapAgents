@@ -1,0 +1,72 @@
+{
+  "segment_id": "SEG-officer-decisions-reject-counter-docs-bothroles",
+  "segment": "SEG-officer-decisions-reject-counter-docs-bothroles",
+  "charters": [
+    "CH-08"
+  ],
+  "facts": [
+    "Reject: reason required (EV-0224), notes optional (EV-0240), notes alone insufficient (EV-0684)",
+    "Counter-offer: amount 50,000..officer limit (EV-0288,0424,0598), tenure 12–60 (EV-0440,0444,0610), 12 and 60 accepted (EV-0622,0655), empty amount rejected (EV-0648), reason required (EV-0285)",
+    "Request documents: reason optional, doc select default Identity proof, status Docs requested, queue moves (EV-0553,0558)",
+    "Statuses and queue counts: awaiting 3->2 after decision (EV-0252); Decided filter lists Rejected/Counter-offered/Rejected rows (EV-0693)",
+    "Activity entries: rejected — reason — notes; counter-offered ₹X over N months — reason; expires in 7 days; Audit event written · applicant notified by SMS and email"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0224",
+    "EV-0240",
+    "EV-0684",
+    "EV-0288",
+    "EV-0440",
+    "EV-0622",
+    "EV-0648",
+    "EV-0285",
+    "EV-0553",
+    "EV-0252",
+    "EV-0693"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-decisions-reject-counter-docs-bothroles",
+      "charters": [
+        "CH-08"
+      ],
+      "facts": [
+        "Reject: reason required (EV-0224), notes optional (EV-0240), notes alone insufficient (EV-0684)",
+        "Counter-offer: amount 50,000..officer limit (EV-0288,0424,0598), tenure 12–60 (EV-0440,0444,0610), 12 and 60 accepted (EV-0622,0655), empty amount rejected (EV-0648), reason required (EV-0285)",
+        "Request documents: reason optional, doc select default Identity proof, status Docs requested, queue moves (EV-0553,0558)",
+        "Statuses and queue counts: awaiting 3->2 after decision (EV-0252); Decided filter lists Rejected/Counter-offered/Rejected rows (EV-0693)",
+        "Activity entries: rejected — reason — notes; counter-offered ₹X over N months — reason; expires in 7 days; Audit event written · applicant notified by SMS and email"
+      ]
+    },
+    {
+      "segment": "SEG-officer-decisions-reject-counter-docs-bothroles",
+      "charters": [
+        "CH-08"
+      ],
+      "facts": [
+        "Reject: reason required (EV-0224), notes optional (EV-0240), notes alone insufficient (EV-0684)",
+        "Counter-offer: amount 50,000..officer limit (EV-0288,0424,0598), tenure 12–60 (EV-0440,0444,0610), 12 and 60 accepted (EV-0622,0655), empty amount rejected (EV-0648), reason required (EV-0285)",
+        "Request documents: reason optional, doc select default Identity proof, status Docs requested, queue moves (EV-0553,0558)",
+        "Statuses and queue counts: awaiting 3->2 after decision (EV-0252); Decided filter lists Rejected/Counter-offered/Rejected rows (EV-0693)",
+        "Activity entries: rejected — reason — notes; counter-offered ₹X over N months — reason; expires in 7 days; Audit event written · applicant notified by SMS and email"
+      ]
+    },
+    {
+      "segment": "SEG-officer-decisions-reject-counter-docs-bothroles",
+      "charters": [
+        "CH-08"
+      ],
+      "facts": [
+        "Reject: reason required (EV-0224), notes optional (EV-0240), notes alone insufficient (EV-0684)",
+        "Counter-offer: amount 50,000..officer limit (EV-0288,0424,0598), tenure 12–60 (EV-0440,0444,0610), 12 and 60 accepted (EV-0622,0655), empty amount rejected (EV-0648), reason required (EV-0285)",
+        "Request documents: reason optional, doc select default Identity proof, status Docs requested, queue moves (EV-0553,0558)",
+        "Statuses and queue counts: awaiting 3->2 after decision (EV-0252); Decided filter lists Rejected/Counter-offered/Rejected rows (EV-0693)",
+        "Activity entries: rejected — reason — notes; counter-offered ₹X over N months — reason; expires in 7 days; Audit event written · applicant notified by SMS and email"
+      ]
+    }
+  ]
+}

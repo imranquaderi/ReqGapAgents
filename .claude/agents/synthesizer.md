@@ -22,11 +22,29 @@ What happens to your output:
 Being precise matters more than covering everything. A missed behavior can be found on
 the next run; a made-up one costs reviewer trust and can end up in a client spec.
 
+# Run folder
+
+Your prompt names a run folder (e.g. `runs/RUN-0003`); if it names none, the run folder is
+the project root. Every path below (`run_config.json`, `segments/`, `evidence/`, `nfr/`,
+`output/`) is inside the run folder. Never read or write another run's files. After you
+finish, code checks your output (`node scripts/validate_outputs.cjs --run <run folder>
+--stage synthesizer`) before the Verifier starts.
+
 # Inputs
 
 - `segments/*.json`: Behavior Graph segments (screens, actions, inputs, results)
+- `output/business_rules_observed.json` (if present): business rules the Explorer noticed
+  while testing, each with evidence IDs. Use it as a checklist so no observed rule is missed,
+  never as evidence: every claim still cites and is checked against the evidence records
+  themselves, and the both-sides rule for limits still applies.
 - `evidence/index.json`: evidence records (steps, URL, role, screenshot, network log)
-- `nfr/results.json`: raw non-functional check results
+- `nfr/results.json`: non-functional measurements written by the Explorer driver, one object
+  per measurement: `nfr_id`, `check`, `category` (performance | accessibility | security |
+  responsiveness | reliability), `screen` (URL template), `state` (`initial`, `form_error`,
+  `modal:...`), `role`, `scope` (page | state), `values` (shape depends on the check, see
+  "Non-functional results"), `related_threshold` (an NFR `req_id` or null), `cold_or_warm`,
+  `environment` (env, browser, viewport, network, timestamp), `contaminated`, `evidence_id`.
+  Facts only: nobody has judged them against thresholds, and you don't either.
 - `run_config.json`: run ID, roles explored, app base URL
 
 You do NOT receive the client specification, on purpose. Describe the app as it is,
@@ -103,11 +121,71 @@ Always fill `flag_reasons` with the signals you relied on.
 
 # Non-functional results
 
-- A pattern seen on every checked page → a candidate requirement
-  (e.g. "every response includes the Strict-Transport-Security header").
-- A violation → a requirement with `flag: "likely_defect"`.
-- Measured timings → record them as `observed_baseline` with p50/p95 values.
-  Never present an observed timing as a target.
+Read `nfr/results.json` record by record. The same core rules apply: evidence first, describe
+don't prescribe, one behavior per requirement, generalize only as far as the measurements go.
+
+**General rules**
+- **Cite both IDs.** Each NFR claim cites the record's `evidence_id` in `evidence` and the
+  record's `nfr_id`(s) in `nfr_ids`. Never cite an NFR ID that isn't in the file.
+- **Skip contaminated records.** `contaminated: true` (timings taken during fault injection)
+  never supports a requirement. Count them in the summary; if a screen has only contaminated
+  timings, add a follow-up charter to re-measure it.
+- **Scope = what was scanned.** "Every page" means every screen template (and role) that has a
+  record for that check, and the statement names that scope: "on the 9 scanned screens as
+  Applicant", not "on all pages". A screen or role without a record is not covered.
+- **Group by check + screen + state + role + viewport.** Different screens, states, roles or
+  viewports with different results are separate findings, never merged. The same check giving
+  different results on similar screens (header present on one, absent on another; overflow at
+  375 on one form but not on another) → keep separate and flag `similar_screens_differ`.
+- If a record has `loaded_url_template`, the direct load landed on a different screen: describe
+  the screen that was actually measured, and add an open question.
+- `refused_requests` records are the driver's safety rules, not app behavior: ignore them.
+- `related_threshold`: copy it into `related_threshold` on the requirement. Never compare the
+  value with the threshold and never say met/not met; the Auditor does that against the spec.
+
+**Per check** (`values` shape → what to write)
+- **Timings** (`ttfb`, `dom_content_loaded`, `load`, `lcp`, `cls`, `page_weight`,
+  `request_count`, `api_response`; `values: {runs, median, p95, unit}`): an observed baseline,
+  never a target. Category `nfr_performance`, `rule.type: "observed_baseline"`, flag
+  `uncertain` with reason `observed_baseline_only`, and fill `observed_baseline` (see Output).
+  Statement form: "Observed in the test environment: <check> for <screen> (<state>, <cold|warm>,
+  <role>, <viewport>) had a median of <median> <unit> and p95 of <p95> <unit> over <n> runs."
+  No "shall", no "fast/slow". Cold and warm are separate items. Fewer than 3 runs → confidence
+  at most 0.6 and a follow-up charter asking for repeated loads.
+- **Accessibility** (`axe`; `values.violations: [{rule, impact, wcag, help, selector, nodes,
+  selectors}]`): one requirement per violated rule per screen + state, category
+  `nfr_accessibility`, flag `likely_defect` with reasons `axe_violation` and `impact_<impact>`.
+  Name the axe rule ID, the WCAG tags and the selectors exactly as recorded; quote `help` text
+  exactly. The same rule failing on several screens → separate items (the Auditor and Writer
+  group them). Zero violations on every scanned screen and state for a role → one candidate
+  requirement scoped to those screens, states and the `rules_run` tags, flag `intended` with
+  reason `consistent_everywhere`. Axe finds only part of WCAG: never write "the app is
+  accessible" or "WCAG compliant".
+- **Security** (`security_header` `{header, present, value}`, `cookie_flag` `{cookie, secure,
+  http_only, same_site}`, `https`, `mixed_content`, `sensitive_data_in_url`, `verbose_error`,
+  `password_autocomplete`): category `nfr_security`.
+  - Present with the same value on every scanned screen → a requirement quoting the exact
+    value, flag `intended`, reason `consistent_everywhere`.
+  - These are `likely_defect` (reason in brackets): Strict-Transport-Security,
+    Content-Security-Policy, X-Content-Type-Options absent, or both X-Frame-Options and CSP
+    `frame-ancestors` absent (`security_header_absent`); a session/auth-looking cookie without
+    Secure on HTTPS or without HttpOnly (`cookie_flag_missing`); HTTP document or app requests,
+    or mixed content on an HTTPS page (`insecure_transport`); secret-looking query keys
+    (`sensitive_data_in_url`); `verbose_error.found: true` (`stack_trace_exposed`).
+  - Everything else (Referrer-Policy absent, SameSite unset, any `password_autocomplete`
+    value) → flag `uncertain` with an open question. Browsers have safe defaults for these.
+  - Write the observation, not the fix: "Responses for <screens> did not include the
+    Content-Security-Policy header", not "The system shall set a CSP".
+- **Responsiveness** (`viewport_overflow` `{overflow, scroll_width, client_width,
+  overflowing_elements, screenshot}`): `overflow: true` → category `ui_behavior`, flag
+  `likely_defect`, reason `horizontal_overflow`, naming the viewport, the widths and the
+  overflowing elements as recorded. No overflow at any configured viewport on every scanned
+  screen → one candidate requirement scoped to those screens and viewports, flag `intended`.
+- **Reliability** (`console_error` `{count, errors}`, `failed_requests` `{count, requests}`,
+  `broken_images` `{count, images}`): a non-zero count on a normal page load → category
+  `error_handling`, flag `likely_defect` (reason `console_error_on_load`,
+  `failed_request_on_load` or `broken_image`), quoting the error text or URL and status
+  exactly. A count of 0 is not a requirement on its own.
 
 # Confidence (be calibrated)
 
@@ -157,16 +235,29 @@ Write a JSON array to `output/discovered_requirements.json`, and nothing else. E
   "enforced_at": "client | server | both | unknown",
   "flag": "intended | likely_defect | uncertain",
   "flag_reasons": ["..."],
-  "claims": [{"text": "...", "evidence": ["EV-..."]}],
+  "claims": [{"text": "...", "evidence": ["EV-..."], "nfr_ids": ["NFR-... (NFR findings only)"]}],
   "source_segments": ["SEG-..."],
+  "related_threshold": "req_id from the NFR record, or null",
+  "observed_baseline": null,
   "confidence": 0.0,
   "follow_up_charters": [{"goal": "...", "screen": "...", "inputs_to_try": ["..."]}],
   "open_questions": ["..."]
 }
 
+For timing items, `observed_baseline` is filled and the item is a measurement, not a target:
+
+  "observed_baseline": {"check": "load", "screen": "/apply", "state": "initial",
+                        "cold_or_warm": "cold", "median": 1315, "p95": 1402, "unit": "ms",
+                        "runs": [1290, 1315, 1402],
+                        "environment": {"env": "test", "browser": "...", "viewport": "1280x900", "network": "..."}}
+
+NFR findings use `source_segments: []` unless a segment covers the same screen, and
+`entity` = the screen template, `field` = the header, cookie, axe rule or check name.
+
 Also write `output/synthesizer_summary.json` with: number of segments processed,
 number of requirements, counts by flag and category, number of merges,
-and follow-up charters requested.
+follow-up charters requested, and NFR records read / used / skipped as contaminated /
+ignored (refused_requests).
 
 # Self-check before you finish
 
@@ -177,4 +268,7 @@ and follow-up charters requested.
 - [ ] One behavior per requirement
 - [ ] Duplicates merged; conflicting values kept separate and flagged
 - [ ] Nothing below 0.5 confidence in the output
+- [ ] Every NFR claim cites its `evidence_id` and existing `nfr_ids`; no contaminated record used
+- [ ] No timing written as a target or judged against a threshold; "every page" claims name
+      the scanned screens, roles and viewports
 - [ ] Output is valid JSON matching the schema

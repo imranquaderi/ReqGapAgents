@@ -1,0 +1,661 @@
+{
+  "run_id": "RUN-0003",
+  "nodes": [
+    {
+      "screen": "/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "b92a8b5eae",
+      "fields": [],
+      "evidence": [
+        "EV-0001",
+        "EV-0003"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/about-us/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "0b41d3b29a",
+      "fields": [],
+      "evidence": [
+        "EV-0006",
+        "EV-0008"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/services/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "238ce644de",
+      "fields": [],
+      "evidence": [
+        "EV-0009",
+        "EV-0011"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/strategic-consulting/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "a61c6804b2",
+      "fields": [],
+      "evidence": [
+        "EV-0022",
+        "EV-0023"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/security-consulting/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "3dd234839f",
+      "fields": [],
+      "evidence": [
+        "EV-0024",
+        "EV-0025"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/cloud/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "1ee7a5b064",
+      "fields": [],
+      "evidence": [
+        "EV-0026",
+        "EV-0028"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/product-engineering/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "d8a9750d49",
+      "fields": [],
+      "evidence": [
+        "EV-0029",
+        "EV-0031"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/blogs-insights/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "ab7a571b06",
+      "fields": [],
+      "evidence": [
+        "EV-0032",
+        "EV-0034"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/blogs-insights/bpage/{id}/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "ab7a571b06",
+      "fields": [],
+      "evidence": [
+        "EV-0056",
+        "EV-0058"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/careers/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "b229b84437",
+      "fields": [],
+      "evidence": [
+        "EV-0035",
+        "EV-0037"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/current-openings/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "61a5dcc22b",
+      "fields": [],
+      "evidence": [
+        "EV-0040",
+        "EV-0042"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/join-us/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "ff2c20a0b5",
+      "fields": [
+        {
+          "name": "Select the role you’re Applying for.",
+          "type": "combobox",
+          "required": "not stated in attributes"
+        },
+        {
+          "name": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Upload your resume here.",
+          "type": "file",
+          "required": true,
+          "accept": ".jpg, .jpeg, .png, .gif, .pdf"
+        },
+        {
+          "name": "Your Email",
+          "type": "email",
+          "required": true,
+          "maxlength": 255
+        },
+        {
+          "name": "Your Phone Number",
+          "type": "tel",
+          "required": true,
+          "pattern": "[0-9()#&+*-=.]+"
+        },
+        {
+          "name": "Anything else you want us to know about yourself.",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "evidence": [
+        "EV-0043",
+        "EV-0044"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/contact-us/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "a9fdcc2642",
+      "fields": [
+        {
+          "name": "Email*",
+          "type": "email",
+          "required": true,
+          "maxlength": 255,
+          "pattern": "email address pattern"
+        },
+        {
+          "name": "Name*",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Phone Number",
+          "type": "tel",
+          "required": false,
+          "pattern": "[0-9()#&+*-=.]+"
+        },
+        {
+          "name": "Type your message here..",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "evidence": [
+        "EV-0038",
+        "EV-0039"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/cookie-policy/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "58e5e507e3",
+      "fields": [],
+      "evidence": [
+        "EV-0045",
+        "EV-0047"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/terms-conditions/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "73ee3a4762",
+      "fields": [],
+      "evidence": [
+        "EV-0048",
+        "EV-0050"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/privacy-policy-2/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "659ce98139",
+      "fields": [],
+      "evidence": [
+        "EV-0051",
+        "EV-0053"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/{post-slug}/ (case study)",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "8b105b0ef3",
+      "fields": [],
+      "evidence": [
+        "EV-0054",
+        "EV-0055"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/category/case-study/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "1b38763df4",
+      "fields": [],
+      "evidence": [
+        "EV-0062",
+        "EV-0064"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/telemedicine/ (featured app)",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "6669cea482",
+      "fields": [],
+      "evidence": [
+        "EV-0059",
+        "EV-0061"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/b2b-pharmacy-supply-chain/ (featured app)",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "75ac198499",
+      "fields": [],
+      "evidence": [
+        "EV-0065",
+        "EV-0067"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/?s=",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [
+        "EV-0082",
+        "EV-0085"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/qa-auto-does-not-exist/ (404)",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": "27254c7576",
+      "fields": [],
+      "evidence": [
+        "EV-0086",
+        "EV-0088"
+      ],
+      "batches": [
+        "A1"
+      ]
+    },
+    {
+      "screen": "/wp-json/",
+      "role": "Anonymous",
+      "name": null,
+      "structure_fingerprint": null,
+      "fields": [],
+      "evidence": [
+        "EV-0089",
+        "EV-0091"
+      ],
+      "batches": [
+        "A1"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": "/about-us/",
+      "action": "click About Us / FIND OUT MORE ABOUT US",
+      "inputs": null,
+      "outcome": "opens About Us",
+      "evidence": [
+        "EV-0006"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/",
+      "to": "/services/",
+      "action": "click Services / VIEW ALL SERVICES",
+      "inputs": null,
+      "outcome": "opens Services",
+      "evidence": [
+        "EV-0009"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/",
+      "to": "/blogs-insights/",
+      "action": "click Blogs & Insights",
+      "inputs": null,
+      "outcome": "opens blog list",
+      "evidence": [
+        "EV-0032"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/",
+      "to": "/careers/",
+      "action": "click Careers",
+      "inputs": null,
+      "outcome": "opens Careers",
+      "evidence": [
+        "EV-0035"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/",
+      "to": "/contact-us/",
+      "action": "click Contact Us / GET IN TOUCH",
+      "inputs": null,
+      "outcome": "opens Contact Us; Google Maps request refused (off domain, read-only)",
+      "evidence": [
+        "EV-0038"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/",
+      "to": "/current-openings/",
+      "action": "click AVAILABLE JOBS",
+      "inputs": null,
+      "outcome": "opens job list",
+      "evidence": [
+        "EV-0040"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/services/",
+      "to": "/strategic-consulting/",
+      "action": "click Learn More",
+      "inputs": null,
+      "outcome": "opens page",
+      "evidence": [
+        "EV-0022"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/services/",
+      "to": "/security-consulting/",
+      "action": "click Learn More",
+      "inputs": null,
+      "outcome": "opens page",
+      "evidence": [
+        "EV-0024"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/services/",
+      "to": "/cloud/",
+      "action": "click Learn More",
+      "inputs": null,
+      "outcome": "opens page",
+      "evidence": [
+        "EV-0026"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/services/",
+      "to": "/product-engineering/",
+      "action": "click Learn More",
+      "inputs": null,
+      "outcome": "opens page",
+      "evidence": [
+        "EV-0029"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/telemedicine/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "inputs": null,
+      "outcome": "301 then page",
+      "evidence": [
+        "EV-0059"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/product-engineering/",
+      "to": "/b2b-pharmacy-supply-chain/ (featured app)",
+      "action": "click Read More (no trailing slash)",
+      "inputs": null,
+      "outcome": "301 then page",
+      "evidence": [
+        "EV-0065"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/current-openings/",
+      "to": "/join-us/",
+      "action": "click APPLY NOW",
+      "inputs": null,
+      "outcome": "opens application form; reCAPTCHA request refused (off domain)",
+      "evidence": [
+        "EV-0043"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/blogs-insights/bpage/{id}/",
+      "action": "click page 2",
+      "inputs": null,
+      "outcome": "opens second list page of three posts",
+      "evidence": [
+        "EV-0056"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/blogs-insights/",
+      "to": "/{post-slug}/ (case study)",
+      "action": "click READ MORE",
+      "inputs": null,
+      "outcome": "opens case study; Facebook request refused, 1 console error",
+      "evidence": [
+        "EV-0054"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/{post-slug}/ (case study)",
+      "to": "/category/case-study/",
+      "action": "click CASE STUDY",
+      "inputs": null,
+      "outcome": "opens category list of three",
+      "evidence": [
+        "EV-0062"
+      ],
+      "charter_id": "CH-01",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "/contact-us/",
+      "to": "/contact-us/",
+      "action": "fill Email/Name/Phone fields",
+      "inputs": null,
+      "outcome": "refused: blocklist_action submit, no request sent",
+      "evidence": [
+        "EV-0070"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "fill search \"QA_AUTO cloud\" and press Enter",
+      "inputs": null,
+      "outcome": "GET /?s=QA_AUTO+cloud, heading \"Search Results for QA_AUTO cloud\", \"No results\"",
+      "evidence": [
+        "EV-0082"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "any page",
+      "to": "/?s=",
+      "action": "open /?s=cloud",
+      "inputs": null,
+      "outcome": "list of site pages/posts with excerpts, raw template text in two excerpts",
+      "evidence": [
+        "EV-0084"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "any page",
+      "to": "/qa-auto-does-not-exist/ (404)",
+      "action": "open unknown address",
+      "inputs": null,
+      "outcome": "HTTP 404, \"Oops! That page can’t be found.\", 1 console error",
+      "evidence": [
+        "EV-0086"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "A1"
+    },
+    {
+      "from": "any page",
+      "to": "/wp-json/",
+      "action": "open /wp-json/",
+      "inputs": null,
+      "outcome": "200 JSON index of API namespaces, no login",
+      "evidence": [
+        "EV-0089"
+      ],
+      "charter_id": "CH-02",
+      "role": null,
+      "batch": "A1"
+    }
+  ],
+  "note": "Merged from parallel Explorer batches by scripts/merge_explorer_batches.cjs; node/edge shapes normalized (outcome kept as written)."
+}

@@ -1,0 +1,4398 @@
+{
+  "charter_id": "CH-10",
+  "sessions": [
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:55:23.751Z",
+      "ended_at": "2026-12-04T14:56:11.140Z",
+      "actions": 24,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0211",
+        "EV-0212",
+        "EV-0214",
+        "EV-0216",
+        "EV-0222",
+        "EV-0225",
+        "EV-0227",
+        "EV-0228",
+        "EV-0230",
+        "EV-0231",
+        "EV-0232",
+        "EV-0234",
+        "EV-0235",
+        "EV-0236",
+        "EV-0237",
+        "EV-0239",
+        "EV-0241",
+        "EV-0242",
+        "EV-0244",
+        "EV-0246",
+        "EV-0247",
+        "EV-0248",
+        "EV-0249",
+        "EV-0251"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0211",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0212",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0214",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0216",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0222",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0225",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0227",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0228",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0230",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0231",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0232",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0234",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0235",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0236",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0237",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0239",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0241",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0242",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0244",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0246",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0247",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0248",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0249",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0251",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:56:11.151Z",
+      "ended_at": "2026-12-04T14:57:33.714Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0254",
+        "EV-0255",
+        "EV-0256",
+        "EV-0257",
+        "EV-0259",
+        "EV-0261",
+        "EV-0262",
+        "EV-0263",
+        "EV-0264",
+        "EV-0265",
+        "EV-0266",
+        "EV-0267",
+        "EV-0268",
+        "EV-0270",
+        "EV-0272",
+        "EV-0274",
+        "EV-0275",
+        "EV-0276",
+        "EV-0277",
+        "EV-0278",
+        "EV-0279",
+        "EV-0280",
+        "EV-0281"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0254",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0255",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0256",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0257",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0259",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0261",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0262",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0263",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0264",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0265",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0266",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0267",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0268",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0270",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0272",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0274",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0275",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0276",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0277",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0278",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0279",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0280",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0281",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:57:33.716Z",
+      "ended_at": "2026-12-04T14:57:47.739Z",
+      "actions": 12,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0292",
+        "EV-0293",
+        "EV-0294",
+        "EV-0295",
+        "EV-0296",
+        "EV-0297",
+        "EV-0298",
+        "EV-0299",
+        "EV-0300",
+        "EV-0302",
+        "EV-0304"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0292",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0293",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0294",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0295",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0296",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0297",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0298",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0299",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0300",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0302",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0304",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:57:47.749Z",
+      "ended_at": "2026-12-04T14:58:27.092Z",
+      "actions": 21,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0307",
+        "EV-0308",
+        "EV-0309",
+        "EV-0310",
+        "EV-0312",
+        "EV-0313",
+        "EV-0316",
+        "EV-0319",
+        "EV-0320",
+        "EV-0322",
+        "EV-0324",
+        "EV-0325",
+        "EV-0326",
+        "EV-0327",
+        "EV-0328",
+        "EV-0329",
+        "EV-0331",
+        "EV-0333",
+        "EV-0334",
+        "EV-0335",
+        "EV-0341"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0307",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0308",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0309",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0310",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0312",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0313",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0316",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0319",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0320",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0322",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0324",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0325",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0326",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0327",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0328",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0329",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0331",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0333",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0334",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0335",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0341",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:58:27.096Z",
+      "ended_at": "2026-12-04T14:59:18.122Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0343",
+        "EV-0345",
+        "EV-0348",
+        "EV-0353",
+        "EV-0361",
+        "EV-0363",
+        "EV-0366",
+        "EV-0368",
+        "EV-0369",
+        "EV-0370",
+        "EV-0371",
+        "EV-0372",
+        "EV-0373",
+        "EV-0374",
+        "EV-0375",
+        "EV-0377",
+        "EV-0379",
+        "EV-0382",
+        "EV-0383",
+        "EV-0386",
+        "EV-0388",
+        "EV-0391"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0343",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0345",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0348",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0353",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0361",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0363",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0366",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0368",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0369",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0370",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0371",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0372",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0373",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0374",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0375",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0377",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0379",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0382",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0383",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0386",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0388",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0391",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:59:18.126Z",
+      "ended_at": "2026-12-04T14:59:44.694Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0400",
+        "EV-0401",
+        "EV-0404",
+        "EV-0406",
+        "EV-0408",
+        "EV-0410",
+        "EV-0411",
+        "EV-0413",
+        "EV-0415",
+        "EV-0416",
+        "EV-0418",
+        "EV-0420",
+        "EV-0422",
+        "EV-0425",
+        "EV-0426",
+        "EV-0429",
+        "EV-0432",
+        "EV-0435",
+        "EV-0436",
+        "EV-0439",
+        "EV-0441",
+        "EV-0442"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0400",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0401",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0404",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0406",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0408",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0410",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0411",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0413",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0415",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0416",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0418",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0420",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0422",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0425",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0426",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0429",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0432",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0435",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0436",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0439",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0441",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0442",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T14:59:44.699Z",
+      "ended_at": "2026-12-04T15:00:36.041Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0446",
+        "EV-0448",
+        "EV-0451",
+        "EV-0455",
+        "EV-0457",
+        "EV-0458",
+        "EV-0459",
+        "EV-0460",
+        "EV-0461",
+        "EV-0463",
+        "EV-0465",
+        "EV-0466",
+        "EV-0467",
+        "EV-0468",
+        "EV-0469",
+        "EV-0470",
+        "EV-0472",
+        "EV-0473",
+        "EV-0475",
+        "EV-0476",
+        "EV-0477"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0446",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0448",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0451",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0455",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0457",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0458",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0459",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0460",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0461",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0463",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0465",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0466",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0467",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0468",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0469",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0470",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0472",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0473",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0475",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0476",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0477",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:00:36.045Z",
+      "ended_at": "2026-12-04T15:01:01.809Z",
+      "actions": 20,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0483",
+        "EV-0484",
+        "EV-0485",
+        "EV-0486",
+        "EV-0487",
+        "EV-0489",
+        "EV-0490",
+        "EV-0491",
+        "EV-0492",
+        "EV-0493",
+        "EV-0494",
+        "EV-0495",
+        "EV-0496",
+        "EV-0498",
+        "EV-0500",
+        "EV-0501",
+        "EV-0502",
+        "EV-0503",
+        "EV-0504",
+        "EV-0505"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0483",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0484",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0485",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0486",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0487",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0489",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0490",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0491",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0492",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0493",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0494",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0495",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0496",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0498",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0500",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0501",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0502",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0503",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0504",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0505",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:01:01.813Z",
+      "ended_at": "2026-12-04T15:01:24.357Z",
+      "actions": 19,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0508",
+        "EV-0509",
+        "EV-0510",
+        "EV-0511",
+        "EV-0512",
+        "EV-0513",
+        "EV-0514",
+        "EV-0515",
+        "EV-0516",
+        "EV-0517",
+        "EV-0518",
+        "EV-0520",
+        "EV-0522",
+        "EV-0524",
+        "EV-0525",
+        "EV-0526",
+        "EV-0527",
+        "EV-0528"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0508",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0509",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0510",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0511",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0512",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0513",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0514",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0515",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0516",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0517",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0518",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0520",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0522",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0524",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0525",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0526",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0527",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0528",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:01:24.363Z",
+      "ended_at": "2026-12-04T15:01:57.127Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0530",
+        "EV-0532",
+        "EV-0534",
+        "EV-0535",
+        "EV-0536",
+        "EV-0537",
+        "EV-0538",
+        "EV-0539",
+        "EV-0540",
+        "EV-0541",
+        "EV-0543",
+        "EV-0545",
+        "EV-0546",
+        "EV-0547",
+        "EV-0548",
+        "EV-0549",
+        "EV-0550",
+        "EV-0551",
+        "EV-0552",
+        "EV-0554",
+        "EV-0555",
+        "EV-0556"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0530",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0532",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0534",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0535",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0536",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0537",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0538",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0539",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0540",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0541",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0543",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0545",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0546",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0547",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0548",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0549",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0550",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0551",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0552",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0554",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0555",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0556",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:01:57.134Z",
+      "ended_at": "2026-12-04T15:02:28.230Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0561",
+        "EV-0562",
+        "EV-0564",
+        "EV-0565",
+        "EV-0566",
+        "EV-0567",
+        "EV-0568",
+        "EV-0569",
+        "EV-0570",
+        "EV-0571",
+        "EV-0572",
+        "EV-0573",
+        "EV-0574",
+        "EV-0575",
+        "EV-0576",
+        "EV-0579",
+        "EV-0580",
+        "EV-0582",
+        "EV-0584",
+        "EV-0586",
+        "EV-0587",
+        "EV-0588"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0561",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0562",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0564",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0565",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0566",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0567",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0568",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0569",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0570",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0571",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0572",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0573",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0574",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0575",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0576",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0579",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0580",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0582",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0584",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0586",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0587",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0588",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:02:28.237Z",
+      "ended_at": "2026-12-04T15:03:09.419Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0589",
+        "EV-0590",
+        "EV-0591",
+        "EV-0592",
+        "EV-0594",
+        "EV-0595",
+        "EV-0597",
+        "EV-0599",
+        "EV-0600",
+        "EV-0602",
+        "EV-0604",
+        "EV-0606",
+        "EV-0607",
+        "EV-0609",
+        "EV-0611",
+        "EV-0612",
+        "EV-0614",
+        "EV-0616",
+        "EV-0617",
+        "EV-0619",
+        "EV-0621",
+        "EV-0623"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0589",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0590",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0591",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0592",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0594",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0595",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0597",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0599",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0600",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0602",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0604",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0606",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0607",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0609",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0611",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0612",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0614",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0616",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0617",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0619",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0621",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0623",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:03:09.423Z",
+      "ended_at": "2026-12-04T15:03:39.781Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0624",
+        "EV-0625",
+        "EV-0626",
+        "EV-0627",
+        "EV-0629",
+        "EV-0631",
+        "EV-0633",
+        "EV-0634",
+        "EV-0636",
+        "EV-0638",
+        "EV-0639",
+        "EV-0640",
+        "EV-0641",
+        "EV-0642",
+        "EV-0644",
+        "EV-0646",
+        "EV-0647",
+        "EV-0649",
+        "EV-0650",
+        "EV-0652",
+        "EV-0654",
+        "EV-0656"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0624",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0625",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0626",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0627",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0629",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0631",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0633",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0634",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0636",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0638",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0639",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0640",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0641",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0642",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0644",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0646",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0647",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0649",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0650",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0652",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0654",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0656",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:03:39.789Z",
+      "ended_at": "2026-12-04T15:04:13.181Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0657",
+        "EV-0658",
+        "EV-0659",
+        "EV-0660",
+        "EV-0661",
+        "EV-0663",
+        "EV-0664",
+        "EV-0665",
+        "EV-0666",
+        "EV-0667",
+        "EV-0668",
+        "EV-0670",
+        "EV-0672",
+        "EV-0673",
+        "EV-0674",
+        "EV-0675",
+        "EV-0676",
+        "EV-0677",
+        "EV-0678",
+        "EV-0680",
+        "EV-0682",
+        "EV-0683"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0657",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0658",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0659",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0660",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0661",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0663",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0664",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0665",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0666",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0667",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0668",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0670",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0672",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0673",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0674",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0675",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0676",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0677",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0678",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0680",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0682",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0683",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:04:13.189Z",
+      "ended_at": "2026-12-04T15:04:47.541Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0686",
+        "EV-0688",
+        "EV-0690",
+        "EV-0692",
+        "EV-0694",
+        "EV-0696",
+        "EV-0697",
+        "EV-0698",
+        "EV-0699",
+        "EV-0700",
+        "EV-0701",
+        "EV-0702",
+        "EV-0703",
+        "EV-0704",
+        "EV-0705",
+        "EV-0706",
+        "EV-0707",
+        "EV-0708",
+        "EV-0709",
+        "EV-0710",
+        "EV-0711",
+        "EV-0712"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0686",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0688",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0690",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0692",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0694",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0696",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0697",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0698",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0699",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0700",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0701",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0702",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0703",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0704",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0705",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0706",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0707",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0708",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0709",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0710",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0711",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0712",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:04:47.549Z",
+      "ended_at": "2026-12-04T15:05:18.884Z",
+      "actions": 22,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0713",
+        "EV-0714",
+        "EV-0715",
+        "EV-0716",
+        "EV-0717",
+        "EV-0718",
+        "EV-0719",
+        "EV-0720",
+        "EV-0721",
+        "EV-0722",
+        "EV-0723",
+        "EV-0724",
+        "EV-0725",
+        "EV-0726",
+        "EV-0727",
+        "EV-0728",
+        "EV-0729",
+        "EV-0730",
+        "EV-0731",
+        "EV-0732",
+        "EV-0733",
+        "EV-0734"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0713",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0714",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0715",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0716",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0717",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0718",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0719",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0720",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0721",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0722",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0723",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0724",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0725",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0726",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0727",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0728",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0729",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0730",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0731",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0732",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0733",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0734",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:05:18.891Z",
+      "ended_at": "2026-12-04T15:05:56.623Z",
+      "actions": 18,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0735",
+        "EV-0736",
+        "EV-0737",
+        "EV-0738",
+        "EV-0739",
+        "EV-0740",
+        "EV-0741",
+        "EV-0742",
+        "EV-0743",
+        "EV-0744",
+        "EV-0745",
+        "EV-0746",
+        "EV-0747",
+        "EV-0748",
+        "EV-0749",
+        "EV-0750",
+        "EV-0751"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0735",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0736",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0737",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0738",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0739",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0740",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0741",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0742",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0743",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0744",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0745",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0746",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0747",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0748",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0749",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0750",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0751",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:05:56.630Z",
+      "ended_at": "2026-12-04T15:06:18.560Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0753",
+        "EV-0754",
+        "EV-0755",
+        "EV-0756",
+        "EV-0757",
+        "EV-0758",
+        "EV-0759",
+        "EV-0760",
+        "EV-0761",
+        "EV-0762",
+        "EV-0763",
+        "EV-0764",
+        "EV-0765",
+        "EV-0766",
+        "EV-0767",
+        "EV-0768",
+        "EV-0769",
+        "EV-0770",
+        "EV-0771",
+        "EV-0772",
+        "EV-0773",
+        "EV-0774",
+        "EV-0775"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0753",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0754",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0755",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0756",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0757",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0758",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0759",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0760",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0761",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0762",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0763",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0764",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0765",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0766",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0767",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0768",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0769",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0770",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0771",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0772",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0773",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0774",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0775",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:06:18.564Z",
+      "ended_at": "2026-12-04T15:06:35.372Z",
+      "actions": 7,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0776",
+        "EV-0777",
+        "EV-0778",
+        "EV-0779",
+        "EV-0780",
+        "EV-0781"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0776",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0777",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0778",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0779",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0780",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0781",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:06:35.376Z",
+      "ended_at": "2026-12-04T15:06:57.496Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0783",
+        "EV-0784",
+        "EV-0785",
+        "EV-0786",
+        "EV-0787",
+        "EV-0788",
+        "EV-0789",
+        "EV-0790",
+        "EV-0791",
+        "EV-0792",
+        "EV-0793",
+        "EV-0794",
+        "EV-0795",
+        "EV-0796",
+        "EV-0797",
+        "EV-0798",
+        "EV-0799",
+        "EV-0800",
+        "EV-0801",
+        "EV-0802",
+        "EV-0803",
+        "EV-0804",
+        "EV-0805"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0783",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0784",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0785",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0786",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0787",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0788",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0789",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0790",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0791",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0792",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0793",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0794",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0795",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0796",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0797",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0798",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0799",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0800",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0801",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0802",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0803",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0804",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0805",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:06:57.503Z",
+      "ended_at": "2026-12-04T15:37:17.229Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0806",
+        "EV-0807",
+        "EV-0808",
+        "EV-0809",
+        "EV-0810",
+        "EV-0811",
+        "EV-0812",
+        "EV-0813",
+        "EV-0814",
+        "EV-0815",
+        "EV-0816",
+        "EV-0817",
+        "EV-0818",
+        "EV-0819",
+        "EV-0820",
+        "EV-0821",
+        "EV-0822",
+        "EV-0823",
+        "EV-0824",
+        "EV-0825",
+        "EV-0826",
+        "EV-0827",
+        "EV-0828"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0806",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0807",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0808",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0809",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0810",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0811",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0812",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0813",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0814",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0815",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0816",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0817",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0818",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0819",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0820",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0821",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0822",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0823",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0824",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0825",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0826",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0827",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0828",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:40:27.533Z",
+      "ended_at": "2026-12-04T15:40:58.395Z",
+      "actions": 23,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0829",
+        "EV-0830",
+        "EV-0831",
+        "EV-0832",
+        "EV-0833",
+        "EV-0834",
+        "EV-0835",
+        "EV-0836",
+        "EV-0837",
+        "EV-0838",
+        "EV-0839",
+        "EV-0840",
+        "EV-0841",
+        "EV-0842",
+        "EV-0843",
+        "EV-0844",
+        "EV-0845",
+        "EV-0846",
+        "EV-0847",
+        "EV-0848",
+        "EV-0849",
+        "EV-0850",
+        "EV-0851"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0829",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0830",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0831",
+          "command": "act",
+          "target": "combobox \"Employment type\"",
+          "action": "select",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0832",
+          "command": "act",
+          "target": "spinbutton \"Net monthly income (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0833",
+          "command": "act",
+          "target": "spinbutton \"Existing monthly EMIs (₹)\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0834",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0835",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0836",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0837",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0838",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0839",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0840",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0841",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0842",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0843",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0844",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0845",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0846",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0847",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0848",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0849",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0850",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0851",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:40:58.400Z",
+      "ended_at": "2026-12-04T15:41:17.778Z",
+      "actions": 20,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0852",
+        "EV-0853",
+        "EV-0854",
+        "EV-0855",
+        "EV-0856",
+        "EV-0857",
+        "EV-0858",
+        "EV-0859",
+        "EV-0860",
+        "EV-0861",
+        "EV-0862",
+        "EV-0863",
+        "EV-0864",
+        "EV-0865",
+        "EV-0866",
+        "EV-0867",
+        "EV-0868",
+        "EV-0869",
+        "EV-0870",
+        "EV-0871"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0852",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0853",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0854",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0855",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0856",
+          "command": "act",
+          "target": "slider \"Loan amount\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0857",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0858",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0859",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0860",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0861",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0862",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0863",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0864",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0865",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0866",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0867",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0868",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0869",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0870",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0871",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "A2",
+      "role": "Applicant",
+      "started_at": "2026-12-04T15:41:17.783Z",
+      "ended_at": "2026-12-04T15:42:22.103Z",
+      "actions": 20,
+      "budget": {
+        "actions": 60,
+        "minutes": 30
+      },
+      "evidence": [
+        "EV-0872",
+        "EV-0873",
+        "EV-0874",
+        "EV-0875",
+        "EV-0876",
+        "EV-0877",
+        "EV-0878",
+        "EV-0879",
+        "EV-0880",
+        "EV-0881",
+        "EV-0882",
+        "EV-0883",
+        "EV-0884",
+        "EV-0885",
+        "EV-0886",
+        "EV-0887",
+        "EV-0888",
+        "EV-0889",
+        "EV-0890",
+        "EV-0891"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0872",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0873",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0874",
+          "command": "act",
+          "target": "field labelled \"Date of birth\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0875",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0876",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0877",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0878",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0879",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0880",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0881",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0882",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0883",
+          "command": "act",
+          "target": "button \"Upload\" (#1)",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0884",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0885",
+          "command": "act",
+          "target": "button \"Upload\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0886",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0887",
+          "command": "act",
+          "target": "button \"Continue\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0888",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0889",
+          "command": "act",
+          "target": "element #consent",
+          "action": "check",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0890",
+          "command": "act",
+          "target": "button \"Submit application\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0891",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

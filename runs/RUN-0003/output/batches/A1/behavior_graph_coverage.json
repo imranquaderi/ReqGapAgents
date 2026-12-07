@@ -1,0 +1,434 @@
+{
+  "run_id": "RUN-0003",
+  "batch": "A1",
+  "screens": {
+    "found": 24,
+    "visited": 23,
+    "items": [
+      {
+        "screen": "/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0001",
+          "EV-0003"
+        ]
+      },
+      {
+        "screen": "/about-us/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0006",
+          "EV-0008"
+        ]
+      },
+      {
+        "screen": "/services/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0009",
+          "EV-0011"
+        ]
+      },
+      {
+        "screen": "/strategic-consulting/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0022",
+          "EV-0023"
+        ]
+      },
+      {
+        "screen": "/security-consulting/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0024",
+          "EV-0025"
+        ]
+      },
+      {
+        "screen": "/cloud/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0026",
+          "EV-0028"
+        ]
+      },
+      {
+        "screen": "/product-engineering/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0029",
+          "EV-0031"
+        ]
+      },
+      {
+        "screen": "/blogs-insights/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0032",
+          "EV-0034"
+        ]
+      },
+      {
+        "screen": "/blogs-insights/bpage/{id}/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0056",
+          "EV-0058"
+        ]
+      },
+      {
+        "screen": "/careers/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0035",
+          "EV-0037"
+        ]
+      },
+      {
+        "screen": "/current-openings/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0040",
+          "EV-0042"
+        ]
+      },
+      {
+        "screen": "/join-us/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0043",
+          "EV-0044"
+        ]
+      },
+      {
+        "screen": "/contact-us/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0038",
+          "EV-0039"
+        ]
+      },
+      {
+        "screen": "/cookie-policy/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0045",
+          "EV-0047"
+        ]
+      },
+      {
+        "screen": "/terms-conditions/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0048",
+          "EV-0050"
+        ]
+      },
+      {
+        "screen": "/privacy-policy-2/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0051",
+          "EV-0053"
+        ]
+      },
+      {
+        "screen": "/{post-slug}/ (case study)",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0054",
+          "EV-0055"
+        ]
+      },
+      {
+        "screen": "/category/case-study/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0062",
+          "EV-0064"
+        ]
+      },
+      {
+        "screen": "/telemedicine/ (featured app)",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0059",
+          "EV-0061"
+        ]
+      },
+      {
+        "screen": "/b2b-pharmacy-supply-chain/ (featured app)",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0065",
+          "EV-0067"
+        ]
+      },
+      {
+        "screen": "/?s=",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0082",
+          "EV-0085"
+        ]
+      },
+      {
+        "screen": "/qa-auto-does-not-exist/ (404)",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0086",
+          "EV-0088"
+        ]
+      },
+      {
+        "screen": "/wp-json/",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [],
+        "evidence": [
+          "EV-0089",
+          "EV-0091"
+        ]
+      }
+    ],
+    "unreached": [
+      {
+        "screen": "/covid-19-mobile-application/",
+        "reason": "Third instance of the featured-app page type; limit of two instances per type reached (linked from Product Engineering, not opened)"
+      },
+      {
+        "screen": "blog posts other than one case study (about 5 more, e.g. data privacy and GDPR posts)",
+        "reason": "Limit of two instances per type; one case study opened"
+      },
+      {
+        "screen": "small-screen (375 px) menu opened by hand",
+        "reason": "The driver cannot change the browser window size during a session; only the automatic 375 px screenshot and overflow check were taken"
+      },
+      {
+        "screen": "cookie banner and Manage Cookie Preferences link",
+        "reason": "Not shown on any page visited; nothing to open"
+      },
+      {
+        "screen": "Join Us role dropdown options",
+        "reason": "Opening the dropdown inside the application form was not tried to avoid acting inside a form with a submit action"
+      }
+    ]
+  },
+  "flows": [
+    {
+      "flow": "public-site-navigation",
+      "roles_completed": [
+        "Anonymous"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-01"
+      ]
+    },
+    {
+      "flow": "careers-find-and-apply-form (viewed, not submitted)",
+      "roles_completed": [],
+      "status": "partial",
+      "charters": [
+        "CH-01",
+        "CH-02"
+      ]
+    },
+    {
+      "flow": "contact-enquiry-form (viewed, not submitted)",
+      "roles_completed": [],
+      "status": "partial",
+      "charters": [
+        "CH-02"
+      ]
+    },
+    {
+      "flow": "site-search",
+      "roles_completed": [
+        "Anonymous"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-02"
+      ]
+    },
+    {
+      "flow": "not-found-page",
+      "roles_completed": [
+        "Anonymous"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-02"
+      ]
+    }
+  ],
+  "forms": {
+    "found": 4,
+    "fields": 14,
+    "fields_tested": 0
+  },
+  "role_matrix": [
+    {
+      "screen_or_endpoint": "all public pages",
+      "role": "Anonymous",
+      "tested": true,
+      "result": "loaded without login",
+      "evidence": [
+        "EV-0003",
+        "EV-0008"
+      ]
+    },
+    {
+      "screen_or_endpoint": "/wp-json/",
+      "role": "Anonymous",
+      "tested": true,
+      "result": "loaded: HTTP 200 JSON index of API namespaces",
+      "evidence": [
+        "EV-0089",
+        "EV-0091"
+      ]
+    }
+  ],
+  "api_endpoints": {
+    "found": 2,
+    "probed": 0
+  },
+  "nfr": {
+    "templates_scanned": 21,
+    "templates_total": 23,
+    "states_scanned": 0,
+    "thresholds_measured": 0,
+    "thresholds_total": 0,
+    "unmeasured": [
+      {
+        "req_id": "(none)",
+        "reason": "No NFR thresholds exist for this site (no client documents)"
+      },
+      {
+        "req_id": "state scans",
+        "reason": "Contact form error states could not be reached because typing was refused; no modals exist"
+      }
+    ]
+  },
+  "blocked": [
+    {
+      "area": "typing into the Contact Us form fields",
+      "reason": "driver_refused"
+    },
+    {
+      "area": "Google Maps embed, reCAPTCHA and Facebook requests (third-party hosts)",
+      "reason": "driver_refused"
+    },
+    {
+      "area": "submitting any form",
+      "reason": "possible_destructive"
+    }
+  ],
+  "charters": [
+    {
+      "id": "CH-01",
+      "status": "done",
+      "remaining": "Third instances of project and blog post pages were not opened; the small-screen menu could not be opened by hand."
+    },
+    {
+      "id": "CH-02",
+      "status": "partial",
+      "remaining": "Inline validation messages were not observed because typing into the Contact Us form was refused; the Join Us form fields were not typed into; the 375 px menu could not be opened by hand."
+    }
+  ],
+  "roles_explored": [
+    "Anonymous"
+  ]
+}

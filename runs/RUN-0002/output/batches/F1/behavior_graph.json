@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "screen": "/applicant.html",
+      "role": "Applicant",
+      "steps": [
+        "step1",
+        "step2",
+        "step3",
+        "step4",
+        "status"
+      ]
+    },
+    {
+      "screen": "/officer.html",
+      "role": "Anonymous",
+      "state": "sign-in"
+    }
+  ],
+  "edges": [
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -21y (2005-12-07), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0896",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -21y+1d (2005-12-08), click Continue",
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": "EV-0900",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -60y (1966-12-07), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0904",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -61y+1d (1965-12-08), click Continue",
+      "outcome": "step 2 opened, no message",
+      "evidence": "EV-0908",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill DOB -61y (1965-12-07), click Continue",
+      "outcome": "stayed on step 1; 'Applicants must be between 21 and 60 years old'",
+      "evidence": "EV-0912",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step2",
+      "action": "DOB -30y, defaults amount 300000 tenure 36",
+      "outcome": "EMI Rs10,181 at 13.5% p.a. indicative; FOIR 19% Likely eligible",
+      "evidence": "EV-0917",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step3",
+      "action": "Upload x4 then Continue",
+      "outcome": "review page: loan 3,00,000, 36 months, EMI 10,181/month",
+      "evidence": "EV-0930",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/applicant.html#step4",
+      "action": "check consent, Submit application",
+      "outcome": "status page: Approved, Rs3,00,000 over 36 months at 12% p.a., EMI Rs9,964; ref LN-2026-000128; toast 'Application submitted — reference LN-2026-000128 sent by SMS and email'",
+      "evidence": "EV-0933",
+      "charter_id": "CH-11"
+    },
+    {
+      "from": "/officer.html",
+      "action": "sign in m.iyer + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0939",
+      "charter_id": "CH-14"
+    },
+    {
+      "from": "/officer.html",
+      "action": "sign in empty user ID + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0943",
+      "charter_id": "CH-14"
+    },
+    {
+      "from": "/officer.html",
+      "action": "sign in QA_AUTO_nouser + QA_AUTO_wrong1",
+      "outcome": "'User ID or password is incorrect.' (#e-login); no app request; stays on Officer sign-in",
+      "evidence": "EV-0948",
+      "charter_id": "CH-14"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-12 app1: Salaried, income 19999, EMIs 0, amount 50000, tenure 36, DOB -30y, 4 uploads, consent, Submit",
+      "outcome": "status page: \"We couldn't approve this application\"; Reason: Income below minimum",
+      "evidence": "EV-0979",
+      "charter_id": "CH-12"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-12 app2: Salaried, income 20000, EMIs 0, amount 50000, same other inputs, Submit",
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application; no rate/EMI shown",
+      "evidence": "EV-1009",
+      "charter_id": "CH-12"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-12 app3: Self-employed, income 29999, EMIs 0, amount 50000, Submit",
+      "outcome": "status page: \"We couldn't approve this application\"; Reason: Income below minimum",
+      "evidence": "EV-1041",
+      "charter_id": "CH-12"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-12 app4: Self-employed, income 30000, EMIs 0, amount 50000, Submit",
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application",
+      "evidence": "EV-1073",
+      "charter_id": "CH-12"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-13 app1: Salaried, income 80000, EMIs 5000 (defaults), amount 500000, tenure 36, Submit",
+      "outcome": "status page: Approved; Rs5,00,000 over 36 months at 12% p.a. - EMI Rs16,607; Under review: Not needed - decided automatically",
+      "evidence": "EV-1099",
+      "charter_id": "CH-13"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-13 app2: same, amount 505000, Submit",
+      "outcome": "status page: \"In progress\"; Under review: A credit officer is reviewing your application; no rate/EMI shown",
+      "evidence": "EV-1125",
+      "charter_id": "CH-13"
+    },
+    {
+      "from": "/applicant.html#status",
+      "action": "CH-13 app3: Self-employed, income 80000, EMIs 5000, amount 300000, tenure 36, Submit",
+      "outcome": "status page: Approved; Rs3,00,000 over 36 months at 13.5% p.a. - EMI Rs10,181; Under review: Not needed - decided automatically",
+      "evidence": "EV-1153",
+      "charter_id": "CH-13"
+    },
+    {
+      "from": "/applicant.html#step1",
+      "action": "fill income 19999 / 29999 (input step=1000), click Continue",
+      "outcome": "HTML validation message on income field (nearest valid values 19000 and 20000 / 29000 and 30000); Continue still opened step 2 and review showed Rs19,999 / Rs29,999",
+      "evidence": "EV-0954",
+      "charter_id": "CH-12"
+    }
+  ]
+}

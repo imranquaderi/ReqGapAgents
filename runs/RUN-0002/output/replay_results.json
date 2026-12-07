@@ -1,0 +1,1623 @@
+[
+  {
+    "evidence_id": "EV-0024",
+    "status": "replay_error",
+    "reason": "redacted secret: the value was not the configured login secret (e.g. a wrong-password test), so it cannot be replayed",
+    "replayed_at": "2026-12-07T06:36:28.409Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0027",
+    "status": "replay_error",
+    "reason": "redacted secret: the value was not the configured login secret (e.g. a wrong-password test), so it cannot be replayed",
+    "replayed_at": "2026-12-07T06:36:28.432Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0208",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:36:57.425Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0301",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:37:51.401Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0240",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:38:27.542Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0269",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:39:07.330Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0217",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:39:36.852Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0226",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      },
+      {
+        "run": 2,
+        "result": "pass"
+      },
+      {
+        "run": 3,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:40:10.953Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0684",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:40:41.842Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0285",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:41:26.116Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0689",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:41:59.449Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0338",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Escalated — sign in as r.kulkarni to decide"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Escalated — sign in as r.kulkarni to decide"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Escalated — sign in as r.kulkarni to decide"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:42:57.745Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0290",
+    "runs": 3,
+    "passed": 3,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 2,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      },
+      {
+        "run": 3,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:43:47.894Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0280",
+    "runs": 3,
+    "passed": 0,
+    "errors": 3,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      },
+      {
+        "run": 2,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      },
+      {
+        "run": 3,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "selector not found: button \"Upload\" (#1)"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:44:07.471Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0158",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:44:44.211Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0170",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:44:54.811Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0185",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:45:09.454Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0186",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:45:25.132Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0202",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:45:41.009Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0205",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:45:57.798Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0207",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:46:16.430Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0213",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:46:36.013Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0215",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:46:55.684Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0223",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:17.378Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0323",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:22.335Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0216",
+    "runs": 1,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [
+              "Applicants must be between 21 and 60 years old"
+            ],
+            "replayed": []
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:27.847Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0359",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:35.943Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0257",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:41.949Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0262",
+    "runs": 1,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [],
+            "replayed": [
+              "Applicants must be between 21 and 60 years old"
+            ]
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:48.462Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0074",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:47:58.887Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0043",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:05.217Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0080",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:16.918Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0084",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:28.456Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0125",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:34.581Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0127",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded identityproof.pdf (2.1 MB)"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:42.094Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0146",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Uploaded salaryslip.pdf (2.1 MB)"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:48:51.762Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0113",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:09.422Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0114",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Application submitted — reference LN-2026-000128 sent by SMS and email"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:25.098Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0152",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:38.167Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0054",
+    "runs": 1,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "requests",
+            "recorded": [],
+            "replayed": [
+              "GET /officer.html 200"
+            ]
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:42.809Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0053",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:46.867Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0076",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:49:51.282Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0097",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:00.620Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0094",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:06.519Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0013",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:12.491Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0337",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:19.652Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0089",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests",
+      "field_value"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:31.558Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0044",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "OTP sent to +91 9876543210"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:40.987Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0194",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:50:48.125Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0380",
+    "runs": 1,
+    "passed": 0,
+    "errors": 0,
+    "status": "not_reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "fail",
+        "diffs": [
+          {
+            "field": "messages",
+            "recorded": [
+              "Applicants must be between 21 and 60 years old"
+            ],
+            "replayed": []
+          }
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:53:41.517Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0872",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:53:47.445Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0450",
+    "runs": 1,
+    "passed": 0,
+    "errors": 1,
+    "status": "replay_error",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "error",
+        "reason": "driver_error",
+        "detail": "locator.fill: Timeout 8000ms exceeded."
+      }
+    ],
+    "replayed_at": "2026-12-07T06:54:05.612Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0481",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:54:22.749Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0598",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:54:30.632Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0622",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:54:42.702Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0603",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:54:50.841Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0288",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:09.385Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0424",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:21.208Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0431",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:32.989Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0648",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:40.602Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0655",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:49.051Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0610",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:55:59.314Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0440",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:56:11.813Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0444",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:56:25.713Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0452",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass",
+        "transient_messages_seen": [
+          "Decision saved and applicant notified"
+        ]
+      }
+    ],
+    "replayed_at": "2026-12-07T06:56:40.599Z",
+    "browser": "chrome"
+  },
+  {
+    "evidence_id": "EV-0354",
+    "runs": 1,
+    "passed": 1,
+    "errors": 0,
+    "status": "reproducible",
+    "compared": [
+      "url_template",
+      "messages",
+      "invalid",
+      "requests"
+    ],
+    "results": [
+      {
+        "run": 1,
+        "result": "pass"
+      }
+    ],
+    "replayed_at": "2026-12-07T06:56:46.191Z",
+    "browser": "chrome"
+  }
+]

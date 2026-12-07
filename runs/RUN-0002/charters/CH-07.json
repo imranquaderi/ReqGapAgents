@@ -1,0 +1,27 @@
+{
+  "charter_id": "CH-07",
+  "batch": "B",
+  "role": "Credit Officer",
+  "mission": "Role access matrix: officer console as Anonymous, as Applicant and as each officer role (direct URL, menu visibility); applicant portal as an officer; can a Credit Officer act on applications above their authority or assigned to someone else; what the Senior Credit Officer sees that the Credit Officer does not; sign out then Back.",
+  "area": "role access",
+  "spec_targets": [
+    "BR-003",
+    "BR-030",
+    "BR-030.I1",
+    "BR-034",
+    "BL-4468860963",
+    "BL-ba5c131eb2.1",
+    "BL-ef716bc1a4"
+  ],
+  "techniques": [
+    "role access matrix",
+    "direct URL access",
+    "state transitions"
+  ],
+  "start_url": "officer.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

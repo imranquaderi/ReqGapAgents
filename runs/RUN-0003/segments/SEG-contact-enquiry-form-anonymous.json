@@ -1,0 +1,40 @@
+{
+  "segment_id": "SEG-contact-enquiry-form-anonymous",
+  "segment": "SEG-contact-enquiry-form-anonymous",
+  "role": "Anonymous",
+  "form": "form#1 on /contact-us/",
+  "fields": [
+    {
+      "name": "Email*",
+      "type": "email",
+      "required": true,
+      "maxlength": 255,
+      "pattern": "email address pattern"
+    },
+    {
+      "name": "Name*",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "Phone Number",
+      "type": "tel",
+      "required": false,
+      "pattern": "[0-9()#&+*-=.]+"
+    },
+    {
+      "name": "Type your message here..",
+      "type": "textarea",
+      "required": false
+    }
+  ],
+  "action": "/wp-admin/admin-ajax.php?action=brizy_submit_form",
+  "novalidate": true,
+  "not_submitted": "read-only run; typing refused by blocklist_action submit",
+  "evidence": [
+    "EV-0039",
+    "EV-0069",
+    "EV-0070"
+  ],
+  "batch": "A1"
+}

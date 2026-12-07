@@ -1,0 +1,74 @@
+{
+  "segment_id": "SEG-officer-authority-limits-creditofficer",
+  "segment": "SEG-officer-authority-limits-creditofficer",
+  "charters": [
+    "CH-07"
+  ],
+  "facts": [
+    "124 8L and 126 6.5L: Approve and Counter-offer disabled, Escalate offered (EV-0208, EV-0301)",
+    "Reject on 124 saved (EV-0240)",
+    "Escalate saved without notes; status unchanged (EV-0315)",
+    "Counter-offer max ₹5,00,000: 500001 and 49999 rejected, 500000 accepted (EV-0598,0603,0622)"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0208",
+    "EV-0301",
+    "EV-0240",
+    "EV-0315",
+    "EV-0598"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-authority-limits-creditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "124 8L and 126 6.5L: Approve and Counter-offer disabled, Escalate offered (EV-0208, EV-0301)",
+        "Reject on 124 saved (EV-0240)",
+        "Escalate saved without notes; status unchanged (EV-0315)",
+        "Counter-offer max ₹5,00,000: 500001 and 49999 rejected, 500000 accepted (EV-0598,0603,0622)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-creditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "124 8L and 126 6.5L: Approve and Counter-offer disabled, Escalate offered (EV-0208, EV-0301)",
+        "Reject on 124 saved (EV-0240)",
+        "Escalate saved without notes; status unchanged (EV-0315)",
+        "Counter-offer max ₹5,00,000: 500001 and 49999 rejected, 500000 accepted (EV-0598,0603,0622)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-creditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "124 8L and 126 6.5L: Approve and Counter-offer disabled, Escalate offered (EV-0208, EV-0301)",
+        "Reject on 124 saved (EV-0240)",
+        "Escalate saved without notes; status unchanged (EV-0315)",
+        "Counter-offer max ₹5,00,000: 500001 and 49999 rejected, 500000 accepted (EV-0598,0603,0622)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-authority-limits-creditofficer",
+      "charters": [
+        "CH-07"
+      ],
+      "facts": [
+        "124 8L and 126 6.5L: Approve and Counter-offer disabled, Escalate offered (EV-0208, EV-0301)",
+        "Reject on 124 saved (EV-0240)",
+        "Escalate saved without notes; status unchanged (EV-0315)",
+        "Counter-offer max ₹5,00,000: 500001 and 49999 rejected, 500000 accepted (EV-0598,0603,0622)"
+      ]
+    }
+  ]
+}

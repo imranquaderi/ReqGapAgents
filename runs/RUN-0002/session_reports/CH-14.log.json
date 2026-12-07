@@ -1,0 +1,187 @@
+{
+  "charter_id": "CH-14",
+  "sessions": [
+    {
+      "session": "default",
+      "role": "Anonymous",
+      "started_at": "2026-12-07T07:18:43.779Z",
+      "ended_at": "2026-12-07T07:19:33.705Z",
+      "actions": 6,
+      "budget": {
+        "actions": 20,
+        "minutes": 10
+      },
+      "evidence": [
+        "EV-0934",
+        "EV-0935",
+        "EV-0936",
+        "EV-0937",
+        "EV-0938",
+        "EV-0939",
+        "EV-0940"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0934",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0935",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0936",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0937",
+          "command": "act",
+          "target": "textbox \"User ID\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0938",
+          "command": "act",
+          "target": "field labelled \"Password\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0939",
+          "command": "act",
+          "target": "button \"Sign in\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0940",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "default",
+      "role": "Anonymous",
+      "started_at": "2026-12-07T07:19:33.709Z",
+      "ended_at": "2026-12-07T07:19:41.909Z",
+      "actions": 4,
+      "budget": {
+        "actions": 20,
+        "minutes": 10
+      },
+      "evidence": [
+        "EV-0941",
+        "EV-0942",
+        "EV-0943",
+        "EV-0944"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0941",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0942",
+          "command": "act",
+          "target": "field labelled \"Password\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0943",
+          "command": "act",
+          "target": "button \"Sign in\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0944",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "session": "default",
+      "role": "Anonymous",
+      "started_at": "2026-12-07T07:19:41.913Z",
+      "ended_at": "2026-12-07T07:19:50.065Z",
+      "actions": 5,
+      "budget": {
+        "actions": 20,
+        "minutes": 10
+      },
+      "evidence": [
+        "EV-0945",
+        "EV-0946",
+        "EV-0947",
+        "EV-0948",
+        "EV-0949"
+      ],
+      "blocked": [],
+      "errors": [],
+      "off_domain_static_assets_loaded": 3,
+      "log": [
+        {
+          "evidence_id": "EV-0945",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0946",
+          "command": "act",
+          "target": "textbox \"User ID\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0947",
+          "command": "act",
+          "target": "field labelled \"Password\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0948",
+          "command": "act",
+          "target": "button \"Sign in\"",
+          "action": "click",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0949",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

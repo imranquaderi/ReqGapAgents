@@ -1,0 +1,134 @@
+{
+  "run_id": "RUN-0002",
+  "screens": {
+    "found": 2,
+    "visited": 2,
+    "items": [
+      {
+        "screen": "/applicant.html",
+        "roles_reached": [
+          "Applicant"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "application-wizard"
+        ],
+        "evidence": [
+          "EV-0896",
+          "EV-0900",
+          "EV-0933",
+          "EV-0979",
+          "EV-1009",
+          "EV-1041",
+          "EV-1073",
+          "EV-1099",
+          "EV-1125",
+          "EV-1153"
+        ]
+      },
+      {
+        "screen": "/officer.html",
+        "roles_reached": [
+          "Anonymous"
+        ],
+        "roles_blocked": [],
+        "forms_submitted": [
+          "officer-signin"
+        ],
+        "evidence": [
+          "EV-0939",
+          "EV-0943",
+          "EV-0948"
+        ]
+      }
+    ],
+    "unreached": []
+  },
+  "flows": [
+    {
+      "flow": "application-age-and-submit",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-11"
+      ]
+    },
+    {
+      "flow": "officer-signin-errors",
+      "roles_completed": [
+        "Anonymous"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-14"
+      ]
+    },
+    {
+      "flow": "application-income-outcomes",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-12"
+      ]
+    },
+    {
+      "flow": "application-amount-split-and-rate",
+      "roles_completed": [
+        "Applicant"
+      ],
+      "status": "completed",
+      "charters": [
+        "CH-13"
+      ]
+    }
+  ],
+  "forms": {
+    "found": 2,
+    "fields": 0,
+    "fields_tested": 0
+  },
+  "role_matrix": [],
+  "api_endpoints": {
+    "found": 0,
+    "probed": 0
+  },
+  "nfr": {
+    "templates_scanned": 0,
+    "templates_total": 0,
+    "states_scanned": 0,
+    "thresholds_measured": 0,
+    "thresholds_total": 0,
+    "unmeasured": []
+  },
+  "blocked": [],
+  "charters": [
+    {
+      "id": "CH-11",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-14",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-12",
+      "status": "done",
+      "remaining": ""
+    },
+    {
+      "id": "CH-13",
+      "status": "done",
+      "remaining": ""
+    }
+  ],
+  "roles_explored": [
+    "Applicant",
+    "Anonymous"
+  ]
+}

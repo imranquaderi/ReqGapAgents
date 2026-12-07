@@ -1,0 +1,11 @@
+{
+  "charter_id": "CH-01",
+  "batch": "A1",
+  "role": "Anonymous",
+  "mission": "Map the public website breadth first: home page, every main-menu and footer section (services/solutions, industries, products, case studies/insights/blog, about/company, careers, contact, legal pages such as privacy and cookie policy). For each screen template (max 2 instances per template): what it offers the visitor, navigation and calls to action, and where they lead. Record the business information the site commits to (services offered, industries, locations/offices, contact channels, hiring process, cookie consent behaviour, language/region options) as observed business rules. Read only.",
+  "area": "whole public site",
+  "techniques": ["breadth-first map", "navigation and links", "cookie consent", "responsive (NFR auto-scan)"],
+  "start_url": "/",
+  "budget": { "actions": 200, "minutes": 20 },
+  "source": "user request: discover the requirements of https://pursuitsoftware.com/ (no client documents)"
+}

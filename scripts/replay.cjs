@@ -1,5 +1,5 @@
 // Replay evidence by re-running the recorded exploration charters in fresh browser contexts.
-// Usage: node scripts/replay.cjs <EV-ID ...|all> [--runs 3]
+// Usage: node scripts/replay.cjs <EV-ID ...|all> [--runs N]   (default: run_config.replay.runs, else 1)
 // Each run is a full, independent execution of scripts/explore.cjs into a temp folder (fresh browser
 // context per charter = seeded data reset). Evidence is matched by charter name + occurrence, then
 // the `observed` values are compared after normalizing changing values (timestamps, relative ages).
@@ -9,7 +9,8 @@ const fs = require('fs'), path = require('path'), os = require('os');
 
 const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
-let runs = 3; const ri = args.indexOf('--runs'); if (ri >= 0) { runs = +args[ri + 1]; args.splice(ri, 2); }
+let runs = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'run_config.json'), 'utf8')).replay.runs || 1; } catch { return 1; } })();
+const ri = args.indexOf('--runs'); if (ri >= 0) { runs = +args[ri + 1]; args.splice(ri, 2); }
 const original = JSON.parse(fs.readFileSync(path.join(ROOT, 'evidence/index.json'), 'utf8'));
 const wanted = args.length === 0 || args.includes('all') ? original.map(e => e.evidence_id) : args;
 const unknown = wanted.filter(id => !original.some(e => e.evidence_id === id));

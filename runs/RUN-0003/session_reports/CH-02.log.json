@@ -1,0 +1,370 @@
+{
+  "charter_id": "CH-02",
+  "sessions": [
+    {
+      "session": "default",
+      "role": "Anonymous",
+      "started_at": "2026-12-07T08:37:46.006Z",
+      "ended_at": "2026-12-07T08:47:13.179Z",
+      "actions": 10,
+      "budget": {
+        "actions": 150,
+        "minutes": 15
+      },
+      "evidence": [
+        "EV-0068",
+        "EV-0069",
+        "EV-0070",
+        "EV-0071",
+        "EV-0072",
+        "EV-0073",
+        "EV-0074",
+        "EV-0075",
+        "EV-0076",
+        "EV-0077",
+        "EV-0078",
+        "EV-0079",
+        "EV-0080",
+        "EV-0081",
+        "EV-0082",
+        "EV-0083",
+        "EV-0084",
+        "EV-0085",
+        "EV-0086",
+        "EV-0087",
+        "EV-0088",
+        "EV-0089",
+        "EV-0090",
+        "EV-0091"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0068",
+          "command": "start",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/maps/embed/v1/place?key=AIzaSyCcywKcxXeMZiMwLDcLgyEnNglcLOyB_qw&q=Kolkata&zoom=15",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0070",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0071",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0072",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0073",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0074",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0075",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0076",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0077",
+          "command": "act",
+          "target": "textbox \"Name*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0078",
+          "command": "act",
+          "target": "textbox \"Name*\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0079",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 15,
+      "log": [
+        {
+          "evidence_id": "EV-0068",
+          "command": "start",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/maps/embed/v1/place?key=AIzaSyCcywKcxXeMZiMwLDcLgyEnNglcLOyB_qw&q=Kolkata&zoom=15",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0069",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0070",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0071",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0072",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0073",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0074",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0075",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0076",
+          "command": "act",
+          "target": "textbox \"Phone Number\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0077",
+          "command": "act",
+          "target": "textbox \"Name*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0078",
+          "command": "act",
+          "target": "textbox \"Name*\"",
+          "action": "press",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0079",
+          "command": "act",
+          "target": "textbox \"Email*\"",
+          "action": "fill",
+          "blocked": {
+            "reason": "blocklist_action",
+            "detail": "submit"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0080",
+          "command": "act",
+          "target": "textbox \"Search\"",
+          "action": "fill",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0081",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0082",
+          "command": "act",
+          "target": "textbox \"Search\"",
+          "action": "press",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0083",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0084",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0085",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0086",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0087",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0088",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0089",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0090",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0091",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

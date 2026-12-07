@@ -1,0 +1,13 @@
+{
+  "charter_id": "CH-11",
+  "batch": "F1",
+  "follow_up": true,
+  "follows_up": ["DR-0010", "DR-0011", "DR-0016"],
+  "role": "Applicant",
+  "mission": "Re-record the age limits on application step 1 with dates relative to today, and record one complete salaried application so both interest rates are captured. (1) Date of birth with --date-offset (never a fixed date), each in a fresh start: -21y (21st birthday today), -21y+1d (one day short of 21), -60y, -61y+1d (one day short of 61), -61y (61st birthday today). For each: fill the date, click Continue, record the message (if any) and whether step 2 opens. (2) One full application with the default salaried profile and a valid date of birth (--date-offset -30y): on step 2 set amount 3,00,000 and tenure 36 months and record the indicative rate and EMI shown there; complete the steps through Submit and record the status page with its rate and EMI. Take a snapshot of the outcome screen each time, so the outcome itself is in the evidence.",
+  "area": "application wizard step 1 (age) and step 2 -> submit (rate)",
+  "techniques": ["boundary values (both sides)", "end-to-end outcome"],
+  "start_url": "applicant.html",
+  "budget": { "actions": 70, "minutes": 30 },
+  "source": "follow-up from the Verifier (RUN-0002): earlier age evidence used fixed dates that went stale; DR-0016's approved-rate evidence ran through a stale date"
+}

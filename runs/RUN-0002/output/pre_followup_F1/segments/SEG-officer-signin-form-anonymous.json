@@ -1,0 +1,81 @@
+{
+  "segment_id": "SEG-officer-signin-form-anonymous",
+  "segment": "SEG-officer-signin-form-anonymous",
+  "fields": [
+    {
+      "uid": "text, no required/maxlength attrs, prefilled m.iyer"
+    },
+    {
+      "pwd": "password, prefilled demo"
+    }
+  ],
+  "facts": [
+    "wrong password -> 'User ID or password is incorrect.' (EV-0024)",
+    "empty uid -> same message (EV-0027)",
+    "' M.IYER ' with correct pwd -> signed in (EV-0030)",
+    "sign-in page displays demo user IDs and password in plain text (EV-0054)"
+  ],
+  "batch": "B",
+  "evidence": [
+    "EV-0024",
+    "EV-0027",
+    "EV-0030",
+    "EV-0054"
+  ],
+  "batches": [
+    "B"
+  ],
+  "merged_from": [
+    {
+      "segment": "SEG-officer-signin-form-anonymous",
+      "fields": [
+        {
+          "uid": "text, no required/maxlength attrs, prefilled m.iyer"
+        },
+        {
+          "pwd": "password, prefilled demo"
+        }
+      ],
+      "facts": [
+        "wrong password -> 'User ID or password is incorrect.' (EV-0024)",
+        "empty uid -> same message (EV-0027)",
+        "' M.IYER ' with correct pwd -> signed in (EV-0030)",
+        "sign-in page displays demo user IDs and password in plain text (EV-0054)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-signin-form-anonymous",
+      "fields": [
+        {
+          "uid": "text, no required/maxlength attrs, prefilled m.iyer"
+        },
+        {
+          "pwd": "password, prefilled demo"
+        }
+      ],
+      "facts": [
+        "wrong password -> 'User ID or password is incorrect.' (EV-0024)",
+        "empty uid -> same message (EV-0027)",
+        "' M.IYER ' with correct pwd -> signed in (EV-0030)",
+        "sign-in page displays demo user IDs and password in plain text (EV-0054)"
+      ]
+    },
+    {
+      "segment": "SEG-officer-signin-form-anonymous",
+      "fields": [
+        {
+          "uid": "text, no required/maxlength attrs, prefilled m.iyer"
+        },
+        {
+          "pwd": "password, prefilled demo"
+        }
+      ],
+      "facts": [
+        "wrong password -> 'User ID or password is incorrect.' (EV-0024)",
+        "empty uid -> same message (EV-0027)",
+        "' M.IYER ' with correct pwd -> signed in (EV-0030)",
+        "sign-in page displays demo user IDs and password in plain text (EV-0054)"
+      ]
+    }
+  ]
+}

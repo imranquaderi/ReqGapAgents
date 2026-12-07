@@ -1,0 +1,22 @@
+{
+  "charter_id": "CH-01",
+  "batch": "A1",
+  "role": "Applicant",
+  "mission": "Map (breadth first) everything reachable as Anonymous and as Applicant: landing page, applicant sign-in, every application wizard step, tracker/history/status views, documents, sign-out. Record every screen, form, field constraint and way in/out. Role: run once as Anonymous, then as Applicant.",
+  "area": "landing, applicant portal",
+  "spec_targets": [
+    "BR-001",
+    "BR-004",
+    "BR-005",
+    "BL-3c318c6d7c"
+  ],
+  "techniques": [
+    "mapping"
+  ],
+  "start_url": "index.html",
+  "budget": {
+    "actions": 60,
+    "minutes": 30
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

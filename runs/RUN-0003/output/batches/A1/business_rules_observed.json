@@ -1,0 +1,1652 @@
+[
+  {
+    "obr_id": "OBR-CH01-01",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "The site header offers six main menu entries (Home, About Us, Services, Blogs & Insights, Careers, Contact Us), a search box and a CONTACT US button on every public page seen.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens any content page",
+    "outcome": "Header shows Home (/), About Us (/about-us/), Services (/services/), Blogs & Insights (/blogs-insights/), Careers (/careers/), Contact Us (/contact-us/)",
+    "values": [
+      {
+        "name": "main menu entries",
+        "value": 6,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0008",
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-02",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "The footer of every content page shows the Cookie Policy, Terms & Conditions and Privacy Policy links, a LinkedIn link and the line \"© 2026 Pursuit Software. All rights reserved.\".",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor scrolls to the page footer",
+    "outcome": "Three legal links (/cookie-policy/, /terms-conditions/, /privacy-policy-2/), a LinkedIn company link and the copyright line are shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-03",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "The call-to-action buttons on the home page lead to the Contact Us page, the About Us page, the Services page or the open jobs page.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor clicks GET IN TOUCH, WE CAN HELP YOUR BUSINESS, ARE YOU READY TO START?, MORE ABOUT US, VIEW ALL SERVICES or AVAILABLE JOBS",
+    "outcome": "GET IN TOUCH, ARE YOU READY TO START? and most WE CAN HELP YOUR BUSINESS go to /contact-us; FIND OUT MORE ABOUT US / MORE ABOUT US / ABOUT US go to /about-us; VIEW ALL SERVICES and one WE CAN HELP YOUR BUSINESS go to /services; AVAILABLE JOBS goes to /current-openings",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-04",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "Every content page ends with a \"LET’S WORK TOGETHER\" block with a CONTACT US button followed by the list of company locations.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reaches the bottom of a content page",
+    "outcome": "The block LET’S WORK TOGETHER with CONTACT US and OUR LOCATIONS is shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0008",
+      "EV-0011",
+      "EV-0034"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-05",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "The home page shows a two-slide testimonial carousel and the Services page a four-slide carousel of service cards, controlled by numbered tab buttons.",
+    "kind": "ui",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens the home page or the Services page",
+    "outcome": "Carousel tabs \"1 of 2\"/\"2 of 2\" (home) and four tabs (services) are present",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-06",
+    "charter_id": "CH-01",
+    "area": "Navigation",
+    "rule": "A page address typed without a trailing slash (for example /telemedicine) is redirected with HTTP 301 to the address with a trailing slash.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /telemedicine or /b2b-pharmacy-supply-chain",
+    "outcome": "The first response is 301 and the page ends at /telemedicine/ or /b2b-pharmacy-supply-chain/",
+    "values": [
+      {
+        "name": "redirect status",
+        "value": 301,
+        "unit": "HTTP"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0059",
+      "EV-0065"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-07",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The Services page lists four main areas of expertise (Strategic Consulting, Security Consulting, Cloud, Product Engineering), each with a short description and a Learn More link to its own page.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /services/",
+    "outcome": "Four service cards with Learn More links to /strategic-consulting/, /security-consulting/, /cloud/ and /product-engineering/",
+    "values": [
+      {
+        "name": "main service areas",
+        "value": 4,
+        "unit": "areas"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0009",
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-08",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The Services page says the company offers technology advisory, project management, custom development, value assessments, risk identification, program management and cost estimation/management across the engineering life cycle.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the Services page introduction",
+    "outcome": "The listed consulting and operational support offerings are shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-09",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Strategic Consulting includes five offerings: 360 Degree Business Strategy, Process Optimization, Core Modernization, Sustainability Goals and Enterprise Agility.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /strategic-consulting/",
+    "outcome": "Five \"WHAT WE OFFER\" items are listed",
+    "values": [
+      {
+        "name": "strategic consulting offerings",
+        "value": 5,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0022",
+      "EV-0023"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-10",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Security Consulting offers eight capabilities: Zero Trust Strategy & Readiness, SSE & SASE Architecture, Secure Internet & SaaS Access, Private Application Access, Data Protection, Cloud & Workload Security, AI Security & Governance, and Managed Operations & Experience.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /security-consulting/",
+    "outcome": "Eight capability items are listed under \"WHAT WE OFFER\"",
+    "values": [
+      {
+        "name": "security consulting capabilities",
+        "value": 8,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0024",
+      "EV-0025"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-11",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Security Consulting describes a five-step engagement lifecycle (Advice, Design, Deploy, Operate, Optimise) and says \"No deploy-and-leave engagements\".",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads \"How we engage\" on /security-consulting/",
+    "outcome": "Five lifecycle stages are shown",
+    "values": [
+      {
+        "name": "engagement stages",
+        "value": 5,
+        "unit": "stages"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0025"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-12",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The Security Consulting page has a \"TALK TO A SECURITY ARCHITECT\" button to the Contact Us page and a \"PARTNER WITH US\" link to an in-page #contact anchor.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor clicks the security call-to-action buttons",
+    "outcome": "TALK TO A SECURITY ARCHITECT goes to /contact-us/; PARTNER WITH US goes to #contact on the same page",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0025"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-13",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Security Consulting names AWS, Azure and GCP workloads and Entra ID, Okta and Ping identity integration.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads \"Under the hood\" on /security-consulting/",
+    "outcome": "Named platforms are listed",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0025"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-14",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The Cloud page describes cloud migration, cloud management and continuous testing, and \"The Pursuit Method\" with four pillars: Strong Partnership Ecosystem, IT Optimization and Agility, Tools Implementation and Adjustments, Talent and Expertise.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /cloud/",
+    "outcome": "Cloud service description and four method pillars shown; Get Started goes to /contact-us",
+    "values": [
+      {
+        "name": "method pillars",
+        "value": 4,
+        "unit": "pillars"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0026",
+      "EV-0028"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-15",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Product Engineering lists five stages with three items each: Product Strategy, Product Design, Product Engineering, Product Development, Product Optimization.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /product-engineering/",
+    "outcome": "Five stage groups with three items each are listed",
+    "values": [
+      {
+        "name": "product engineering stages",
+        "value": 5,
+        "unit": "stages"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0029",
+      "EV-0031"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-16",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "Product Engineering features three showcase products (Covid-19 reverse contact tracing platform, Telemedicine, B2B Pharmacy Supply Chain), each with a Read More link to its own page.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /product-engineering/",
+    "outcome": "Read More links go to /covid-19-mobile-application/, /telemedicine and /b2b-pharmacy-supply-chain",
+    "values": [
+      {
+        "name": "featured products",
+        "value": 3,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0031"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-17",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The Telemedicine page says the platform is configurable for clinics, polyclinics, hospitals or solo practices and lists smart scheduling and EHR/EMR integration; GET IN TOUCH goes to Contact Us and MORE SERVICES to Services.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /telemedicine/",
+    "outcome": "Project details, solution and feature list shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0059",
+      "EV-0061"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-18",
+    "charter_id": "CH-01",
+    "area": "Services",
+    "rule": "The B2B Pharmacy Supply Chain page lists six differentiators: Transparency, Innovative Solution, Geo-Fencing Broadcasting, Easy Market Penetration with existing infrastructure, Personalised Customer Experience, Easy Onboarding as supplier or dealer.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /b2b-pharmacy-supply-chain/",
+    "outcome": "Six items under \"WHAT SETS US APART?\"",
+    "values": [
+      {
+        "name": "differentiators",
+        "value": 6,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0065",
+      "EV-0067"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-19",
+    "charter_id": "CH-01",
+    "area": "Industries",
+    "rule": "The site has no separate industries page or menu entry; industries appear only inside project and case-study content (automobile dealership CRM, healthcare telemedicine, pharmacy supply chain, security for Fortune 500 enterprises).",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor looks for an industries section in the menu and footer",
+    "outcome": "No Industries link exists in the header or footer",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-20",
+    "charter_id": "CH-01",
+    "area": "Company",
+    "rule": "The About Us page presents the company as a managed IT services provider helping clients worldwide with comprehensive IT solutions.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /about-us/",
+    "outcome": "Statement \"We are a managed IT services provider...\" is shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0006",
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-21",
+    "charter_id": "CH-01",
+    "area": "Company",
+    "rule": "The About Us page lists six core values: Value Creation, Encourage Partnership, Honesty & Integrity, Open Culture, Respect for Individual, Ethics & Governance.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads \"OUR CORE VALUES\" on /about-us/",
+    "outcome": "Six values with descriptions shown",
+    "values": [
+      {
+        "name": "core values (About Us)",
+        "value": 6,
+        "unit": "values"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-22",
+    "charter_id": "CH-01",
+    "area": "Company",
+    "rule": "The Careers page lists five core values (Honesty & Integrity, Respect & Collaboration, Open Culture, Passion & Creativity, Innovation & Sustainability), which differ in number and names from the six on the About Us page.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor compares the values on /careers/ and /about-us/",
+    "outcome": "Careers shows 5 values; About Us shows 6 values with partly different names",
+    "values": [
+      {
+        "name": "core values (Careers)",
+        "value": 5,
+        "unit": "values"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0037",
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-23",
+    "charter_id": "CH-01",
+    "area": "Company",
+    "rule": "The site states the company has been founded and managed for 25 years by software professionals and serves clients from mid-market to Fortune 100.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the home and Product Engineering pages",
+    "outcome": "\"25 Years\" and \"mid-market to Fortune 100\" statements are shown",
+    "values": [
+      {
+        "name": "years in business as stated",
+        "value": 25,
+        "unit": "years"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0031"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-24",
+    "charter_id": "CH-01",
+    "area": "Company",
+    "rule": "The About Us page publishes a security statement: risk-based security programme, multi-factor authentication, vulnerability and patch management, security monitoring, incident response, and encryption in transit and at rest.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads \"SECURITY AT PURSUIT SOFTWARE\" on /about-us/",
+    "outcome": "Security commitments are shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-25",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The footer lists seven offices: Greater NYC (Princeton, NJ), Bay Area (San Jose, CA), South East & LATAM (Miami, FL), Kolkata, Indore and Shillong in India, and Dublin, Ireland, each with a street address.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reaches the footer block OUR LOCATIONS",
+    "outcome": "Seven offices with addresses are shown on every content page",
+    "values": [
+      {
+        "name": "offices",
+        "value": 7,
+        "unit": "offices"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0008",
+      "EV-0011"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-26",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The Contact Us page publishes the email contact@pursuitsoftware.com and the schedule \"Mon-Fri: 09:00–17:00\"; no general phone number is shown.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /contact-us/",
+    "outcome": "Email address and Daily Schedule shown",
+    "values": [
+      {
+        "name": "opening hours",
+        "value": "Mon-Fri 09:00-17:00",
+        "unit": null
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0039"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-27",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The Contact Us page names five offices beside the form (Greater NYC, Bay Area, South East & LATAM, Kolkata, Indore) while the footer lists seven (adds Shillong and Dublin).",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor compares the Contact Us office list and the footer list",
+    "outcome": "Five offices on Contact Us, seven in the footer",
+    "values": [
+      {
+        "name": "offices on Contact Us page",
+        "value": 5,
+        "unit": "offices"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0039",
+      "EV-0003"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-28",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The Contact Us page embeds a Google Map for Kolkata loaded from google.com (the request was refused by the read-only tool).",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /contact-us/",
+    "outcome": "A map request to google.com/maps/embed is made",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0038"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-29",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The company publishes a Data Protection Officer (name, email compliance@pursuitsoftware.com and an Indian telephone number) on the Cookie Policy, Terms and Privacy pages.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the legal pages",
+    "outcome": "DPO name, email and phone number are shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0047",
+      "EV-0050",
+      "EV-0053"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-30",
+    "charter_id": "CH-01",
+    "area": "Contact channels",
+    "rule": "The company has two LinkedIn links: a global company page in the footer and an India company page on the Contact Us page; no other social links were seen.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor looks for social links",
+    "outcome": "Footer links to linkedin.com/company/pursuit-software; Contact Us also links to in.linkedin.com/company/pursuit-software",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0039"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-31",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "The Careers page describes five benefits: continuous learning, mentoring support, health insurance, profit sharing and travel opportunities.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /careers/",
+    "outcome": "Five benefits are listed under \"What we are offering to creative people?\"",
+    "values": [
+      {
+        "name": "benefits listed",
+        "value": 5,
+        "unit": "items"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0035",
+      "EV-0037"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-32",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "The Careers page leads to open jobs through \"Explore opportunities at Pursuit Software\" (More) to /current-openings/ and to Contact Us through GET IN TOUCH.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor clicks More on /careers/",
+    "outcome": "Goes to /current-openings/",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0037"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-33",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "The Current Openings page shows four job postings (Solution Architect, Software Developer, Quality Engineering Lead twice), each with location, education and skills and an APPLY NOW button that leads to the Join Us application form.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /current-openings/",
+    "outcome": "Four postings listed, each with APPLY NOW linking to /join-us",
+    "values": [
+      {
+        "name": "job postings shown",
+        "value": 4,
+        "unit": "postings"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0040",
+      "EV-0042"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-34",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "Job postings show a stated salary: Solution Architect \"$ 153005\", Software Developer \"$130603\", Quality Engineering Lead \"$ 128856.00 per year\".",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the job postings",
+    "outcome": "Salary figures are published in the posting text",
+    "values": [
+      {
+        "name": "Solution Architect salary",
+        "value": 153005,
+        "unit": "USD"
+      },
+      {
+        "name": "Software Developer salary",
+        "value": 130603,
+        "unit": "USD"
+      },
+      {
+        "name": "Quality Engineering Lead salary",
+        "value": 128856,
+        "unit": "USD per year"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0042"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-35",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "Job postings state the education and experience required: BS with 5 years (Solution Architect), BS with 2 years (Software Developer), MS with 1 year (Quality Engineering Lead), Bachelor’s with 5 years (second Quality Engineering Lead).",
+    "kind": "eligibility",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the job postings",
+    "outcome": "Minimum education and experience shown per role",
+    "values": [
+      {
+        "name": "experience Solution Architect",
+        "value": 5,
+        "unit": "years"
+      },
+      {
+        "name": "experience Software Developer",
+        "value": 2,
+        "unit": "years"
+      },
+      {
+        "name": "experience Quality Engineering Lead (MS)",
+        "value": 1,
+        "unit": "year"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0042"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-36",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "Job postings require willingness to travel and relocate to unanticipated client locations throughout the US, and one posting requires proof of legal authority to work in the U.S.",
+    "kind": "eligibility",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the job postings",
+    "outcome": "Travel/relocation condition on postings; work authorisation on the Quality Engineering Lead (MS) posting",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0042"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-37",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "Job postings tell candidates to mail resumes to Pursuit Software Inc., 100 Overlook Center, 2nd. Floor, Princeton, NJ 08540, in addition to the online APPLY NOW button.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads how to apply",
+    "outcome": "Postal mail resume instruction shown beside APPLY NOW",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0042"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-38",
+    "charter_id": "CH-01",
+    "area": "Careers",
+    "rule": "The hiring process after an application is sent (screening, interviews, response time) is not described on the pages visited.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor looks for hiring steps",
+    "outcome": "No hiring-process steps are shown",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0037",
+      "EV-0042",
+      "EV-0044"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-01",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Contact Us enquiry form has four fields: Email* (required), Name* (required), Phone Number (optional) and \"Type your message here..\" (optional), and a SEND NOW button.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /contact-us/",
+    "outcome": "Email and Name carry the required attribute; Phone and message do not",
+    "values": [
+      {
+        "name": "fields",
+        "value": 4,
+        "unit": "fields"
+      },
+      {
+        "name": "required fields",
+        "value": 2,
+        "unit": "fields"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-02",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Email field of the Contact Us form is an email-type input with maximum length 255 and a pattern that accepts only local@domain.tld addresses; empty shows the browser message \"Please fill out this field.\".",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor focuses the Email field",
+    "outcome": "maxlength=255, type=email, address pattern (field constraints only; typing was refused, so no accepted/rejected pair was seen)",
+    "values": [
+      {
+        "name": "email maxlength",
+        "value": 255,
+        "unit": "characters"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-03",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Phone Number field of the Contact Us form is a tel-type input that accepts only digits and the characters ( ) # & + * - = . with no maximum length and is not required.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor focuses the Phone Number field",
+    "outcome": "pattern [0-9()#&+*-=.]+",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-04",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Name and message fields of the Contact Us form have no maximum length and no format pattern.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor focuses Name or message",
+    "outcome": "No maxlength or pattern attribute present",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-05",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Contact Us form shows a data-privacy acknowledgement that Pursuit Software \"does not store any personal data submitted through this enquiry form other than email and name\" and advises not to include other personal, financial or health information; there is no checkbox for it in the page structure.",
+    "kind": "message",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the text above SEND NOW",
+    "outcome": "Acknowledgement shown as plain text; no checkbox control found",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0039",
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-06",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "The Contact Us form posts to /wp-admin/admin-ajax.php with action brizy_submit_form and has browser validation turned off (novalidate).",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "The form markup is inspected",
+    "outcome": "form action .../admin-ajax.php?action=brizy_submit_form, novalidate=true",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-07",
+    "charter_id": "CH-02",
+    "area": "Contact form",
+    "rule": "Typing into the Contact Us form fields was refused by the exploration tool because the form action name contains the word \"submit\"; no inline validation message could be observed and nothing was sent.",
+    "kind": "message",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "An attempt to fill Email, Name or Phone",
+    "outcome": "Refused with blocklist_action submit; no request sent",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0070",
+      "EV-0071",
+      "EV-0079"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-08",
+    "charter_id": "CH-02",
+    "area": "Job application form",
+    "rule": "The Join Us application form has six inputs, all required: role to apply for (dropdown), Your Name, resume upload, Your Email, Your Phone Number and \"Anything else you want us to know about yourself.\", plus a Submit button.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /join-us/",
+    "outcome": "Text fields show \"Please fill out this field.\"; the file shows \"Please select a file.\"",
+    "values": [
+      {
+        "name": "fields",
+        "value": 6,
+        "unit": "fields"
+      },
+      {
+        "name": "required fields",
+        "value": 6,
+        "unit": "fields"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0044"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-09",
+    "charter_id": "CH-02",
+    "area": "Job application form",
+    "rule": "The resume upload on the Join Us form accepts the file types .jpg, .jpeg, .png, .gif and .pdf (accept attribute); no file size limit is stated on the page.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor chooses a resume file",
+    "outcome": "accept=\".jpg, .jpeg, .png, .gif, .pdf\"",
+    "values": [
+      {
+        "name": "accepted resume types",
+        "value": ".jpg, .jpeg, .png, .gif, .pdf",
+        "unit": null
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0044"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-10",
+    "charter_id": "CH-02",
+    "area": "Job application form",
+    "rule": "The Join Us form shows a consent statement: the applicant consents to Pursuit Software collecting, processing and retaining application details and personal data to assess the application and consider future opportunities, may withdraw consent via contact@pursuitsoftware.com, and will not share sensitive information; no separate checkbox was found.",
+    "kind": "message",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the consent text above Submit",
+    "outcome": "Consent text shown as plain text",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0043",
+      "EV-0044"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-11",
+    "charter_id": "CH-02",
+    "area": "Job application form",
+    "rule": "The Join Us form is protected by an invisible Google reCAPTCHA whose request to google.com was refused by the read-only tool.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /join-us/",
+    "outcome": "reCAPTCHA anchor request is made",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0043"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-12",
+    "charter_id": "CH-02",
+    "area": "Job application form",
+    "rule": "On the Join Us form the Phone Number is required while on the Contact Us form it is optional; the Email field has the same maxlength 255 and address pattern on both forms.",
+    "kind": "validation",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor compares the two forms",
+    "outcome": "Join Us phone required; Contact Us phone not required",
+    "values": [
+      {
+        "name": "email maxlength",
+        "value": 255,
+        "unit": "characters"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0044",
+      "EV-0069"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-13",
+    "charter_id": "CH-02",
+    "area": "Search",
+    "rule": "The header search box submits by GET to /?s=<text>; searching \"QA_AUTO cloud\" gave the heading \"Search Results for QA_AUTO cloud\" with the status text \"No results\".",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor types text in Search and presses Enter",
+    "outcome": "Opens /?s=QA_AUTO+cloud; \"No results\"",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0080",
+      "EV-0082"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-14",
+    "charter_id": "CH-02",
+    "area": "Search",
+    "rule": "A search for \"cloud\" lists pages and posts of the site (for example Cloud, Security Consulting, Terms & Conditions), each with a date, a text excerpt and a Read More link.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /?s=cloud",
+    "outcome": "Result list with titles, dates and excerpts",
+    "values": [],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0084",
+      "EV-0085"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-15",
+    "charter_id": "CH-02",
+    "area": "Search",
+    "rule": "Search result excerpts for Security Consulting and Terms & Conditions begin with raw template text such as \"{{ brizy_dc_global_blocks position=’top’ }}\" and \"{{placeholder content=...}}\".",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /?s=cloud",
+    "outcome": "Page-builder placeholder text appears in result excerpts",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0085"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-16",
+    "charter_id": "CH-02",
+    "area": "Error pages",
+    "rule": "An unknown address (/qa-auto-does-not-exist/) returns HTTP 404 with the title \"Page Not Found - Pursuit Software\", the heading \"Oops! That page can’t be found.\" and the text \"It looks like nothing was found at this location. Maybe try to search for something else?\", with the site menu and a search box.",
+    "kind": "message",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens an address that does not exist",
+    "outcome": "404 status and the message shown",
+    "values": [
+      {
+        "name": "status",
+        "value": 404,
+        "unit": "HTTP"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0086",
+      "EV-0088"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-17",
+    "charter_id": "CH-02",
+    "area": "Error pages",
+    "rule": "The 404 page uses a different header from normal pages: a \"Skip to content\" link, a menu with expandable Services and Careers submenu buttons, a Search button and a search box labelled \"Search for...\".",
+    "kind": "ui",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens the 404 page",
+    "outcome": "Different menu structure with submenu expander buttons",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0088"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH02-18",
+    "charter_id": "CH-02",
+    "area": "Public API",
+    "rule": "The WordPress REST index /wp-json/ opens without login, returns HTTP 200 JSON with the site name \"Pursuit Software\", the description \"In Pursuit of Excellence\" and a list of installed API namespaces.",
+    "kind": "access",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "An anonymous visitor opens /wp-json/",
+    "outcome": "JSON with namespaces (oembed, post-smtp, rankmath, zipwp and others)",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0089",
+      "EV-0091"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-39",
+    "charter_id": "CH-01",
+    "area": "Cookie consent",
+    "rule": "The Cookie Policy says a Cookie Consent Banner appears on first visit to accept or reject non-essential cookies and that preferences can be changed via a \"Manage Cookie Preferences\" link in the footer; neither a banner nor that link was present on the pages visited.",
+    "kind": "message",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A first-time anonymous visitor opens the home page",
+    "outcome": "No cookie banner and no Manage Cookie Preferences link; footer has only Cookie Policy, Terms & Conditions, Privacy Policy",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0047"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-40",
+    "charter_id": "CH-01",
+    "area": "Cookie consent",
+    "rule": "The Cookie Policy defines four cookie types: essential (no consent needed), analytics, functionality and marketing (only with explicit consent), and requires explicit consent for third-party cookies.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the Cookie Policy",
+    "outcome": "Four categories and consent rules shown",
+    "values": [
+      {
+        "name": "cookie categories",
+        "value": 4,
+        "unit": "categories"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0045",
+      "EV-0047"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-41",
+    "charter_id": "CH-01",
+    "area": "Cookie consent",
+    "rule": "The Cookie Policy says visitors are asked again for consent if an update changes the purpose of cookies, and that material changes are announced by a website notice or by email.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "The cookie policy changes",
+    "outcome": "Renewed consent prompt and notification promised",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0047"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-42",
+    "charter_id": "CH-01",
+    "area": "Cookie consent",
+    "rule": "A session cookie PHPSESSID is set with the Secure and HttpOnly flags and SameSite=Lax before any consent choice; blog post pages also request Facebook scripts (connect.facebook.net, refused by the read-only tool).",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens any page",
+    "outcome": "Cookie set on first load; Facebook request on a blog post page",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0002",
+      "EV-0054"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-43",
+    "charter_id": "CH-01",
+    "area": "Legal",
+    "rule": "The Terms & Conditions require users to be at least 18 years old and say they are governed by \"the laws of your State/Country\".",
+    "kind": "eligibility",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads sections 1.1 and 8.1",
+    "outcome": "Minimum age stated; governing law not tied to a named jurisdiction",
+    "values": [
+      {
+        "name": "minimum age",
+        "value": 18,
+        "unit": "years"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0048",
+      "EV-0050"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-44",
+    "charter_id": "CH-01",
+    "area": "Legal",
+    "rule": "The Terms & Conditions refer to account and password responsibilities although no login or account page was found on the public site.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads section 1.2 and looks for a login",
+    "outcome": "Text mentions accounts; no login link in header or footer",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0050",
+      "EV-0003"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-45",
+    "charter_id": "CH-01",
+    "area": "Legal",
+    "rule": "The Terms & Conditions promise at least 30 days notice by email or prominent notice before revised terms take effect and state that Pursuit Software acts as Data Processor under a Data Processing Addendum when customers process third-party personal data.",
+    "kind": "workflow",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Terms are revised",
+    "outcome": "30 days notice; processor role",
+    "values": [
+      {
+        "name": "notice period for terms changes",
+        "value": 30,
+        "unit": "days"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0050"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-46",
+    "charter_id": "CH-01",
+    "area": "Legal",
+    "rule": "The Privacy Policy lists GDPR rights for EEA/UK residents (access, rectification, objection/restriction, portability, withdraw consent) exercised through compliance@pursuitsoftware.com, and says data may be transferred to the United States and India under Standard Contractual Clauses.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads the Privacy Policy",
+    "outcome": "Five rights and transfer safeguards stated",
+    "values": [
+      {
+        "name": "GDPR rights listed",
+        "value": 5,
+        "unit": "rights"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0051",
+      "EV-0053"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-47",
+    "charter_id": "CH-01",
+    "area": "Legal",
+    "rule": "The Privacy Policy says personal data is kept only as long as needed and then deleted or anonymised, without a numeric retention period.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor reads DATA RETENTION",
+    "outcome": "No retention period given",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0053"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-48",
+    "charter_id": "CH-01",
+    "area": "Blogs and case studies",
+    "rule": "Blogs & Insights shows three posts per page across two pages (six posts) with pagination \"1 2\", at /blogs-insights/ and /blogs-insights/bpage/2/.",
+    "kind": "limit",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens /blogs-insights/ and page 2",
+    "outcome": "Page 1 shows 3 posts, page 2 shows 3 other posts; a page beyond 2 was not tried",
+    "values": [
+      {
+        "name": "posts per page",
+        "value": 3,
+        "unit": "posts"
+      },
+      {
+        "name": "pages",
+        "value": 2,
+        "unit": "pages"
+      }
+    ],
+    "sides_seen": "one",
+    "evidence": [
+      "EV-0032",
+      "EV-0034",
+      "EV-0056",
+      "EV-0058"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-49",
+    "charter_id": "CH-01",
+    "area": "Blogs and case studies",
+    "rule": "The case-study category page /category/case-study/ lists three case studies, and a case study shows client, business application, problem, solution, technology, benefits, date and a PREVIOUS link.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor opens the Salesforce Pardot case study (8 July 2022)",
+    "outcome": "Benefits shown: \"25% increase in sales on year to year basis\", \"39% increase in customer lifetime value\", deal closed \"in 3 days in average compared to 5 days previously\"",
+    "values": [
+      {
+        "name": "sales increase",
+        "value": 25,
+        "unit": "%"
+      },
+      {
+        "name": "customer lifetime value increase",
+        "value": 39,
+        "unit": "%"
+      },
+      {
+        "name": "deal closing time now",
+        "value": 3,
+        "unit": "days"
+      },
+      {
+        "name": "deal closing time before",
+        "value": 5,
+        "unit": "days"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0054",
+      "EV-0055",
+      "EV-0062",
+      "EV-0064"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-50",
+    "charter_id": "CH-01",
+    "area": "Blogs and case studies",
+    "rule": "The Blogs & Insights page heading reads \"BLOGS & OUR INSIGHTS\" while the case-study category heading reads \"BLOGS & INSIGHTS\".",
+    "kind": "ui",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor compares the two list pages",
+    "outcome": "Different heading text on similar pages",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0034",
+      "EV-0064"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-51",
+    "charter_id": "CH-01",
+    "area": "Language and region",
+    "rule": "The site is in English only; no language or region switcher appears in the header or footer.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "A visitor looks for language options",
+    "outcome": "No language selector present",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0003",
+      "EV-0008"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-52",
+    "charter_id": "CH-01",
+    "area": "Responsive",
+    "rule": "At 375, 768 and 1440 pixels no horizontal overflow was recorded on any scanned page template, and the home page contains a second icon-based navigation list for small screens.",
+    "kind": "ui",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Each template scanned at three viewports",
+    "outcome": "Overflow check false on all 63 viewport checks",
+    "values": [
+      {
+        "name": "viewports",
+        "value": "375, 768, 1440",
+        "unit": "px"
+      }
+    ],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0002",
+      "EV-0003"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  },
+  {
+    "obr_id": "OBR-CH01-53",
+    "charter_id": "CH-01",
+    "area": "Site security headers",
+    "rule": "Every scanned page is served without the Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options and Referrer-Policy headers; no mixed content was found.",
+    "kind": "data",
+    "roles": [
+      "Anonymous"
+    ],
+    "condition": "Any page is loaded over HTTPS",
+    "outcome": "Four headers absent; PHPSESSID cookie Secure and HttpOnly",
+    "values": [],
+    "sides_seen": "not_applicable",
+    "evidence": [
+      "EV-0002",
+      "EV-0007"
+    ],
+    "spec_hint": null,
+    "notes": ""
+  }
+]

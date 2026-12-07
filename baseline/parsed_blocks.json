@@ -1,0 +1,3579 @@
+
+{
+  "generated_at": "2026-12-04T13:42:51.635Z",
+  "source_dir": "client_docs",
+  "documents": [
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "type": "pdf",
+      "doc_hash": "a85465df353048da",
+      "blocks": 263,
+      "unprocessed": 6
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "B-bc94762c314a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 1",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "BUSINESS REQUIREMENTS DOCUMENT"
+    },
+    {
+      "block_id": "B-823116c087ad",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 2",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Loan Application & Approval System (LAAS)"
+    },
+    {
+      "block_id": "B-4ac8e90aede2",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 3",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Digital Personal Loan Origination A centralized platform for customer applications, eligibility assessment, credit review and loan decisions."
+    },
+    {
+      "block_id": "B-d7750583ccb1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 5",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Document Information Document Version Document Status Business Domain Business Type Product Prepared By Date"
+    },
+    {
+      "block_id": "B-ab78b65ec5fe",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 7",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Details 1.0 Draft – For Review Banking & Financial Services Non-Banking Financial Company (NBFC) Unsecured Personal Loans Business Analysis Team 03 December 2026"
+    },
+    {
+      "block_id": "B-f1bdf2ecc63c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 1 / line 9",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Confidentiality: This document is a project-level business requirements draft prepared from publicly available case-study material. It is not a verified client-approved specification."
+    },
+    {
+      "block_id": "B-3b94564f8dee",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 5",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Document Control"
+    },
+    {
+      "block_id": "B-d1194d1dafd0",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 7",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Version 1.0"
+    },
+    {
+      "block_id": "B-51dca5db4966",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 9",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Date 03-Dec-2026"
+    },
+    {
+      "block_id": "B-56527c01385e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 11",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Author Business Analysis Team"
+    },
+    {
+      "block_id": "B-9769e452ae59",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 13",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Description"
+    },
+    {
+      "block_id": "B-1509ab13d0da",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 14",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Initial BRD draft based on the published LAAS case study."
+    },
+    {
+      "block_id": "B-61028100eaf7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 16",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Status For Review"
+    },
+    {
+      "block_id": "B-c2e77f6c636c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 18",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Table of Contents"
+    },
+    {
+      "block_id": "B-407339f01078",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "page 2 / line 19",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "1. Executive Summary 2. Business Background 3. Business Objectives 4. Project Scope 5. Stakeholders 6. User Roles 7. Business Requirements 8. Business Rules 9. Business Process Flow 10. Application Statuses 11. Non-Functional Business Expectations 12. External System Integrations 13. Business Acceptance Criteria 14. Assumptions and Dependencies 15. Open Business Questions 16. Document Approval Appendix A – Reference Material"
+    },
+    {
+      "block_id": "B-6359b9f35e2f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 3 / line 5",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "1. Executive Summary"
+    },
+    {
+      "block_id": "B-62ee7e4a9890",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "1. Executive Summary / page 3 / line 6",
+      "section_path": [
+        "1. Executive Summary"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The organization intends to develop a Digital Loan Application & Approval System (LAAS) to streamline and automate its personal loan origination process."
+    },
+    {
+      "block_id": "B-284bedf7d0c4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "1. Executive Summary / page 3 / line 7",
+      "section_path": [
+        "1. Executive Summary"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The current process relies on branch visits, basic online forms, manual document verification, spreadsheets and email communication. This can result in longer processing times, inconsistent eligibility decisions, application drop-offs and limited auditability."
+    },
+    {
+      "block_id": "B-edebfbe67df4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "1. Executive Summary / page 3 / line 8",
+      "section_path": [
+        "1. Executive Summary"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The proposed system will provide a centralized digital platform through which customers can apply for personal loans, upload supporting documents and track application status. Internal users will review applications, evaluate eligibility, make lending decisions and manage exceptions."
+    },
+    {
+      "block_id": "B-8f22d5a15e27",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "1. Executive Summary / page 3 / line 9",
+      "section_path": [
+        "1. Executive Summary"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Configurable business rules will support automated eligibility checks and route applications to the appropriate approval authority."
+    },
+    {
+      "block_id": "B-049dd34a54db",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 3 / line 11",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "2. Business Background"
+    },
+    {
+      "block_id": "B-111068970788",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "2. Business Background / page 3 / line 12",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The NBFC currently processes personal loan applications through a partially manual workflow. The business has identified the following challenges:"
+    },
+    {
+      "block_id": "B-fce036978b0e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 1",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Loan application processing takes approximately 5–7 working days."
+    },
+    {
+      "block_id": "B-131400749118",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 2",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Eligibility decisions may vary between credit officers."
+    },
+    {
+      "block_id": "B-1e09ac455659",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 3",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Customers may abandon applications during paper-based document submission."
+    },
+    {
+      "block_id": "B-e386cd3de8eb",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 4",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "There is no centralized mechanism to track application progress."
+    },
+    {
+      "block_id": "B-a5f5d12521bb",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 5",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Manual processing increases operational effort and the possibility of human error."
+    },
+    {
+      "block_id": "B-51d33512d8f8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "2. Business Background / page 3 / line 13 / item 6",
+      "section_path": [
+        "2. Business Background"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Audit records may be insufficient to establish a complete history of decisions and actions."
+    },
+    {
+      "block_id": "B-2f06a10aaf99",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 3 / line 15",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "3. Business Objectives"
+    },
+    {
+      "block_id": "B-84d15cd7bef0",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "3. Business Objectives / page 3 / line 17",
+      "section_path": [
+        "3. Business Objectives"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "ID BO-01 BO-02 BO-03 BO-04 BO-05 BO-06"
+    },
+    {
+      "block_id": "B-bf8e7d4016a6",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "3. Business Objectives / page 3 / line 19",
+      "section_path": [
+        "3. Business Objectives"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Objective Reduce loan processing time Improve manual review efficiency Standardize eligibility decisions Improve application completion Improve transparency Improve auditability"
+    },
+    {
+      "block_id": "B-4a2c85de0076",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "3. Business Objectives / page 3 / line 21",
+      "section_path": [
+        "3. Business Objectives"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Success Criteria Automated decisions within 24 hours Manual review completed within 3 working days All applications evaluated against configured business rules At least 70% of started applications submitted Customers can track application status Application decisions and officer actions are traceable"
+    },
+    {
+      "block_id": "B-73c23dfb1163",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 3 / line 23",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "4. Project Scope"
+    },
+    {
+      "block_id": "B-8cf52919ad7f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "4. Project Scope / page 3 / line 24",
+      "section_path": [
+        "4. Project Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "4.1 In Scope"
+    },
+    {
+      "block_id": "B-ad7be86b2050",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 1",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Customer registration and authentication"
+    },
+    {
+      "block_id": "B-6ff3293280ec",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 2",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Digital personal loan application"
+    },
+    {
+      "block_id": "B-836d66e6cbed",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 3",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Applicant personal and employment information capture"
+    },
+    {
+      "block_id": "B-4766304317db",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 4",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "KYC information capture and verification"
+    },
+    {
+      "block_id": "B-83d333a976a2",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 5",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Loan amount and tenure selection"
+    },
+    {
+      "block_id": "B-4abee5040074",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 6",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "EMI calculation and eligibility pre-check"
+    },
+    {
+      "block_id": "B-3ab464a6294d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 7",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Supporting document upload"
+    },
+    {
+      "block_id": "B-75faed65aedc",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 8",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Automated credit evaluation"
+    },
+    {
+      "block_id": "B-d8f973a9edcd",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 9",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Manual credit officer review"
+    },
+    {
+      "block_id": "B-832b99b54031",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 10",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Loan approval and rejection"
+    },
+    {
+      "block_id": "B-4cb8b2dad092",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 11",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Counter-offer management and additional document requests"
+    },
+    {
+      "block_id": "B-c5e7174b5aee",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 12",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Application status tracking and customer notifications"
+    },
+    {
+      "block_id": "B-6f254a6b4173",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 13",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business-rule and interest-rate configuration"
+    },
+    {
+      "block_id": "B-6170807229a7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.1 In Scope / page 3 / line 25 / item 14",
+      "section_path": [
+        "4. Project Scope",
+        "4.1 In Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Audit logging and reporting"
+    },
+    {
+      "block_id": "B-d92c4bb80dba",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "4. Project Scope / page 4 / line 5",
+      "section_path": [
+        "4. Project Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "4.2 Out of Scope"
+    },
+    {
+      "block_id": "B-b409946e5faa",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 1",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Actual loan disbursement"
+    },
+    {
+      "block_id": "B-8ed38f4ff450",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 2",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Loan repayment collection"
+    },
+    {
+      "block_id": "B-b99f4571c46f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 3",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Home, vehicle and gold loan processing"
+    },
+    {
+      "block_id": "B-c6718bbe0286",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 4",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Co-applicant and guarantor management"
+    },
+    {
+      "block_id": "B-ee8536a2767a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 5",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Development of an independent credit bureau"
+    },
+    {
+      "block_id": "B-af9d26677e0c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "4. Project Scope / 4.2 Out of Scope / page 4 / line 6 / item 6",
+      "section_path": [
+        "4. Project Scope",
+        "4.2 Out of Scope"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Replacement of the existing Loan Management System"
+    },
+    {
+      "block_id": "B-ade7b3b9c272",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 4 / line 8",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "5. Stakeholders"
+    },
+    {
+      "block_id": "B-e802fa9ab269",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "5. Stakeholders / page 4 / line 9",
+      "section_path": [
+        "5. Stakeholders"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Stakeholder Applicant / Customer Credit Officer Senior Credit Officer Credit Risk Manager System Administrator Compliance Team Business Management Technology Team"
+    },
+    {
+      "block_id": "B-b6cd293de21c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "5. Stakeholders / page 4 / line 11",
+      "section_path": [
+        "5. Stakeholders"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Responsibility Submit loan applications and track progress. Review applications and make lending decisions. Review high-value or escalated applications. Define and maintain credit eligibility rules. Manage system configuration and user access. Ensure regulatory, privacy and audit requirements are addressed. Monitor business performance and operational efficiency. Develop, maintain and integrate the application."
+    },
+    {
+      "block_id": "B-198ff5ad702c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 4 / line 13",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "6. User Roles"
+    },
+    {
+      "block_id": "B-8d0f51d2b8a1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 14",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Role Applicant Credit Officer Senior Credit Officer System Administrator Credit Risk Manager"
+    },
+    {
+      "block_id": "B-00fa66f2aab5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 16",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Key Responsibilities"
+    },
+    {
+      "block_id": "B-4b4d753442ac",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 17",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Register and authenticate; submit applications; upload documents; track status; respond to information requests; view offers and decisions."
+    },
+    {
+      "block_id": "B-ffad1f002171",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 18",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Access assigned applications; review information and documents; view credit evaluation; approve/reject within authority; request documents; issue counter-offers."
+    },
+    {
+      "block_id": "B-f8de0dc07332",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 19",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Review applications exceeding standard approval limits; approve/reject high-value applications; review escalations."
+    },
+    {
+      "block_id": "B-9d9f261b811f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 20",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Manage users and roles; configure eligibility rules; maintain interest-rate grids and system settings."
+    },
+    {
+      "block_id": "B-534fe4e73f56",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "6. User Roles / page 4 / line 21",
+      "section_path": [
+        "6. User Roles"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Define eligibility thresholds; maintain scoring parameters; review risk outcomes; manage business-rule versions."
+    },
+    {
+      "block_id": "B-3559225575d3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 4 / line 23",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "7. Business Requirements"
+    },
+    {
+      "block_id": "B-5ac279a987ae",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / page 4 / line 24",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The following requirements describe the business capabilities expected from the proposed application. Priority is indicated as High or Medium."
+    },
+    {
+      "block_id": "B-c7b3e15bf867",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 4 / line 26",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.1 Customer Registration and Authentication"
+    },
+    {
+      "block_id": "B-83c22510a698",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 28",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-f0180e7f6a06",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 30",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Priority"
+    },
+    {
+      "block_id": "B-acbabffc481b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 32",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-001",
+      "client_id": "BR-001",
+      "text": "BR-001"
+    },
+    {
+      "block_id": "B-1bb1b0da321b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 34",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-001",
+      "client_id": null,
+      "text": "The system shall allow customers to access the application using their registered mobile number."
+    },
+    {
+      "block_id": "B-59f50a7a631e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 36",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-001",
+      "client_id": null,
+      "text": "High"
+    },
+    {
+      "block_id": "B-9a7dd595adc3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 38",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-002",
+      "client_id": "BR-002",
+      "text": "BR-002"
+    },
+    {
+      "block_id": "B-5146480ae03d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 40",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-002",
+      "client_id": null,
+      "text": "The system shall authenticate customers using an OTP-based verification mechanism."
+    },
+    {
+      "block_id": "B-6506331320d0",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 42",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-002",
+      "client_id": null,
+      "text": "High"
+    },
+    {
+      "block_id": "B-b00775d7f4b1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 44",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-003",
+      "client_id": "BR-003",
+      "text": "BR-003"
+    },
+    {
+      "block_id": "B-ddf00048872f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 46",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-003",
+      "client_id": null,
+      "text": "The system shall prevent unauthorized access to customer information."
+    },
+    {
+      "block_id": "B-ac3758155382",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 48",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-003",
+      "client_id": null,
+      "text": "High"
+    },
+    {
+      "block_id": "B-e95e0e509f01",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 50",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-004",
+      "client_id": "BR-004",
+      "text": "BR-004"
+    },
+    {
+      "block_id": "B-975206d1b2df",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 52",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-004",
+      "client_id": null,
+      "text": "The system shall allow authenticated customers to access their existing applications."
+    },
+    {
+      "block_id": "B-c50f60cf7232",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.1 Customer Registration and Authentication / page 4 / line 54",
+      "section_path": [
+        "7. Business Requirements",
+        "7.1 Customer Registration and Authentication"
+      ],
+      "story_id": "BR-004",
+      "client_id": null,
+      "text": "High"
+    },
+    {
+      "block_id": "B-f8fb5faa4a27",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 5 / line 5",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.2 Loan Application Management"
+    },
+    {
+      "block_id": "B-414a56c1ba75",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 7",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-e983292c5db8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 9",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-005",
+      "client_id": "BR-005",
+      "text": "BR-005"
+    },
+    {
+      "block_id": "B-d4e669ea942b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 11",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-005",
+      "client_id": null,
+      "text": "The system shall allow customers to initiate a new personal loan application."
+    },
+    {
+      "block_id": "B-ae386a245031",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 13",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-006",
+      "client_id": "BR-006",
+      "text": "BR-006"
+    },
+    {
+      "block_id": "B-7f782ae2c134",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 15",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-006",
+      "client_id": null,
+      "text": "The system shall capture applicant personal information, including name, date of birth, mobile number and address."
+    },
+    {
+      "block_id": "B-afe73c9c020e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 17",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-007",
+      "client_id": "BR-007",
+      "text": "BR-007"
+    },
+    {
+      "block_id": "B-ff678bd13334",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 19",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-007",
+      "client_id": null,
+      "text": "The system shall capture employment details and monthly income information."
+    },
+    {
+      "block_id": "B-cc497e99273f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 21",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-008",
+      "client_id": "BR-008",
+      "text": "BR-008"
+    },
+    {
+      "block_id": "B-5659a88683a8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 23",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-008",
+      "client_id": null,
+      "text": "The system shall allow customers to select the requested loan amount and repayment tenure."
+    },
+    {
+      "block_id": "B-771ef0bdb0f5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 25",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-009",
+      "client_id": "BR-009",
+      "text": "BR-009"
+    },
+    {
+      "block_id": "B-ad6ccf92c814",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 27",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-009",
+      "client_id": null,
+      "text": "The system shall calculate the proposed monthly EMI based on loan amount, interest rate and tenure."
+    },
+    {
+      "block_id": "B-4f93065cc371",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 29",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-010",
+      "client_id": "BR-010",
+      "text": "BR-010"
+    },
+    {
+      "block_id": "B-27606c498a6d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 31",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-010",
+      "client_id": null,
+      "text": "The system shall allow customers to review their application information before submission."
+    },
+    {
+      "block_id": "B-74fae0fdad8b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 33",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-011",
+      "client_id": "BR-011",
+      "text": "BR-011"
+    },
+    {
+      "block_id": "B-93995a3bc675",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 35",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-011",
+      "client_id": null,
+      "text": "The system shall provide an eligibility pre-check before final submission."
+    },
+    {
+      "block_id": "B-5e34981ded58",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 37",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-011",
+      "client_id": null,
+      "text": "Priority High High"
+    },
+    {
+      "block_id": "B-7b2a5da460c5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 38",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-011",
+      "client_id": null,
+      "text": "High High High"
+    },
+    {
+      "block_id": "B-a699d8f19284",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.2 Loan Application Management / page 5 / line 39",
+      "section_path": [
+        "7. Business Requirements",
+        "7.2 Loan Application Management"
+      ],
+      "story_id": "BR-011",
+      "client_id": null,
+      "text": "High High"
+    },
+    {
+      "block_id": "B-730b247983b5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 5 / line 41",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.3 KYC and Document Management"
+    },
+    {
+      "block_id": "B-b231c04d5242",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 43",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-b38035c1ed7f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 45",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-012",
+      "client_id": "BR-012",
+      "text": "BR-012"
+    },
+    {
+      "block_id": "B-2ef9303ab8be",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 47",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-012",
+      "client_id": null,
+      "text": "The system shall capture PAN information for identity verification."
+    },
+    {
+      "block_id": "B-0a49502acec3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 49",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-013",
+      "client_id": "BR-013",
+      "text": "BR-013"
+    },
+    {
+      "block_id": "B-7bb47b30123c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 51",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-013",
+      "client_id": null,
+      "text": "The system shall support identity verification using the configured identity verification service."
+    },
+    {
+      "block_id": "B-05f86974c8db",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 53",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-014",
+      "client_id": "BR-014",
+      "text": "BR-014"
+    },
+    {
+      "block_id": "B-773d676967d5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 55",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-014",
+      "client_id": null,
+      "text": "The system shall validate whether the applicant's PAN details match the submitted identity information."
+    },
+    {
+      "block_id": "B-6b6493ef3e36",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 57",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-015",
+      "client_id": "BR-015",
+      "text": "BR-015"
+    },
+    {
+      "block_id": "B-e0159532eeae",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 59",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-015",
+      "client_id": null,
+      "text": "The system shall allow applicants to upload supporting documents."
+    },
+    {
+      "block_id": "B-139d75a90fcb",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 61",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-016",
+      "client_id": "BR-016",
+      "text": "BR-016"
+    },
+    {
+      "block_id": "B-00f78a043dbe",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 63",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-016",
+      "client_id": null,
+      "text": "The system shall allow credit officers to review submitted documents."
+    },
+    {
+      "block_id": "B-a1de9e6df741",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 65",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-017",
+      "client_id": "BR-017",
+      "text": "BR-017"
+    },
+    {
+      "block_id": "B-b7cbced2e07a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 67",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-017",
+      "client_id": null,
+      "text": "The system shall allow credit officers to request additional documents when required."
+    },
+    {
+      "block_id": "B-53f0516f956d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 69",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-017",
+      "client_id": null,
+      "text": "Priority High High High"
+    },
+    {
+      "block_id": "B-3add98d28206",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.3 KYC and Document Management / page 5 / line 70",
+      "section_path": [
+        "7. Business Requirements",
+        "7.3 KYC and Document Management"
+      ],
+      "story_id": "BR-017",
+      "client_id": null,
+      "text": "High High High"
+    },
+    {
+      "block_id": "B-e74ac2295a9a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 5 / line 72",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.4 Credit Evaluation and Eligibility"
+    },
+    {
+      "block_id": "B-71a9e27d5888",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 74",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-6d41d1e2efb2",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 76",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-018",
+      "client_id": "BR-018",
+      "text": "BR-018"
+    },
+    {
+      "block_id": "B-40f0d779659d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 78",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-018",
+      "client_id": null,
+      "text": "The system shall evaluate applicant eligibility using configurable business rules."
+    },
+    {
+      "block_id": "B-fa4b04769cd7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 80",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-019",
+      "client_id": "BR-019",
+      "text": "BR-019"
+    },
+    {
+      "block_id": "B-30788f4ba8e3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 82",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-019",
+      "client_id": null,
+      "text": "The system shall retrieve the applicant's credit bureau score through the configured integration interface."
+    },
+    {
+      "block_id": "B-14244f7398a9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 84",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-020",
+      "client_id": "BR-020",
+      "text": "BR-020"
+    },
+    {
+      "block_id": "B-19948402bf25",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 86",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-020",
+      "client_id": null,
+      "text": "The system shall calculate the applicant's Fixed Obligation to Income Ratio (FOIR)."
+    },
+    {
+      "block_id": "B-745f0c51e6bc",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 88",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-021",
+      "client_id": "BR-021",
+      "text": "BR-021"
+    },
+    {
+      "block_id": "B-46c0e157f6ad",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 90",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-021",
+      "client_id": null,
+      "text": "The system shall evaluate the applicant's age, income, credit score and repayment capacity."
+    },
+    {
+      "block_id": "B-b54ecea8c91c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 92",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-022",
+      "client_id": "BR-022",
+      "text": "BR-022"
+    },
+    {
+      "block_id": "B-e03372e412b8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 94",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-022",
+      "client_id": null,
+      "text": "The system shall identify applicants with recent defaults or write-offs."
+    },
+    {
+      "block_id": "B-89d55c07d792",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 96",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-023",
+      "client_id": "BR-023",
+      "text": "BR-023"
+    },
+    {
+      "block_id": "B-e45c9328d3b9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 98",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-023",
+      "client_id": null,
+      "text": "The system shall identify applicants appearing on the internal negative list."
+    },
+    {
+      "block_id": "B-b4ca1398a6cc",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 100",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-024",
+      "client_id": "BR-024",
+      "text": "BR-024"
+    },
+    {
+      "block_id": "B-b11e774a839d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 102",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-024",
+      "client_id": null,
+      "text": "The system shall calculate a credit risk score and assign an appropriate risk grade."
+    },
+    {
+      "block_id": "B-0af887d12f2e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 104",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-025",
+      "client_id": "BR-025",
+      "text": "BR-025"
+    },
+    {
+      "block_id": "B-c018afa90de5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 106",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-025",
+      "client_id": null,
+      "text": "The system shall automatically reject applications that fail mandatory eligibility rules."
+    },
+    {
+      "block_id": "B-1781a553d9dd",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 108",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-026",
+      "client_id": "BR-026",
+      "text": "BR-026"
+    },
+    {
+      "block_id": "B-34d3d4a4f6a8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 110",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-026",
+      "client_id": null,
+      "text": "The system shall automatically approve applications that satisfy all straight-through processing criteria."
+    },
+    {
+      "block_id": "B-f5dde8228742",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 112",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-027",
+      "client_id": "BR-027",
+      "text": "BR-027"
+    },
+    {
+      "block_id": "B-df471d094ee1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 114",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-027",
+      "client_id": null,
+      "text": "Applications requiring additional assessment shall be routed to the appropriate credit officer queue."
+    },
+    {
+      "block_id": "B-3b8204d6f8fa",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 116",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-027",
+      "client_id": null,
+      "text": "Priority High High"
+    },
+    {
+      "block_id": "B-78ee265956cf",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 117",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-027",
+      "client_id": null,
+      "text": "High High High High High High High"
+    },
+    {
+      "block_id": "B-18e89aa4fc98",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.4 Credit Evaluation and Eligibility / page 5 / line 118",
+      "section_path": [
+        "7. Business Requirements",
+        "7.4 Credit Evaluation and Eligibility"
+      ],
+      "story_id": "BR-027",
+      "client_id": null,
+      "text": "High"
+    },
+    {
+      "block_id": "B-6ae09c338dec",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 6 / line 5",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.5 Credit Officer Management"
+    },
+    {
+      "block_id": "B-9e742a625952",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 7",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-906e5a3be077",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 9",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-028",
+      "client_id": "BR-028",
+      "text": "BR-028"
+    },
+    {
+      "block_id": "B-67122536f0f6",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 11",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-028",
+      "client_id": null,
+      "text": "The system shall provide credit officers with a centralized application review queue."
+    },
+    {
+      "block_id": "B-811fe6a36590",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 13",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-029",
+      "client_id": "BR-029",
+      "text": "BR-029"
+    },
+    {
+      "block_id": "B-448d579c515d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 15",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-029",
+      "client_id": null,
+      "text": "Credit officers shall be able to view applicant information, submitted documents and credit evaluation results."
+    },
+    {
+      "block_id": "B-0b34d1ba0933",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 17",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-030",
+      "client_id": "BR-030",
+      "text": "BR-030"
+    },
+    {
+      "block_id": "B-f243089ae703",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 19",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-030",
+      "client_id": null,
+      "text": "Credit officers shall be able to approve eligible applications within their approval authority."
+    },
+    {
+      "block_id": "B-d03038fecea4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 21",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-031",
+      "client_id": "BR-031",
+      "text": "BR-031"
+    },
+    {
+      "block_id": "B-8678accc24b3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 23",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-031",
+      "client_id": null,
+      "text": "Credit officers shall be able to reject applications with an appropriate rejection reason."
+    },
+    {
+      "block_id": "B-f32d35b52516",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 25",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-032",
+      "client_id": "BR-032",
+      "text": "BR-032"
+    },
+    {
+      "block_id": "B-c1ee857cb3bd",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 27",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-032",
+      "client_id": null,
+      "text": "Credit officers shall be able to issue counter-offers with revised loan terms."
+    },
+    {
+      "block_id": "B-d8aa3125235c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 29",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-033",
+      "client_id": "BR-033",
+      "text": "BR-033"
+    },
+    {
+      "block_id": "B-f79e9f809077",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 31",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-033",
+      "client_id": null,
+      "text": "Credit officers shall be able to request additional information or documents from applicants."
+    },
+    {
+      "block_id": "B-9d5dcc67e60b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 33",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-034",
+      "client_id": "BR-034",
+      "text": "BR-034"
+    },
+    {
+      "block_id": "B-bba8fffc60df",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.5 Credit Officer Management / page 6 / line 35",
+      "section_path": [
+        "7. Business Requirements",
+        "7.5 Credit Officer Management"
+      ],
+      "story_id": "BR-034",
+      "client_id": null,
+      "text": "Applications exceeding the officer's approval authority shall be escalated to a senior credit officer."
+    },
+    {
+      "block_id": "B-fe0daf74f7b2",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 6 / line 37",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.6 Application Tracking and Notifications"
+    },
+    {
+      "block_id": "B-a318554a93c9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 39",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-6abf10982402",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 41",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-035",
+      "client_id": "BR-035",
+      "text": "BR-035"
+    },
+    {
+      "block_id": "B-fcb978f5838e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 43",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-035",
+      "client_id": null,
+      "text": "Customers shall be able to track the current status of their loan applications."
+    },
+    {
+      "block_id": "B-2dc8c71edc6a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 45",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-036",
+      "client_id": "BR-036",
+      "text": "BR-036"
+    },
+    {
+      "block_id": "B-0c0927267285",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 47",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-036",
+      "client_id": null,
+      "text": "The system shall update application status following important processing events."
+    },
+    {
+      "block_id": "B-d13a1e992df0",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 49",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-037",
+      "client_id": "BR-037",
+      "text": "BR-037"
+    },
+    {
+      "block_id": "B-d78e28d74302",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 51",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-037",
+      "client_id": null,
+      "text": "Customers shall be notified when additional documents or information are required."
+    },
+    {
+      "block_id": "B-714031d8c938",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 53",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-038",
+      "client_id": "BR-038",
+      "text": "BR-038"
+    },
+    {
+      "block_id": "B-62dac048bfda",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.6 Application Tracking and Notifications / page 6 / line 55",
+      "section_path": [
+        "7. Business Requirements",
+        "7.6 Application Tracking and Notifications"
+      ],
+      "story_id": "BR-038",
+      "client_id": null,
+      "text": "Customers shall be notified when their applications are approved or rejected."
+    },
+    {
+      "block_id": "B-dc3bb29f3b38",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "7. Business Requirements / page 6 / line 57",
+      "section_path": [
+        "7. Business Requirements"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "7.7 Administration and Audit"
+    },
+    {
+      "block_id": "B-79450d33e993",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 59",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Requirement ID Business Requirement"
+    },
+    {
+      "block_id": "B-5d3dfbe38f17",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 61",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-039",
+      "client_id": "BR-039",
+      "text": "BR-039"
+    },
+    {
+      "block_id": "B-a6ea1d980f41",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 63",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-039",
+      "client_id": null,
+      "text": "Authorized administrators shall be able to configure credit eligibility rules."
+    },
+    {
+      "block_id": "B-403f9161143f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 65",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-040",
+      "client_id": "BR-040",
+      "text": "BR-040"
+    },
+    {
+      "block_id": "B-67abe4ebf062",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 67",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-040",
+      "client_id": null,
+      "text": "Authorized administrators shall be able to maintain interest rate grids."
+    },
+    {
+      "block_id": "B-d18774e28fb8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 69",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-041",
+      "client_id": "BR-041",
+      "text": "BR-041"
+    },
+    {
+      "block_id": "B-2d16705ac54a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 71",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-041",
+      "client_id": null,
+      "text": "The system shall maintain version history for configured business rules."
+    },
+    {
+      "block_id": "B-db3fc7426760",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 73",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-042",
+      "client_id": "BR-042",
+      "text": "BR-042"
+    },
+    {
+      "block_id": "B-0b131cdfc266",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 75",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-042",
+      "client_id": null,
+      "text": "The system shall record important application and credit officer activities in an audit log."
+    },
+    {
+      "block_id": "B-a3c6b66125cd",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 77",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": "BR-043",
+      "text": "BR-043"
+    },
+    {
+      "block_id": "B-daee24275dc7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 79",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": null,
+      "text": "Authorized users shall be able to access application and operational reports."
+    },
+    {
+      "block_id": "B-fc9ec3462aed",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 81",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": null,
+      "text": "Priority High High"
+    },
+    {
+      "block_id": "B-cc04201d92f5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 82",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": null,
+      "text": "High High Medium High High"
+    },
+    {
+      "block_id": "B-94df3b9ab1f4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 83",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": null,
+      "text": "Priority High High High High"
+    },
+    {
+      "block_id": "B-446db0f74edd",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "7. Business Requirements / 7.7 Administration and Audit / page 6 / line 84",
+      "section_path": [
+        "7. Business Requirements",
+        "7.7 Administration and Audit"
+      ],
+      "story_id": "BR-043",
+      "client_id": null,
+      "text": "Priority High High High High Medium"
+    },
+    {
+      "block_id": "B-b676c661f549",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 6 / line 86",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "8. Business Rules"
+    },
+    {
+      "block_id": "B-b1ba77a7a13a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / page 6 / line 87",
+      "section_path": [
+        "8. Business Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The thresholds below are illustrative values stated in the source project's version 1.0 business rules. They must be confirmed by the business before production use."
+    },
+    {
+      "block_id": "B-dea36aad7b5c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "8. Business Rules / page 7 / line 5",
+      "section_path": [
+        "8. Business Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "8.1 Mandatory Eligibility Rules"
+    },
+    {
+      "block_id": "B-f452cebcfd6d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 7",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Rule ID"
+    },
+    {
+      "block_id": "B-28df759c2416",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 9",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Rule"
+    },
+    {
+      "block_id": "B-8342bdd4d47d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 11",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H01",
+      "client_id": "BR-H01",
+      "text": "BR-H01"
+    },
+    {
+      "block_id": "B-e638ab3c0aaa",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 13",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H01",
+      "client_id": null,
+      "text": "Applicant age must be between 21 and 60 years."
+    },
+    {
+      "block_id": "B-9d6ba20d3af5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 15",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H02",
+      "client_id": "BR-H02",
+      "text": "BR-H02"
+    },
+    {
+      "block_id": "B-6a1ff6cc0b16",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 17",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H02",
+      "client_id": null,
+      "text": "Minimum monthly income: s20,000 for salaried applicants and s30,000 for self-employed applicants."
+    },
+    {
+      "block_id": "B-99a3049487a6",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 19",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H03",
+      "client_id": "BR-H03",
+      "text": "BR-H03"
+    },
+    {
+      "block_id": "B-5ba467fc0f84",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 21",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H03",
+      "client_id": null,
+      "text": "Credit bureau score must be at least 650."
+    },
+    {
+      "block_id": "B-6fda5a67df1b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 23",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H04",
+      "client_id": "BR-H04",
+      "text": "BR-H04"
+    },
+    {
+      "block_id": "B-b2c109dab7af",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 25",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H04",
+      "client_id": null,
+      "text": "No active default or write-off within the previous 24 months."
+    },
+    {
+      "block_id": "B-e90013c33a2a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 27",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H05",
+      "client_id": "BR-H05",
+      "text": "BR-H05"
+    },
+    {
+      "block_id": "B-29fb98f2c18d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 29",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H05",
+      "client_id": null,
+      "text": "PAN must be verified and applicant name must match."
+    },
+    {
+      "block_id": "B-723ae996ed83",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 31",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H06",
+      "client_id": "BR-H06",
+      "text": "BR-H06"
+    },
+    {
+      "block_id": "B-9a714d34144a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 33",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H06",
+      "client_id": null,
+      "text": "Identity verification must be successful."
+    },
+    {
+      "block_id": "B-79cddecf721a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 35",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H07",
+      "client_id": "BR-H07",
+      "text": "BR-H07"
+    },
+    {
+      "block_id": "B-e8af11bb8b78",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 37",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H07",
+      "client_id": null,
+      "text": "Post-loan FOIR must not exceed 60%."
+    },
+    {
+      "block_id": "B-75d2c0f60bb9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 39",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H08",
+      "client_id": "BR-H08",
+      "text": "BR-H08"
+    },
+    {
+      "block_id": "B-e582044da024",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 41",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H08",
+      "client_id": null,
+      "text": "Applicant must not appear on the internal negative list."
+    },
+    {
+      "block_id": "B-ad5839ced045",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 43",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H08",
+      "client_id": null,
+      "text": "Expected Outcome Reject if not satisfied Reject if not satisfied"
+    },
+    {
+      "block_id": "B-3c66628ddbea",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.1 Mandatory Eligibility Rules / page 7 / line 44",
+      "section_path": [
+        "8. Business Rules",
+        "8.1 Mandatory Eligibility Rules"
+      ],
+      "story_id": "BR-H08",
+      "client_id": null,
+      "text": "Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied Reject if not satisfied"
+    },
+    {
+      "block_id": "B-58ccd06f62f1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "8. Business Rules / page 7 / line 46",
+      "section_path": [
+        "8. Business Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "8.2 Credit Risk Assessment"
+    },
+    {
+      "block_id": "B-d279525e85b9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 47",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The system shall calculate a risk score using credit bureau score, FOIR, employment type and stability, and loan-to-income ratio. The applicant shall be assigned a risk grade as follows:"
+    },
+    {
+      "block_id": "B-aa4d330a6c24",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 49",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Total Score"
+    },
+    {
+      "block_id": "B-3c7753698f70",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 51",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Risk Grade"
+    },
+    {
+      "block_id": "B-fcb6cd8dad62",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 53",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "85–100"
+    },
+    {
+      "block_id": "B-69c81094802c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 55",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "A"
+    },
+    {
+      "block_id": "B-ddc68090bfb1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 57",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "70–84"
+    },
+    {
+      "block_id": "B-09c1cd8a354a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 59",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "B"
+    },
+    {
+      "block_id": "B-85149c3b75ca",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 61",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "55–69"
+    },
+    {
+      "block_id": "B-a183ddb2a56d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 63",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "C"
+    },
+    {
+      "block_id": "B-53399279afed",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 65",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Below 55"
+    },
+    {
+      "block_id": "B-172ec6006422",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.2 Credit Risk Assessment / page 7 / line 67",
+      "section_path": [
+        "8. Business Rules",
+        "8.2 Credit Risk Assessment"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "D"
+    },
+    {
+      "block_id": "B-e0096ee8c75e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "8. Business Rules / page 7 / line 69",
+      "section_path": [
+        "8. Business Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "8.3 Loan Decision Rules"
+    },
+    {
+      "block_id": "B-0ce913ddabf7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 70",
+      "section_path": [
+        "8. Business Rules",
+        "8.3 Loan Decision Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Condition Any mandatory eligibility rule fails All mandatory rules pass; credit score ≥750; FOIR ≤40%; loan amount ≤s5,00,000 All mandatory rules pass; Grade A or B; loan amount ≤s5,00,000, but automatic approval criteria are not met All mandatory rules pass; loan amount exceeds s5,00,000 All mandatory rules pass; Grade C or D"
+    },
+    {
+      "block_id": "B-5ec0c87ef6b3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 72",
+      "section_path": [
+        "8. Business Rules",
+        "8.3 Loan Decision Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Expected Decision Automatic rejection Automatic approval Manual credit review"
+    },
+    {
+      "block_id": "B-de580846fcd1",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "8. Business Rules / 8.3 Loan Decision Rules / page 7 / line 73",
+      "section_path": [
+        "8. Business Rules",
+        "8.3 Loan Decision Rules"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Senior credit review Manual review with high-risk flag"
+    },
+    {
+      "block_id": "B-556518a8f78e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 7 / line 75",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "9. Business Process Flow"
+    },
+    {
+      "block_id": "B-4c5639e66549",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "9. Business Process Flow / page 7 / line 76",
+      "section_path": [
+        "9. Business Process Flow"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "1. Customer accesses the loan application portal. 2. Customer authenticates using mobile number and OTP. 3. Customer enters personal and employment information. 4. Customer selects loan amount and tenure; system calculates proposed EMI. 5. Customer completes KYC information and uploads supporting documents. 6. Customer reviews and submits the application. 7. System validates submitted information and retrieves credit bureau information through the configured interface. 8. System evaluates mandatory eligibility rules, calculates credit score and assigns a risk grade. 9. System determines the outcome: automatic approval, automatic rejection or manual credit review."
+    },
+    {
+      "block_id": "B-284631bc91ed",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "9. Business Process Flow / page 8 / line 5",
+      "section_path": [
+        "9. Business Process Flow"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "10. Credit officer reviews routed applications and may approve, reject, request documents or issue a counter-offer. 11. Customer receives the decision and can track application status. 12. Approved loan information is handed over to the existing Loan Management System. 13. Relevant activities are recorded in the audit log."
+    },
+    {
+      "block_id": "B-12b371a208b0",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 8 / line 7",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "10. Application Statuses"
+    },
+    {
+      "block_id": "B-10390f6596f5",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "10. Application Statuses / page 8 / line 9",
+      "section_path": [
+        "10. Application Statuses"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Status Draft Submitted Under Verification Under Credit Review Additional Documents Required Approved Rejected Counter-Offer Issued"
+    },
+    {
+      "block_id": "B-15eb5e3bedf6",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "10. Application Statuses / page 8 / line 11",
+      "section_path": [
+        "10. Application Statuses"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Description Application initiated but not submitted. Application successfully submitted. KYC and supporting information are being verified. Application is awaiting credit assessment. Further information is required. Loan application approved. Loan application rejected. Revised loan terms offered to applicant."
+    },
+    {
+      "block_id": "B-033fdfc09641",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 8 / line 13",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "11. Non-Functional Business Expectations"
+    },
+    {
+      "block_id": "B-d2a981832089",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "11. Non-Functional Business Expectations / page 8 / line 15",
+      "section_path": [
+        "11. Non-Functional Business Expectations"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Category Security Performance Availability Auditability Scalability Usability Maintainability Data Integrity"
+    },
+    {
+      "block_id": "B-dc56c9946f72",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "11. Non-Functional Business Expectations / page 8 / line 17",
+      "section_path": [
+        "11. Non-Functional Business Expectations"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Expectation Customer financial and personal information must be protected against unauthorized access. The application should provide a responsive experience during application submission and review. The application should remain accessible during defined business operating hours. Important decisions and user activities must be traceable. The system should support increasing application volumes. The customer portal should be simple and accessible across desktop and mobile devices. Business rules and interest rates should be configurable without application code changes. Customer information and application records must remain consistent across the system."
+    },
+    {
+      "block_id": "B-6d6f174d678b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 8 / line 19",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "12. External System Integrations"
+    },
+    {
+      "block_id": "B-08482ad26ff9",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "12. External System Integrations / page 8 / line 21",
+      "section_path": [
+        "12. External System Integrations"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Integration KYC / Identity Verification Service Credit Bureau Notification Service Existing Loan Management System Document Storage Service"
+    },
+    {
+      "block_id": "B-0a5a85a4b8b4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "12. External System Integrations / page 8 / line 23",
+      "section_path": [
+        "12. External System Integrations"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Purpose Verify applicant identity and PAN information. Retrieve credit score and credit history. Send OTPs and application status notifications. Transfer approved loan information. Store and retrieve uploaded supporting documents."
+    },
+    {
+      "block_id": "B-b429161aff5b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "12. External System Integrations / page 8 / line 25",
+      "section_path": [
+        "12. External System Integrations"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The exact providers, technical interfaces and integration mechanisms will be finalized during solution design."
+    },
+    {
+      "block_id": "B-0f275b8de20b",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 8 / line 27",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "13. Business Acceptance Criteria"
+    },
+    {
+      "block_id": "B-0acef556b267",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "13. Business Acceptance Criteria / page 8 / line 28",
+      "section_path": [
+        "13. Business Acceptance Criteria"
+      ],
+      "story_id": "AC-01",
+      "client_id": "AC-01",
+      "text": "AC-01. Customers can successfully authenticate and submit personal loan applications."
+    },
+    {
+      "block_id": "B-6a33598cbf8c",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "13. Business Acceptance Criteria / page 9 / line 5",
+      "section_path": [
+        "13. Business Acceptance Criteria"
+      ],
+      "story_id": "AC-02",
+      "client_id": "AC-02",
+      "text": "AC-02. Customers can provide all mandatory personal, employment and loan information. AC-03. The system correctly calculates EMI and FOIR based on the defined formulas. AC-04. The system validates applicants against all mandatory eligibility rules. AC-05. The system correctly calculates credit risk scores and assigns risk grades. AC-06. Applications meeting automatic approval criteria are routed for automatic approval. AC-07. Applications failing mandatory eligibility rules are automatically rejected. AC-08. Applications requiring manual assessment are routed to the appropriate credit officer. AC-09. Credit officers can approve, reject, request documents and issue counter-offers. AC-10. Customers can track their application status. AC-11. Relevant application decisions and officer activities are recorded in the audit log. AC-12. Approved loan information can be transferred to the existing Loan Management System through the agreed integration."
+    },
+    {
+      "block_id": "B-077382df6009",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 9 / line 7",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "14. Assumptions and Dependencies"
+    },
+    {
+      "block_id": "B-0f19d2413f85",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 1",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The NBFC will provide access to the required external KYC and credit bureau services."
+    },
+    {
+      "block_id": "B-a0ff3ca0dabb",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 2",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The existing Loan Management System will expose an interface for approved loan handoff."
+    },
+    {
+      "block_id": "B-bf2e270a7d32",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 3",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The organization will provide the final credit eligibility rules and approval hierarchy."
+    },
+    {
+      "block_id": "B-305c1f08a80a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 4",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The Credit Risk Manager will own the business rules and their configuration."
+    },
+    {
+      "block_id": "B-41e3f08765f4",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 5",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Customers will have access to a registered mobile number for OTP authentication."
+    },
+    {
+      "block_id": "B-01b2defa100f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 6",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Required document types and verification procedures will be defined by the business."
+    },
+    {
+      "block_id": "B-4636519889a8",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "14. Assumptions and Dependencies / page 9 / line 8 / item 7",
+      "section_path": [
+        "14. Assumptions and Dependencies"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "The organization will define applicable data retention, privacy and regulatory requirements."
+    },
+    {
+      "block_id": "B-302c00b3eb1a",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 9 / line 10",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "15. Open Business Questions"
+    },
+    {
+      "block_id": "B-f24079161a8d",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "15. Open Business Questions / page 9 / line 12",
+      "section_path": [
+        "15. Open Business Questions"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "ID OQ-01 OQ-02 OQ-03 OQ-04 OQ-05 OQ-06 OQ-07 OQ-08 OQ-09 OQ-10"
+    },
+    {
+      "block_id": "B-23f737c89a52",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "15. Open Business Questions / page 9 / line 14",
+      "section_path": [
+        "15. Open Business Questions"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Question What is the maximum and minimum permissible loan amount? What are the final interest rates for each loan tenure and risk category? What should happen when credit bureau information cannot be retrieved? Can customers edit submitted applications? What is the expiry period for an application awaiting additional documents? What are the exact approval limits for each credit officer role? What notification channels should be supported? What are the document retention and deletion policies? What should happen when an applicant declines a counter-offer? What are the retry and exception-handling rules for external service failures?"
+    },
+    {
+      "block_id": "B-aa71ddef13a3",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "15. Open Business Questions / page 9 / line 16",
+      "section_path": [
+        "15. Open Business Questions"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Responsible Stakeholder Business Management Credit Risk Manager Credit Risk Manager Product Owner Business Management Credit Management Product Owner Compliance Team Business Management Technology Team"
+    },
+    {
+      "block_id": "B-227b133b7b7f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 10 / line 5",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "16. Document Approval"
+    },
+    {
+      "block_id": "B-d611f20f5805",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "16. Document Approval / page 10 / line 7",
+      "section_path": [
+        "16. Document Approval"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Role Business Sponsor Product Owner Credit Risk Manager Compliance Representative Technology Lead"
+    },
+    {
+      "block_id": "B-7ebf3de2d6ea",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "16. Document Approval / page 10 / line 9",
+      "section_path": [
+        "16. Document Approval"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Name TBD TBD TBD TBD TBD"
+    },
+    {
+      "block_id": "B-80c821c8bd0e",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "16. Document Approval / page 10 / line 11",
+      "section_path": [
+        "16. Document Approval"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Approval Status Pending Pending Pending Pending Pending"
+    },
+    {
+      "block_id": "B-4e0612c8e105",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "heading",
+      "location": "page 10 / line 13",
+      "section_path": [],
+      "story_id": null,
+      "client_id": null,
+      "text": "Appendix A – Reference Material"
+    },
+    {
+      "block_id": "B-e91d8d472a93",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "Appendix A – Reference Material / page 10 / line 14 / item 1",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "This BRD has been prepared using the publicly available Loan Application & Approval System case study and its supporting project documentation."
+    },
+    {
+      "block_id": "B-82f491ac1d99",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "Appendix A – Reference Material / page 10 / line 14 / item 2",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Live application: Loan Application & Approval System"
+    },
+    {
+      "block_id": "B-dd4ba3dc4535",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "Appendix A – Reference Material / page 10 / line 14 / item 3",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Functional Requirements Document: FRD"
+    },
+    {
+      "block_id": "B-ccf306ef68aa",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "Appendix A – Reference Material / page 10 / line 14 / item 4",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Business Rules: Business Rules"
+    },
+    {
+      "block_id": "B-62b3705d99b7",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "list_item",
+      "location": "Appendix A – Reference Material / page 10 / line 14 / item 5",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "User Stories: User Stories"
+    },
+    {
+      "block_id": "B-a816cb47964f",
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "doc_hash": "a85465df353048da",
+      "kind": "paragraph",
+      "location": "Appendix A – Reference Material / page 10 / line 16",
+      "section_path": [
+        "Appendix A – Reference Material"
+      ],
+      "story_id": null,
+      "client_id": null,
+      "text": "Document note: This is a client-style BRD draft derived from public case-study material. It should be reviewed and approved by the relevant business stakeholders before being treated as an authoritative baseline. Illustrative thresholds and assumptions must be validated."
+    }
+  ],
+  "unprocessed_sources": [
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 17",
+      "kind": "suspect_glyph",
+      "snippet": "s20,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 17",
+      "kind": "suspect_glyph",
+      "snippet": "s30,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "page 7 / line 70",
+      "kind": "suspect_glyph",
+      "snippet": "s5,00,000",
+      "reason": "\"s\" directly before an amount: probably a currency symbol the PDF font doesn't map to text. Text kept as extracted; confirm against the original"
+    },
+    {
+      "doc": "Loan_Application_Approval_System_BRD_v1.0.pdf",
+      "location": "whole document",
+      "kind": "pdf_tables",
+      "layout_text": "baseline/pdf_layout/Loan_Application_Approval_System_BRD_v1.0.pdf.txt",
+      "reason": "PDF tables lose structure in plain text (cells may be detached from rows). Read row values in the layout text; 38 running header/footer line(s) removed"
+    }
+  ]
+}

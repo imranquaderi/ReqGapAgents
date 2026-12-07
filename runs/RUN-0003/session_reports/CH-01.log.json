@@ -1,0 +1,547 @@
+{
+  "charter_id": "CH-01",
+  "sessions": [
+    {
+      "session": "default",
+      "role": "Anonymous",
+      "started_at": "2026-12-07T08:22:36.028Z",
+      "ended_at": "2026-12-07T08:37:43.064Z",
+      "actions": 49,
+      "budget": {
+        "actions": 200,
+        "minutes": 20
+      },
+      "evidence": [
+        "EV-0001",
+        "EV-0002",
+        "EV-0003",
+        "EV-0004",
+        "EV-0005",
+        "EV-0006",
+        "EV-0007",
+        "EV-0008",
+        "EV-0009",
+        "EV-0010",
+        "EV-0011",
+        "EV-0012",
+        "EV-0013",
+        "EV-0014",
+        "EV-0015",
+        "EV-0016",
+        "EV-0017",
+        "EV-0018",
+        "EV-0019",
+        "EV-0020",
+        "EV-0021",
+        "EV-0022",
+        "EV-0023",
+        "EV-0024",
+        "EV-0025",
+        "EV-0026",
+        "EV-0027",
+        "EV-0028",
+        "EV-0029",
+        "EV-0030",
+        "EV-0031",
+        "EV-0032",
+        "EV-0033",
+        "EV-0034",
+        "EV-0035",
+        "EV-0036",
+        "EV-0037",
+        "EV-0038",
+        "EV-0039",
+        "EV-0040",
+        "EV-0041",
+        "EV-0042",
+        "EV-0043",
+        "EV-0044",
+        "EV-0045",
+        "EV-0046",
+        "EV-0047",
+        "EV-0048",
+        "EV-0049",
+        "EV-0050",
+        "EV-0051",
+        "EV-0052",
+        "EV-0053",
+        "EV-0054",
+        "EV-0055",
+        "EV-0056",
+        "EV-0057",
+        "EV-0058",
+        "EV-0059",
+        "EV-0060",
+        "EV-0061",
+        "EV-0062",
+        "EV-0063",
+        "EV-0064",
+        "EV-0065",
+        "EV-0066",
+        "EV-0067"
+      ],
+      "blocked": [
+        {
+          "evidence_id": "EV-0004",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "c:"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0038",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/maps/embed/v1/place?key=AIzaSyCcywKcxXeMZiMwLDcLgyEnNglcLOyB_qw&q=Kolkata&zoom=15",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0043",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lf44fsqAAAAANh0fp4b1821W7tm8B6EliCq1etv&co=aHR0cHM6Ly9wdXJzdWl0c29mdHdhcmUuY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=gbnu7lqi33gw",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0054",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://connect.facebook.net/app_config/json/113869198637480/",
+            "requests_refused": true
+          },
+          "error": null
+        }
+      ],
+      "errors": [],
+      "off_domain_static_assets_loaded": 285,
+      "log": [
+        {
+          "evidence_id": "EV-0001",
+          "command": "start",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0002",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0003",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0004",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "c:"
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0005",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0006",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0007",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0008",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0009",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0010",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0011",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0012",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0013",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0014",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0015",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0016",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0017",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0018",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0019",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0020",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0021",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0022",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0023",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0024",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0025",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0026",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0027",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0028",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0029",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0030",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0031",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0032",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0033",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0034",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0035",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0036",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0037",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0038",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/maps/embed/v1/place?key=AIzaSyCcywKcxXeMZiMwLDcLgyEnNglcLOyB_qw&q=Kolkata&zoom=15",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0039",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0040",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0041",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0042",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0043",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lf44fsqAAAAANh0fp4b1821W7tm8B6EliCq1etv&co=aHR0cHM6Ly9wdXJzdWl0c29mdHdhcmUuY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=gbnu7lqi33gw",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0044",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0045",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0046",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0047",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0048",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0049",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0050",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0051",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0052",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0053",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0054",
+          "command": "nav",
+          "blocked": {
+            "reason": "driver_refused",
+            "detail": "request refused: GET https://connect.facebook.net/app_config/json/113869198637480/",
+            "requests_refused": true
+          },
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0055",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0056",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0057",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0058",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0059",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0060",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0061",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0062",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0063",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0064",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0065",
+          "command": "nav",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0066",
+          "command": "nfr_scan",
+          "blocked": null,
+          "error": null
+        },
+        {
+          "evidence_id": "EV-0067",
+          "command": "snapshot",
+          "blocked": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

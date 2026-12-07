@@ -1,0 +1,24 @@
+{
+  "charter_id": "CH-05",
+  "batch": "A2",
+  "role": "Applicant",
+  "mission": "Application step 2 (Loan details): loan amount and tenure controls (min, max, step, typed values beyond limits), purpose options, EMI and FOIR indicators and how they change, eligibility pre-check messages (e.g. FOIR around 40% and 60%), Back/Continue behaviour.",
+  "area": "application wizard step 2",
+  "spec_targets": [
+    "BR-009",
+    "BR-011",
+    "BR-H07",
+    "BL-bf7a15098c"
+  ],
+  "techniques": [
+    "boundary values",
+    "state transitions",
+    "UI behaviour"
+  ],
+  "start_url": "applicant.html",
+  "budget": {
+    "actions": 40,
+    "minutes": 25
+  },
+  "source": "spec verification targets (baseline_draft) + test heuristics; written by hand, no planner yet"
+}

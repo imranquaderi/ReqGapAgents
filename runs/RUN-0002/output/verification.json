@@ -1,0 +1,1930 @@
+[
+ {
+  "dr_id": "DR-0001",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 6,
+   "claims_total": 6,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0158",
+   "EV-0160",
+   "EV-0164",
+   "EV-0166",
+   "EV-0168",
+   "EV-0170"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0002",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0185",
+   "EV-0186"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0003",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0202",
+   "EV-0205"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0004",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0207"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0005",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0202"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0006",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0210",
+   "EV-0213"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0007",
+  "status": "verified",
+  "flag_reasons": [
+   "likely_defect"
+  ],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "likely_defect",
+   "reason": "Lockout bypass reproduced 3/3: after three failed OTPs, Resend OTP then the correct OTP reaches step 1 (unauthorized access works)."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "disagree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0215",
+   "EV-0221",
+   "EV-0223"
+  ],
+  "rationale": "Claims match DOM text and the lockout bypass reproduced 3/3 in fresh sessions, which my own reading treats as a likely defect."
+ },
+ {
+  "dr_id": "DR-0008",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0323"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0009",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0336",
+   "EV-0337"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0010",
+  "status": "flagged",
+  "flag_reasons": [
+   "replay_error"
+  ],
+  "route": "human_review",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 4,
+   "passed": 2,
+   "errors": 2,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.8,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0216",
+   "EV-0380",
+   "EV-0359",
+   "EV-0872"
+  ],
+  "rationale": "Message and acceptance claims match the DOM, but both age-21 rejection replays (EV-0216, EV-0380) are replay_error from stale date-boundary test data (DOB set exactly at the age limit on 4 Dec 2026, replayed on 7 Dec 2026), so the limit cannot be re-confirmed (EV-0872 is only a page load and supports nothing; EV-0359 carries the acceptance claim)."
+ },
+ {
+  "dr_id": "DR-0011",
+  "status": "flagged",
+  "flag_reasons": [
+   "replay_error"
+  ],
+  "route": "human_review",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 4,
+   "passed": 1,
+   "errors": 3,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.75,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0257",
+   "EV-0450",
+   "EV-0262",
+   "EV-0280"
+  ],
+  "rationale": "Recorded claims match the DOM and 1965-12-04 rejected replays, but the 1965-12-05 acceptance replays (EV-0262, EV-0280) are replay_error from stale date-boundary test data (DOB set exactly at the age limit on 4 Dec 2026, replayed on 7 Dec 2026) and EV-0450 timed out in the same date chain."
+ },
+ {
+  "dr_id": "DR-0012",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0039"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0013",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0089"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0014",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0093"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0015",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.73,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0093",
+   "EV-0089"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0016",
+  "status": "flagged",
+  "flag_reasons": [
+   "replay_error"
+  ],
+  "route": "human_review",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "The step 2 text itself says the rate is indicative and the final rate depends on assessment, so the 13.5% vs 12% difference cannot be judged intended or defect from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 2,
+   "passed": 1,
+   "errors": 1,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.83,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0044",
+   "EV-0280"
+  ],
+  "rationale": "13.5%/EMI 10,181 (EV-0044, replayed) and 12%/EMI 9,964 (EV-0280 DOM) match the DOM, but EV-0280 is replay_error because it goes through a 1965-12-05 DOB (stale date-boundary data)."
+ },
+ {
+  "dr_id": "DR-0017",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 3,
+   "claims_total": 3,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0074",
+   "EV-0043",
+   "EV-0077"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0018",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 3,
+   "claims_total": 3,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0080",
+   "EV-0084",
+   "EV-0051"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0019",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0067",
+   "EV-0125",
+   "EV-0130"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0020",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0127"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0021",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0111",
+   "EV-0146"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0022",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0113",
+   "EV-0114"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0023",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": [
+    "\"creates a single application\": only one reference on the status page was observed, not the application count"
+   ]
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": "Double-clicking \"Submit application\" shows the status page with one reference (LN-2026-000128).",
+  "evidence_checked": [
+   "EV-0148"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0024",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": [
+    "\"after browser Back\": EV-0155 is taken after Back plus a direct open, so Back alone is not isolated"
+   ]
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": "The application status page remains displayed after a page refresh and after opening /applicant.html directly.",
+  "evidence_checked": [
+   "EV-0152",
+   "EV-0155"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0025",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 2,
+   "trimmed": [
+    "Claim \"Same outcome in CH-10 run\" cites EV-0307, a start-only snapshot showing the step 1 form, not a decline"
+   ]
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.78,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0114",
+   "EV-0307"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0026",
+  "status": "flagged",
+  "flag_reasons": [
+   "unsupported_claim",
+   "low_confidence"
+  ],
+  "route": "rejected",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 0,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.43,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0852",
+   "EV-0366"
+  ],
+  "rationale": "Both cited items (EV-0852, EV-0366) do not show the outcomes: EV-0852 is a start-only step 1 snapshot, EV-0366 shows only the step 2 slider at 5,05,000."
+ },
+ {
+  "dr_id": "DR-0027",
+  "status": "flagged",
+  "flag_reasons": [
+   "unsupported_claim",
+   "low_confidence"
+  ],
+  "route": "rejected",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 0,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.43,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0686",
+   "EV-0400"
+  ],
+  "rationale": "Cited EV-0686 and EV-0400 are start-only step 1 snapshots; neither shows a decline or In progress status."
+ },
+ {
+  "dr_id": "DR-0028",
+  "status": "flagged",
+  "flag_reasons": [
+   "unsupported_claim",
+   "low_confidence"
+  ],
+  "route": "rejected",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 0,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.43,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0829",
+   "EV-0783"
+  ],
+  "rationale": "Cited EV-0829 and EV-0783 are start-only step 1 snapshots; neither shows a decline or In progress status."
+ },
+ {
+  "dr_id": "DR-0029",
+  "status": "flagged",
+  "flag_reasons": [
+   "unsupported_claim"
+  ],
+  "route": "rejected",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.58,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0483",
+   "EV-0280"
+  ],
+  "rationale": "Central claim \"Self-employed approved at 13.5%\" cites EV-0483, a start-only step 1 snapshot (EV-0280 only supports the salaried 12% half)."
+ },
+ {
+  "dr_id": "DR-0030",
+  "status": "flagged",
+  "flag_reasons": [
+   "replay_error",
+   "low_confidence"
+  ],
+  "route": "human_review",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 0,
+   "errors": 1,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 0,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.37,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0024"
+  ],
+  "rationale": "The typed password was redacted at recording time so EV-0024 cannot be replayed and the central condition 'wrong password' cannot be confirmed from the evidence (message and no request are grounded)."
+ },
+ {
+  "dr_id": "DR-0031",
+  "status": "flagged",
+  "flag_reasons": [
+   "replay_error",
+   "low_confidence"
+  ],
+  "route": "human_review",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 0,
+   "errors": 1,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.47,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0027"
+  ],
+  "rationale": "The empty User ID field value and the exact message match the recorded DOM/observation, but EV-0027 cannot be replayed because the password typed in the same recording was redacted."
+ },
+ {
+  "dr_id": "DR-0032",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.73,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0029",
+   "EV-0030"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0033",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Demo credentials on a sign-in page of a clickable prototype, stated as demo users; intent cannot be judged."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0054"
+  ],
+  "rationale": "DOM shows demo users, the password 'demo' text and prefilled uid m.iyer / password demo; the replay matched URL, messages and invalid fields, and its only diff was the page-load GET /officer.html that the recording did not capture (judged a recording omission, replay recorded as passed on that judgement)."
+ },
+ {
+  "dr_id": "DR-0034",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "passed",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 3,
+   "claims_total": 3,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0053",
+   "EV-0076",
+   "EV-0097"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0035",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0094"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0036",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.73,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0001",
+   "EV-0002"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0037",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0013",
+   "EV-0014"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0038",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0189"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0039",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Only the Amount ascending sort is evidenced; the second-click inconsistency is not observed in the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 2,
+   "trimmed": [
+    "\"a second click keeps the ascending order\": EV-0201 clicks Amount after Grade and Status, not twice in a row"
+   ]
+  },
+  "defect_flag_review": "disagree",
+  "confidence": 0.85,
+  "revised_statement": "Clicking the Amount column header sorts the queue by amount ascending (₹2,00,000, ₹3,50,000, ₹6,50,000, ₹8,00,000).",
+  "evidence_checked": [
+   "EV-0194",
+   "EV-0208",
+   "EV-0201"
+  ],
+  "rationale": "Claims match DOM text and the replay reproduced the recorded outcome 3/3."
+ },
+ {
+  "dr_id": "DR-0040",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.8,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0196",
+   "EV-0192",
+   "EV-0198"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0041",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "passed",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0208",
+   "EV-0301"
+  ],
+  "rationale": "Both banner texts match the DOM exactly, DOM shows Approve and Counter-offer disabled and an 'Escalate to senior officer' option, replays 3/3 and the Senior control (EV-0354) loads the same page."
+ },
+ {
+  "dr_id": "DR-0042",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Reject is allowed above the officer's limit while the banner mentions only Approve and Counter-offer being disabled; whether the limit should also bar Reject is not stated."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "passed",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0240"
+  ],
+  "rationale": "Reject with reason Other on LN-2026-000124 (₹8,00,000) shows 'Decision saved and applicant notified' per DOM and replayed 3/3, and a Senior Reject (EV-0689) also saves."
+ },
+ {
+  "dr_id": "DR-0043",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.73,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0315",
+   "EV-0317"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0044",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0269"
+  ],
+  "rationale": "The high-risk banner text matches the DOM exactly for LN-2026-000125 (₹3,50,000, within limit) and replayed 3/3."
+ },
+ {
+  "dr_id": "DR-0045",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0217"
+  ],
+  "rationale": "'Choose an outcome.' appears in #dErr with no request sent and replayed 3/3."
+ },
+ {
+  "dr_id": "DR-0046",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0226",
+   "EV-0684"
+  ],
+  "rationale": "Both the Credit Officer (no notes) and Senior (notes only) Reject without reason show the exact message and replayed 3/3."
+ },
+ {
+  "dr_id": "DR-0047",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0285"
+  ],
+  "rationale": "Counter-offer without reason shows the exact message in #dErr and replayed 3/3."
+ },
+ {
+  "dr_id": "DR-0048",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 3,
+   "passed": 3,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0240",
+   "EV-0689"
+  ],
+  "rationale": "Reject with a reason (no notes in EV-0240, notes in EV-0689) shows the saved toast and 'No decision actions available in status Rejected.' and replayed 3/3."
+ },
+ {
+  "dr_id": "DR-0049",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 4,
+   "claims_total": 4,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0338",
+   "EV-0240",
+   "EV-0290",
+   "EV-0481"
+  ],
+  "rationale": "All four status messages match the DOM and replayed (3/3 for three, 1/1 for EV-0481; not timing-dependent)."
+ },
+ {
+  "dr_id": "DR-0050",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0598",
+   "EV-0622"
+  ],
+  "rationale": "Both sides replayed: 500001 shows the exact message and 500000 (tenure 12) saves, matching the DOM."
+ },
+ {
+  "dr_id": "DR-0051",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0603",
+   "EV-0288"
+  ],
+  "rationale": "49999 and 0 each show the exact message in #dErr and replayed."
+ },
+ {
+  "dr_id": "DR-0052",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 4,
+   "claims_total": 4,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0424",
+   "EV-0431",
+   "EV-0648",
+   "EV-0655"
+  ],
+  "rationale": "1500001, 49999 and empty are rejected with the exact message and 50000 (tenure 60) saves, all replayed."
+ },
+ {
+  "dr_id": "DR-0053",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 2,
+   "claims_total": 2,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.93,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0610",
+   "EV-0622"
+  ],
+  "rationale": "Tenure 11 shows 'Tenure must be 12–60 months.' and tenure 12 saves, both sides replayed."
+ },
+ {
+  "dr_id": "DR-0054",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 3,
+   "claims_total": 3,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 1,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0440",
+   "EV-0444",
+   "EV-0655"
+  ],
+  "rationale": "Tenures 11 and 61 are rejected with the exact message and 60 saves, all replayed."
+ },
+ {
+  "dr_id": "DR-0055",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0290"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0056",
+  "status": "verified",
+  "flag_reasons": [
+   "likely_defect"
+  ],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "likely_defect",
+   "reason": "A fractional amount 480000.5 on a field with step 5000 is accepted and silently rounded to ₹4,80,001: nonsensical value accepted, UI constraint and behavior disagree."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 2,
+   "trimmed": [
+    "\"despite the field step of 5000\": the cited EV-0452 DOM no longer contains the #cAmount input (step=5000 appears only in uncited EV-0424/EV-0598)"
+   ]
+  },
+  "defect_flag_review": "disagree",
+  "confidence": 0.72,
+  "revised_statement": "A Senior Credit Officer counter-offer amount of 480000.5 is accepted and the activity shows ₹4,80,001.",
+  "evidence_checked": [
+   "EV-0452"
+  ],
+  "rationale": "Acceptance of 480000.5 and the ₹4,80,001 activity text match the DOM and replayed; the step-of-5000 part is not in the cited evidence so it is trimmed, and I read it as a likely defect."
+ },
+ {
+  "dr_id": "DR-0057",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; behavior seen without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "passed",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0354"
+  ],
+  "rationale": "DOM shows Approve, Reject, Counter-offer and Request documents enabled, no Escalate option and only the high-risk banner for LN-2026-000124, replayed, and the Credit Officer control (EV-0208) shows the limit banner."
+ },
+ {
+  "dr_id": "DR-0058",
+  "status": "verified",
+  "flag_reasons": [
+   "likely_defect"
+  ],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "likely_defect",
+   "reason": "The activity HTML contains a real <b>QA</b> element, so markup typed into notes is interpreted rather than escaped (stored HTML injection risk)."
+  },
+  "replay": {
+   "method": "replay",
+   "runs": 1,
+   "passed": 1,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "disagree",
+  "confidence": 0.87,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0481"
+  ],
+  "rationale": "The activity item in the DOM reads 'QA_AUTO <b>QA</b> O'Brien Zoë 😀' as live markup, so tags are not shown literally; replay matched the status messages and I read the unescaped HTML as a likely defect."
+ },
+ {
+  "dr_id": "DR-0059",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0553"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0060",
+  "status": "verified",
+  "flag_reasons": [
+   "likely_defect"
+  ],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "likely_defect",
+   "reason": "Raw internal key \"IdentityProof\" shown and the document marked Unreadable although no reason was chosen: inconsistent data."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "disagree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0560"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ },
+ {
+  "dr_id": "DR-0061",
+  "status": "verified",
+  "flag_reasons": [],
+  "route": "auditor",
+  "own_assessment": {
+   "flag": "uncertain",
+   "reason": "Prototype with no backend; observed behavior without a spec or server-side enforcement, so intent cannot be judged from the evidence."
+  },
+  "replay": {
+   "method": "none",
+   "runs": 0,
+   "passed": 0,
+   "errors": 0,
+   "control": "not_applicable",
+   "nfr_checked": []
+  },
+  "grounding": {
+   "claims_supported": 1,
+   "claims_total": 1,
+   "trimmed": []
+  },
+  "defect_flag_review": "agree",
+  "confidence": 0.67,
+  "revised_statement": null,
+  "evidence_checked": [
+   "EV-0252"
+  ],
+  "rationale": "Claims match DOM text/observed messages; not replayed (not in the sample), so replay term set to 0.5."
+ }
+]

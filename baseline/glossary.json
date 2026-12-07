@@ -1,0 +1,272 @@
+[
+  {
+    "term": "LAAS",
+    "synonyms": [
+      "Loan Application & Approval System",
+      "Digital Loan Application & Approval System"
+    ],
+    "definition": "The system under specification.",
+    "source": "page 1; 1. Executive Summary / page 3 / line 6"
+  },
+  {
+    "term": "NBFC",
+    "synonyms": [
+      "Non-Banking Financial Company"
+    ],
+    "definition": "Business type of the organization.",
+    "source": "page 1 / line 7"
+  },
+  {
+    "term": "Applicant",
+    "synonyms": [
+      "Customer",
+      "Applicant / Customer"
+    ],
+    "definition": "Person who submits loan applications and tracks progress. The BRD uses \"customer\" and \"applicant\" interchangeably.",
+    "source": "5. Stakeholders / page 4 / line 9; 6. User Roles / page 4 / line 14"
+  },
+  {
+    "term": "Credit Officer",
+    "synonyms": [
+      "officer"
+    ],
+    "definition": "Internal user who reviews applications and makes lending decisions within approval authority.",
+    "source": "6. User Roles / page 4 / line 18"
+  },
+  {
+    "term": "Senior Credit Officer",
+    "synonyms": [
+      "senior credit officer"
+    ],
+    "definition": "Reviews applications exceeding standard approval limits, high-value and escalated applications.",
+    "source": "6. User Roles / page 4 / line 19"
+  },
+  {
+    "term": "Credit Risk Manager",
+    "synonyms": [],
+    "definition": "Defines eligibility thresholds and scoring parameters; owns business rules and their configuration (assumption).",
+    "source": "6. User Roles / page 4 / line 21; 14. Assumptions and Dependencies / page 9 / line 8 / item 4"
+  },
+  {
+    "term": "System Administrator",
+    "synonyms": [
+      "Authorized administrators (not confirmed)"
+    ],
+    "definition": "Manages users, roles, eligibility rule configuration, interest-rate grids and system settings. Whether \"Authorized administrators\" (BR-039/BR-040) means this role is not stated.",
+    "source": "6. User Roles / page 4 / line 20"
+  },
+  {
+    "term": "KYC",
+    "synonyms": [
+      "Know Your Customer"
+    ],
+    "definition": "Identity information capture and verification (expansion not given in the BRD; standard abbreviation).",
+    "source": "4.1 In Scope; 12. External System Integrations"
+  },
+  {
+    "term": "PAN",
+    "synonyms": [],
+    "definition": "Identity information captured for identity verification and matched against submitted identity information (expansion not given in the BRD).",
+    "source": "7.3 BR-012, BR-014; 8.1 BR-H05"
+  },
+  {
+    "term": "OTP",
+    "synonyms": [],
+    "definition": "One-time code used for customer authentication; sent through the Notification Service (expansion not given in the BRD).",
+    "source": "7.1 BR-002; 12. External System Integrations"
+  },
+  {
+    "term": "EMI",
+    "synonyms": [
+      "proposed monthly EMI"
+    ],
+    "definition": "Monthly instalment calculated from loan amount, interest rate and tenure (formula not given).",
+    "source": "7.2 BR-009"
+  },
+  {
+    "term": "FOIR",
+    "synonyms": [
+      "Fixed Obligation to Income Ratio",
+      "Post-loan FOIR"
+    ],
+    "definition": "Ratio used in eligibility (max 60% post-loan) and auto approval (≤40%); formula not given.",
+    "source": "7.4 BR-020; 8.1 BR-H07; 8.3"
+  },
+  {
+    "term": "Credit bureau score",
+    "synonyms": [
+      "credit score (ambiguous)",
+      "credit bureau information"
+    ],
+    "definition": "Score retrieved from the Credit Bureau; minimum 650 for eligibility. \"Credit score\" in 8.3/BR-021 may mean this or the risk score.",
+    "source": "7.4 BR-019; 8.1 BR-H03"
+  },
+  {
+    "term": "Credit risk score",
+    "synonyms": [
+      "risk score",
+      "Total Score",
+      "credit score (ambiguous, process step 8)"
+    ],
+    "definition": "Score calculated from bureau score, FOIR, employment type and stability, and loan-to-income ratio; mapped to grades A-D.",
+    "source": "7.4 BR-024; 8.2"
+  },
+  {
+    "term": "Risk grade",
+    "synonyms": [
+      "Grade A",
+      "Grade B",
+      "Grade C",
+      "Grade D"
+    ],
+    "definition": "A: 85–100, B: 70–84, C: 55–69, D: below 55 total score.",
+    "source": "8.2 Credit Risk Assessment"
+  },
+  {
+    "term": "Mandatory eligibility rules",
+    "synonyms": [
+      "mandatory rules",
+      "BR-H01..BR-H08"
+    ],
+    "definition": "Rules in section 8.1; failing any leads to automatic rejection.",
+    "source": "8.1; 8.3; BR-025"
+  },
+  {
+    "term": "Straight-through processing criteria",
+    "synonyms": [
+      "automatic approval criteria (link not confirmed)"
+    ],
+    "definition": "Criteria for automatic approval (BR-026); not defined explicitly.",
+    "source": "7.4 BR-026; AC-06"
+  },
+  {
+    "term": "Internal negative list",
+    "synonyms": [
+      "negative list"
+    ],
+    "definition": "Internal list; applicants on it fail eligibility. Not defined further.",
+    "source": "7.4 BR-023; 8.1 BR-H08"
+  },
+  {
+    "term": "Counter-offer",
+    "synonyms": [
+      "Counter-Offer Issued",
+      "revised loan terms",
+      "offers"
+    ],
+    "definition": "Revised loan terms offered to the applicant by a credit officer.",
+    "source": "7.5 BR-032; 10. Application Statuses"
+  },
+  {
+    "term": "Approval authority",
+    "synonyms": [
+      "approval limits",
+      "standard approval limits"
+    ],
+    "definition": "Limit within which a credit officer can approve; values not defined (OQ-06).",
+    "source": "7.5 BR-030, BR-034; 6. User Roles; OQ-06"
+  },
+  {
+    "term": "Manual credit review",
+    "synonyms": [
+      "manual review",
+      "manual assessment",
+      "additional assessment",
+      "credit officer queue"
+    ],
+    "definition": "Decision route to a credit officer.",
+    "source": "8.3; 7.4 BR-027; AC-08"
+  },
+  {
+    "term": "Senior credit review",
+    "synonyms": [
+      "escalation",
+      "escalated applications"
+    ],
+    "definition": "Decision route to a senior credit officer (8.3 loan amount > 5,00,000; BR-034).",
+    "source": "8.3; 7.5 BR-034"
+  },
+  {
+    "term": "High-risk flag",
+    "synonyms": [
+      "Manual review with high-risk flag"
+    ],
+    "definition": "Flag on manual review for grade C/D applications; not defined further.",
+    "source": "8.3"
+  },
+  {
+    "term": "Eligibility pre-check",
+    "synonyms": [
+      "pre-check"
+    ],
+    "definition": "Check provided before final submission; content not defined.",
+    "source": "7.2 BR-011"
+  },
+  {
+    "term": "Supporting documents",
+    "synonyms": [
+      "documents",
+      "additional documents"
+    ],
+    "definition": "Documents uploaded by the applicant; types to be defined by the business.",
+    "source": "7.3 BR-015; 14. Assumptions"
+  },
+  {
+    "term": "Interest rate grid",
+    "synonyms": [
+      "interest-rate grids",
+      "interest rates"
+    ],
+    "definition": "Configurable interest rates by tenure and risk category (values open, OQ-02).",
+    "source": "7.7 BR-040; 6. User Roles; OQ-02"
+  },
+  {
+    "term": "Loan Management System",
+    "synonyms": [
+      "LMS",
+      "Existing Loan Management System"
+    ],
+    "definition": "Existing system that receives approved loan information (abbreviation LMS not used in the BRD).",
+    "source": "9. Process step 12; 12. External System Integrations; AC-12"
+  },
+  {
+    "term": "Tenure",
+    "synonyms": [
+      "repayment tenure",
+      "loan tenure"
+    ],
+    "definition": "Repayment period selected by the customer; allowed values not defined.",
+    "source": "7.2 BR-008"
+  },
+  {
+    "term": "Application statuses",
+    "synonyms": [
+      "Draft",
+      "Submitted",
+      "Under Verification",
+      "Under Credit Review",
+      "Additional Documents Required",
+      "Approved",
+      "Rejected",
+      "Counter-Offer Issued"
+    ],
+    "definition": "Status values with descriptions in section 10.",
+    "source": "10. Application Statuses / page 8"
+  },
+  {
+    "term": "Write-off",
+    "synonyms": [
+      "default"
+    ],
+    "definition": "Credit history event; active default/write-off in previous 24 months fails eligibility.",
+    "source": "7.4 BR-022; 8.1 BR-H04"
+  },
+  {
+    "term": "Salaried / Self-employed",
+    "synonyms": [
+      "employment type"
+    ],
+    "definition": "Employment types with different minimum monthly income (20,000 / 30,000, currency unconfirmed).",
+    "source": "8.1 BR-H02; 8.2"
+  }
+]
