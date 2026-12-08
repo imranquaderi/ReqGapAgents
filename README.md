@@ -1,18 +1,103 @@
 # Requirements Gap Agent
 
+*(working name; final name TBD)*
+
 An AI agent system that explores a web application, reverse-engineers its observed behavior
 into requirements, and compares them with the client's documentation (PRDs, user stories,
 tickets, spreadsheets). It finds **undocumented, partially documented and conflicting
 requirements**, each backed by replayable evidence, so QA starts testing with full coverage.
 
-- Each stage is a Claude Code subagent in `.claude/agents/`.
-- Mechanical work (browser actions, replays, measurements, quote and conflict checks, report
-  rendering) is plain code in `scripts/` that the agents call.
-- Agents pass results to each other through JSON files; each output is validated by code
-  before the next agent runs.
+More detail: [docs/design.md](docs/design.md) (full design and schemas) and
+[docs/agents.md](docs/agents.md) (each agent in depth).
 
-More detail: [docs/agents.md](docs/agents.md) (each agent in depth) and
-[docs/design.md](docs/design.md) (full design and schemas).
+---
+
+## Project briefing
+
+### The problem
+
+Client documentation describes the main business workflows but leaves out much of what the
+application actually does: implicit UI behavior, validation limits, edge cases, state
+transitions, role restrictions and error handling. QA usually discovers these gaps late,
+while testing. That leads to incomplete test coverage, ambiguous specs, back-and-forth with
+the client and delayed fixes.
+
+### What the system does
+
+It treats requirements discovery like a test engineering engagement and automates it:
+
+1. **Reads the spec** and turns it into an atomic, traceable baseline (one condition -> one
+   outcome), flagging vague, missing and contradictory text. QA approves the baseline.
+2. **Explores the live app** in a test environment, role by role, with structured exploratory
+   testing (boundaries, invalid input, state transitions, role access, CRUD, error handling),
+   and records every action as replayable evidence. In the same crawl it measures
+   non-functional facts: page timings, accessibility (axe-core), passive security headers and
+   cookies, and responsiveness across viewports.
+3. **Derives requirements from behavior**, each citing its evidence and flagged as
+   `intended`, `likely_defect` or `uncertain` (observed is not the same as correct).
+4. **Verifies them independently**, by checking each claim against raw evidence and replaying
+   the recorded steps in a fresh browser session.
+5. **Compares them with the spec** and labels each one `covered`, `partial`, `missing` or
+   `conflicting`, with the exact spec sentence quoted and value conflicts confirmed by code.
+   It also checks the other direction: spec requirements that were never observed.
+6. **Drafts the gaps for the client** in the client's own format: new requirements,
+   amendments, clarification requests and defect reports, with Given/When/Then acceptance
+   criteria, priority and test scenarios.
+7. **Renders a plain-language report** for QA triage.
+
+### Who it is for and what they get
+
+| Audience | Deliverable |
+|---|---|
+| QA leads / testers | Gap report (HTML) with a coverage matrix, risk-ranked findings and test scenarios; an exploration report showing what was tested and what was not reached |
+| Business analysts / client | Draft requirements, amendments and clarification questions, each with the verbatim spec text and the evidence behind it |
+| Developers | Defect candidates with replayable steps, network logs and screenshots |
+
+Every item in the output traces back to evidence IDs (`EV-####`), so a reviewer can check any
+claim in seconds.
+
+### Why the output can be trusted
+
+- Nothing is claimed without evidence that exists and can be replayed.
+- A limit is only "confirmed" when both sides were observed (50 accepted **and** 51 rejected).
+- The Verifier never sees the Synthesizer's reasoning, and tries to prove each finding wrong.
+- Numeric and value conflicts are decided by code, not the LLM; disagreements go to a person.
+- Test-environment timings are reported as observed baselines, never as pass/fail verdicts.
+- People stay in the loop: QA signs off the baseline and triages every draft
+  ("Draft – pending QA review").
+
+See [Principles](#principles) below for the full list.
+
+### Current status (2026-12-08)
+
+| Run | Target | Progress |
+|---|---|---|
+| RUN-0001 | Loan Application Approval System (public static prototype, data in localStorage) | Extractor, Synthesizer, Verifier done; exploration partial; superseded by RUN-0002 |
+| RUN-0002 | Same app, full functional exploration | **End to end**: 1,141 evidence items, 14 screens; 61 discovered requirements -> 52 verified, 4 rejected, 5 to human review; Auditor labelled 36 partial / 16 missing / 0 conflicting (spec coverage 23%); Writer produced 52 clarification drafts (19 High, 33 Medium) |
+| RUN-0003 | A live public website, read-only (non-GET requests refused) | Exploration only; no client documents, so no gap analysis |
+
+Caveats on these results:
+- The loan baseline (154 requirements, 51 ambiguities) was **bulk-accepted** for a dev run,
+  not reviewed line by line, so the labels rest on an unreviewed baseline.
+- No benchmark app with planted gaps exists yet, so precision and recall are **not measured**.
+- NFR collection was added after RUN-0002's exploration; NFR re-checks and NFR auditing have
+  not run end to end yet.
+
+### Quality targets
+
+Measured on a benchmark app with planted gaps (not built yet):
+gap recall >= 80%, precision >= 85%, classification accuracy >= 85%, evidence replayable 100%.
+
+### Next steps
+
+1. Build the benchmark app (about 25-30 planted undocumented behaviors plus a few planted
+   spec/app conflicts) as the answer key.
+2. Build the Evaluator: precision, recall, coverage, cost and run-to-run consistency; golden
+   sets per LLM stage.
+3. Finish the Orchestrator (run plan, budgets and approval steps as one command).
+4. Run NFR checks end to end (Explorer -> Verifier re-check -> Auditor threshold comparison).
+5. Install Python and run the Python versions of the Auditor scripts against the Node ones.
+6. Calibrate the retrieval threshold (provisional 0.35) on the golden set.
 
 ---
 
@@ -35,14 +120,14 @@ More detail: [docs/agents.md](docs/agents.md) (each agent in depth) and
 
 | # | Agent | Question it answers | Model | Status |
 |---|---|---|---|---|
-| 0 | Orchestrator (plain code) | Run plan, budgets, safety rules, human approval steps | – | not built |
-| 1 | [Extractor](.claude/agents/extractor.md) | What does the spec say, exactly? | Opus | run on the loan BRD; draft awaiting QA sign-off |
-| 2 | [Explorer](.claude/agents/explorer.md) | What does the app actually do (functional + non-functional)? | Sonnet | run as RUN-0002 (functional); NFR checks added since |
-| 3 | [Synthesizer](.claude/agents/synthesizer.md) | Which requirements does that behavior imply? | Opus | run on RUN-0001 |
-| 4 | [Verifier](.claude/agents/verifier.md) | Can each finding be trusted? | Sonnet | run on RUN-0001 |
-| 5 | [Auditor](.claude/agents/auditor.md) | How does each finding compare with the spec? | Opus | scripts written (Python + Node fallback); needs approved baseline |
-| 6 | [Writer](.claude/agents/writer.md) | How should each gap be written for the client? | Opus | defined; not run yet (needs Auditor output) |
-| – | Report code | CSV, Markdown, HTML gap report | – | not built |
+| 0 | Orchestrator (plain code) | Run plan, budgets, safety rules, human approval steps | – | partly built: `approve_baseline`, `run_folder`, `validate_outputs` |
+| 1 | [Extractor](.claude/agents/extractor.md) | What does the spec say, exactly? | Opus | run on the loan BRD; baseline approved (bulk accept) |
+| 2 | [Explorer](.claude/agents/explorer.md) | What does the app actually do (functional + non-functional)? | Sonnet | run as RUN-0002 (functional) and RUN-0003; NFR checks added after RUN-0002 |
+| 3 | [Synthesizer](.claude/agents/synthesizer.md) | Which requirements does that behavior imply? | Opus | run on RUN-0001, RUN-0002 |
+| 4 | [Verifier](.claude/agents/verifier.md) | Can each finding be trusted? | Sonnet | run on RUN-0001, RUN-0002 |
+| 5 | [Auditor](.claude/agents/auditor.md) | How does each finding compare with the spec? | Opus | run on RUN-0002 (Node scripts; Python versions not yet run) |
+| 6 | [Writer](.claude/agents/writer.md) | How should each gap be written for the client? | Opus | run on RUN-0002 |
+| – | Report code | HTML gap report and exploration report | – | built (`render_report`, `render_explorer_report`); CSV/Markdown not yet |
 | 7 | Evaluator (offline) | Precision, recall, coverage, cost, run-to-run consistency | – | not built |
 
 ---
@@ -117,11 +202,14 @@ It never sees the client spec, so it describes the app as it is.
 Observed-baseline timings are never turned into targets: they go into one grouped
 clarification asking the client for thresholds.
 
-### Report code (not built yet)
+### Report code
 
 | Inputs | Outputs |
 |---|---|
-| `gap_labels.json`, `reverse_coverage.json`, `auditor_summary.json`, `drafts.json` | CSV, Markdown and HTML gap report with a coverage matrix, for QA triage |
+| `gap_labels.json`, `reverse_coverage.json`, `auditor_summary.json`, `drafts.json` | `output/gap_report.html` (`render_report.cjs`): plain-language, self-contained gap report for QA triage |
+| Explorer outputs (graph, coverage, evidence, `business_rules_observed.json`, NFR results) | `output/exploration_report.html` (`render_explorer_report.cjs`): what was tested, noticed and not reached |
+
+CSV and Markdown exports and a coverage-matrix view are planned.
 
 ---
 
@@ -235,7 +323,9 @@ Self-tests (run after changing either version; both must pass and agree):
 ```
 .claude/agents/    subagent definitions (extractor, explorer, synthesizer, verifier, auditor, writer)
 docs/              design.md (full design), agents.md (agents in detail)
-scripts/           driver, parsers, embeddings, replay, retrieval, quote and conflict checks
+scripts/           driver, parsers, embeddings, replay, retrieval, quote and conflict checks,
+                   run folders, output validation, baseline approval, report rendering
+templates/         client_format.md (client requirement format for the Writer)
 client_docs/       client documents (not in git)
 baseline/          Extractor outputs
 evidence/, nfr/    Explorer evidence and measurements
